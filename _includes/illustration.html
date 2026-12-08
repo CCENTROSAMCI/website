@@ -41,11 +41,11 @@
   <rect x="76" y="148" width="48" height="36" rx="4" fill="#fff"/>
   <path d="M88 170h24M100 158v24" stroke="#ed1c24" stroke-width="0"/>
   <rect x="90" y="190" width="20" height="30" rx="3" fill="#fff" opacity=".9"/>
-  <text x="100" y="172" text-anchor="middle" font-family="Barlow Condensed, Arial" font-weight="700" font-size="16" fill="#ed1c24">FIRE</text>
+  <text x="100" y="172" text-anchor="middle" font-family="Poppins, Arial" font-weight="700" font-size="16" fill="#ed1c24">FIRE</text>
 {%- when "wheeled" %}
   <rect x="58" y="44" width="84" height="164" rx="34" fill="url(#g-red)"/>
   <rect x="58" y="108" width="84" height="56" fill="#fff" opacity=".92"/>
-  <text x="100" y="140" text-anchor="middle" font-family="Barlow Condensed, Arial" font-weight="700" font-size="24" fill="#111">{{ include.label | default: "ABC" }}</text>
+  <text x="100" y="140" text-anchor="middle" font-family="Poppins, Arial" font-weight="700" font-size="24" fill="#111">{{ include.label | default: "ABC" }}</text>
   <rect x="88" y="28" width="24" height="18" rx="3" fill="url(#g-metal)"/>
   <path d="M150 210V40h14" stroke="#222" stroke-width="8" fill="none" stroke-linecap="round"/>
   <path d="M58 70C30 80 26 120 34 170" stroke="#111" stroke-width="8" fill="none" stroke-linecap="round"/>
@@ -61,7 +61,7 @@
   <rect x="62" y="{{ ill_top }}" width="76" height="{{ ill_h }}" rx="30" fill="{{ ill_body }}"/>
   <rect x="72" y="{{ ill_top | plus: 14 }}" width="8" height="{{ ill_h | minus: 40 }}" rx="4" fill="#fff" opacity=".28"/>
   <rect x="62" y="{{ ill_lbl }}" width="76" height="{{ ill_h | divided_by: 3 }}" fill="#fff" opacity=".94"/>
-  <text x="100" y="{{ ill_h | divided_by: 6 | plus: ill_lbl | plus: 7 }}" text-anchor="middle" font-family="Barlow Condensed, Arial" font-weight="700" font-size="{% if ill_v == 'vehicle' %}16{% else %}22{% endif %}" fill="#111">{{ include.label | default: "ABC" }}</text>
+  <text x="100" y="{{ ill_h | divided_by: 6 | plus: ill_lbl | plus: 7 }}" text-anchor="middle" font-family="Poppins, Arial" font-weight="700" font-size="{% if ill_v == 'vehicle' %}16{% else %}22{% endif %}" fill="#111">{{ include.label | default: "ABC" }}</text>
   <rect x="62" y="{{ ill_lbl }}" width="76" height="4" fill="#ed1c24"/>
   <rect x="88" y="{{ ill_neck }}" width="24" height="18" fill="url(#g-metal)"/>
   <rect x="82" y="{{ ill_head }}" width="38" height="20" rx="5" fill="url(#g-dark)"/>

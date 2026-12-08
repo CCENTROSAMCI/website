@@ -129,10 +129,10 @@ es:
       eyebrow: Cómo trabajamos
       title: Del diagnóstico a su puerta
       steps:
-        - { title: Diagnóstico, text: Evaluamos sus instalaciones y el tipo de riesgo para recomendar el equipo correcto. }
-        - { title: Cotización, text: Le enviamos una propuesta clara con equipos certificados y tiempos de entrega. }
-        - { title: Taller certificado, text: Nuestros técnicos preparan, recargan y etiquetan cada extintor bajo NFPA 10. }
-        - { title: Entrega e instalación, text: Llevamos los extintores hasta su puerta y los dejamos listos para usar. }
+        - { title: Diagnóstico, text: "Evaluamos sus instalaciones y el tipo de riesgo para recomendar el equipo correcto." }
+        - { title: Cotización, text: "Le enviamos una propuesta clara con equipos certificados y tiempos de entrega." }
+        - { title: Taller certificado, text: "Nuestros técnicos preparan, recargan y etiquetan cada extintor bajo NFPA 10." }
+        - { title: Entrega e instalación, text: "Llevamos los extintores hasta su puerta y los dejamos listos para usar." }
     brands:
       eyebrow: Marcas de prestigio
       title: Trabajamos con fabricantes líderes
@@ -468,10 +468,10 @@ en:
       eyebrow: How we work
       title: From assessment to your door
       steps:
-        - { title: Assessment, text: We evaluate your facilities and fire risks to recommend the right equipment. }
-        - { title: Quote, text: You receive a clear proposal with certified equipment and delivery times. }
+        - { title: Assessment, text: "We evaluate your facilities and fire risks to recommend the right equipment." }
+        - { title: Quote, text: "You receive a clear proposal with certified equipment and delivery times." }
         - { title: Certified workshop, text: "Our technicians prepare, refill and tag every extinguisher under NFPA 10." }
-        - { title: Delivery & installation, text: We bring the extinguishers to your door, ready to use. }
+        - { title: Delivery & installation, text: "We bring the extinguishers to your door, ready to use." }
     brands:
       eyebrow: Prestigious brands
       title: We work with leading manufacturers
