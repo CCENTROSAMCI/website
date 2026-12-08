@@ -1,0 +1,23 @@
+{%- assign p = include.product -%}
+<article class="card product-card" data-cat="{{ p.category }}">
+  <a class="product-card__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+    {%- assign _img = p.image | default: "" -%}{%- if _img != "" %}
+    <img src="{{ p.image }}" alt="" loading="lazy" width="400" height="400">
+    {%- else %}
+    {% include illustration.html variant=p.illustration label=p.illustration_label alt=p.title %}
+    {%- endif %}
+    {%- if p.brands %}<span class="product-card__tag">{{ p.brands | join: " · " }}</span>{% endif %}
+  </a>
+  <div class="product-card__body">
+    <p class="product-card__cat">{{ t.categories[p.category] }}</p>
+    <h3 class="product-card__title"><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    <p class="product-card__text">{{ p.summary }}</p>
+    {%- if p.fire_classes %}
+    <ul class="classes" aria-label="{{ t.common.fire_classes }}">{% for k in p.fire_classes %}<li class="class class--{{ k | downcase }}">{{ k }}</li>{% endfor %}</ul>
+    {%- endif %}
+  </div>
+  <div class="product-card__foot">
+    <a class="link-arrow" href="{{ p.url }}">{{ t.common.view_product }} {% include icon.html name="arrow" %}</a>
+    <a class="btn btn--sm btn--outline" href="{{ t.urls.quote }}?producto={{ p.ref }}">{{ t.common.quote_short }}</a>
+  </div>
+</article>

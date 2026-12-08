@@ -1,0 +1,13 @@
+{%- comment -%}
+  Busca la traducción de la página actual (mismo "ref", otro idioma).
+  Deja en alt_url la URL de la traducción y en has_alt si existe.
+{%- endcomment -%}
+{%- if page.lang == 'en' -%}{%- assign other_lang = 'es' -%}{%- else -%}{%- assign other_lang = 'en' -%}{%- endif -%}
+{%- assign alt_url = site.data.i18n[other_lang].urls.home -%}
+{%- assign has_alt = false -%}
+{%- if page.ref -%}
+  {%- assign alt_c = site.pages | where: "ref", page.ref | where: "lang", other_lang -%}
+  {%- if alt_c.size == 0 -%}{%- assign alt_c = site.posts | where: "ref", page.ref | where: "lang", other_lang -%}{%- endif -%}
+  {%- if alt_c.size == 0 -%}{%- assign alt_c = site.products | where: "ref", page.ref | where: "lang", other_lang -%}{%- endif -%}
+  {%- if alt_c.size > 0 -%}{%- assign alt_url = alt_c.first.url -%}{%- assign has_alt = true -%}{%- endif -%}
+{%- endif -%}

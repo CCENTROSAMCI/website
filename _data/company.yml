@@ -1,0 +1,42 @@
+# Datos generales de la empresa (se usan en todo el sitio y en el SEO)
+name: CCENTROSAMCI
+legal_name: "Compañía Centroamericana de Servicios, Acoplamientos y Materiales Contra Incendio S. de R.L. de C.V."
+alternate_names: ["Centrosamci", "Centro SAMCI", "CCENTROSAMCI Honduras"]
+founded: 1973
+country: Honduras
+
+# ⚠️ PENDIENTE: correo que recibirá los formularios (FormSubmit).
+# La primera vez que alguien envíe un formulario, FormSubmit mandará un correo
+# de activación a esta dirección; hay que confirmarlo una sola vez.
+form_email: "ventas@centrosamci.com"
+public_email: ""          # correo visible en el sitio (opcional)
+
+whatsapp:
+  number: "50493580119"   # solo dígitos, con código de país
+  display: "+504 9358-0119"
+  label_es: "WhatsApp Ventas TGU"
+  label_en: "Sales WhatsApp (Tegucigalpa)"
+
+social:
+  facebook: "https://www.facebook.com/centrosamci"
+  instagram: "https://www.instagram.com/centrosamci"
+
+branches:
+  - id: tgu
+    city: Tegucigalpa
+    department: Francisco Morazán
+    address: "Col. 15 de Septiembre, 2da Ave., Bloque B No. 5805"
+    phones: ["2234-9572", "2233-4553", "2234-9633"]
+    map_query: "Colonia 15 de Septiembre, Tegucigalpa, Honduras"
+    hours_es: ""          # p. ej. "Lunes a viernes 8:00 a. m. – 5:00 p. m."
+    hours_en: ""
+  - id: sps
+    city: San Pedro Sula
+    department: Cortés
+    address: "Colonia Los Laureles, 1era. calle No. 1100"
+    phones: ["2566-0272", "2566-0250", "2566-0284", "2516-2516"]
+    map_query: "Colonia Los Laureles, San Pedro Sula, Honduras"
+    hours_es: ""
+    hours_en: ""
+
+brands: ["Amerex", "Gloria"]

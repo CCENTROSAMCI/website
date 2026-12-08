@@ -1,0 +1,87 @@
+{%- comment -%}
+  Ilustración vectorial de producto (se usa mientras no haya fotografía).
+  variant: pqs | co2 | water | foam | k | clean | wheeled | vehicle | cabinet | sign | sprinkler | alarm
+  label: texto corto en la etiqueta del extintor
+{%- endcomment -%}
+{%- assign ill_v = include.variant | default: "pqs" -%}
+{%- assign ill_body = "url(#g-red)" -%}
+{%- if ill_v == "water" or ill_v == "k" or ill_v == "foam" -%}{%- assign ill_body = "url(#g-steel)" -%}{%- endif -%}
+<svg class="illu illu--{{ ill_v }}" viewBox="0 0 200 260" role="img" aria-label="{{ include.alt | escape }}">
+  <ellipse cx="100" cy="250" rx="66" ry="7" fill="#000" opacity=".16"/>
+{%- case ill_v -%}
+{%- when "cabinet" %}
+  <rect x="36" y="28" width="128" height="214" rx="8" fill="url(#g-red)"/>
+  <rect x="46" y="40" width="108" height="190" rx="4" fill="#fff" opacity=".9"/>
+  <circle cx="100" cy="112" r="44" fill="none" stroke="#c4121a" stroke-width="10"/>
+  <circle cx="100" cy="112" r="30" fill="none" stroke="#e23a40" stroke-width="8"/>
+  <circle cx="100" cy="112" r="14" fill="url(#g-metal)"/>
+  <rect x="94" y="170" width="12" height="40" rx="3" fill="url(#g-dark)"/>
+  <rect x="58" y="214" width="84" height="10" rx="2" fill="#ed1c24"/>
+  <path d="M46 40h108l-60 190H46z" fill="#fff" opacity=".25"/>
+{%- when "sign" %}
+  <rect x="34" y="40" width="132" height="180" rx="12" fill="url(#g-red)"/>
+  <rect x="44" y="50" width="112" height="160" rx="8" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>
+  <path d="M90 92h22a6 6 0 0 1 6 6v68a6 6 0 0 1-6 6H90a6 6 0 0 1-6-6V98a6 6 0 0 1 6-6z" fill="#fff"/>
+  <path d="M96 92V80h12l14-6" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M96 84c-14 0-22 8-22 22v24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M132 140c8 8 12 14 12 21a12 12 0 0 1-24 0c0-4 2-8 5-11 1 5 3 7 6 7 0-6-1-11 1-17z" fill="#fff"/>
+{%- when "sprinkler" %}
+  <rect x="10" y="40" width="180" height="16" rx="3" fill="url(#g-red)"/>
+  {%- for x in (0..2) %}{% assign px = x | times: 60 | plus: 40 %}
+  <rect x="{{ px | minus: 5 }}" y="56" width="10" height="26" fill="url(#g-metal)"/>
+  <path d="M{{ px | minus: 12 }} 86h24l-4 8h-16z" fill="url(#g-steel)"/>
+  <rect x="{{ px | minus: 14 }}" y="96" width="28" height="4" rx="2" fill="#6f767d"/>
+  <path d="M{{ px }} 104 l-26 60 M{{ px }} 104 l-12 66 M{{ px }} 104 v70 M{{ px }} 104 l12 66 M{{ px }} 104 l26 60" stroke="#5aa9e6" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round" opacity=".8"/>
+  {%- endfor %}
+{%- when "alarm" %}
+  <circle cx="100" cy="66" r="42" fill="url(#g-metal)"/><circle cx="100" cy="66" r="30" fill="#f4f5f6"/>
+  <circle cx="100" cy="66" r="6" fill="#ed1c24"/>
+  <path d="M74 66h-6M132 66h-6M100 40v-6" stroke="#9aa1a8" stroke-width="3"/>
+  <rect x="60" y="128" width="80" height="108" rx="10" fill="url(#g-red)"/>
+  <rect x="76" y="148" width="48" height="36" rx="4" fill="#fff"/>
+  <path d="M88 170h24M100 158v24" stroke="#ed1c24" stroke-width="0"/>
+  <rect x="90" y="190" width="20" height="30" rx="3" fill="#fff" opacity=".9"/>
+  <text x="100" y="172" text-anchor="middle" font-family="Barlow Condensed, Arial" font-weight="700" font-size="16" fill="#ed1c24">FIRE</text>
+{%- when "wheeled" %}
+  <rect x="58" y="44" width="84" height="164" rx="34" fill="url(#g-red)"/>
+  <rect x="58" y="108" width="84" height="56" fill="#fff" opacity=".92"/>
+  <text x="100" y="140" text-anchor="middle" font-family="Barlow Condensed, Arial" font-weight="700" font-size="24" fill="#111">{{ include.label | default: "ABC" }}</text>
+  <rect x="88" y="28" width="24" height="18" rx="3" fill="url(#g-metal)"/>
+  <path d="M150 210V40h14" stroke="#222" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M58 70C30 80 26 120 34 170" stroke="#111" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <rect x="26" y="168" width="16" height="26" rx="3" fill="url(#g-dark)"/>
+  <rect x="40" y="210" width="124" height="10" rx="5" fill="#222"/>
+  <circle cx="62" cy="228" r="20" fill="#1c1c1c"/><circle cx="62" cy="228" r="8" fill="url(#g-metal)"/>
+  <circle cx="144" cy="228" r="20" fill="#1c1c1c"/><circle cx="144" cy="228" r="8" fill="url(#g-metal)"/>
+{%- else %}
+  {%- if ill_v == "vehicle" -%}{%- assign ill_top = 120 -%}{%- else -%}{%- assign ill_top = 78 -%}{%- endif -%}
+  {%- assign ill_h = 248 | minus: ill_top -%}
+  {%- assign ill_neck = ill_top | minus: 14 -%}{%- assign ill_head = ill_top | minus: 32 -%}
+  {%- assign ill_lbl = ill_h | divided_by: 3 | plus: ill_top -%}
+  <rect x="62" y="{{ ill_top }}" width="76" height="{{ ill_h }}" rx="30" fill="{{ ill_body }}"/>
+  <rect x="72" y="{{ ill_top | plus: 14 }}" width="8" height="{{ ill_h | minus: 40 }}" rx="4" fill="#fff" opacity=".28"/>
+  <rect x="62" y="{{ ill_lbl }}" width="76" height="{{ ill_h | divided_by: 3 }}" fill="#fff" opacity=".94"/>
+  <text x="100" y="{{ ill_h | divided_by: 6 | plus: ill_lbl | plus: 7 }}" text-anchor="middle" font-family="Barlow Condensed, Arial" font-weight="700" font-size="{% if ill_v == 'vehicle' %}16{% else %}22{% endif %}" fill="#111">{{ include.label | default: "ABC" }}</text>
+  <rect x="62" y="{{ ill_lbl }}" width="76" height="4" fill="#ed1c24"/>
+  <rect x="88" y="{{ ill_neck }}" width="24" height="18" fill="url(#g-metal)"/>
+  <rect x="82" y="{{ ill_head }}" width="38" height="20" rx="5" fill="url(#g-dark)"/>
+  <path d="M84 {{ ill_head | minus: 2 }} L156 {{ ill_head | minus: 14 }} L158 {{ ill_head | minus: 7 }} L90 {{ ill_head | plus: 8 }}Z" fill="#26282b"/>
+  <path d="M84 {{ ill_head | plus: 16 }} L146 {{ ill_head | plus: 20 }} L146 {{ ill_head | plus: 27 }} L84 {{ ill_head | plus: 24 }}Z" fill="#3a3d41"/>
+  <circle cx="76" cy="{{ ill_head | plus: 6 }}" r="6" fill="none" stroke="#f5c400" stroke-width="2.5"/>
+  {%- unless ill_v == "co2" %}
+  <circle cx="128" cy="{{ ill_head | plus: 12 }}" r="9" fill="#fff" stroke="#555" stroke-width="2"/>
+  <path d="M121 {{ ill_head | plus: 14 }}a7 7 0 0 1 9-8" stroke="#2fb34a" stroke-width="2.5" fill="none"/>
+  <path d="M128 {{ ill_head | plus: 12 }}l4 -4" stroke="#111" stroke-width="1.6"/>
+  {%- endunless %}
+  {%- if ill_v == "co2" %}
+  <path d="M84 {{ ill_head | plus: 12 }}C48 {{ ill_head | plus: 14 }} 34 {{ ill_head | plus: 50 }} 40 {{ ill_head | plus: 110 }}" stroke="#111" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M33 {{ ill_head | plus: 108 }}h14l10 50H23z" fill="url(#g-dark)"/>
+  {%- elsif ill_v == "vehicle" %}
+  <path d="M84 {{ ill_head | plus: 12 }}C64 {{ ill_head | plus: 14 }} 58 {{ ill_head | plus: 26 }} 58 {{ ill_head | plus: 40 }}" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <rect x="52" y="{{ ill_head | plus: 38 }}" width="12" height="16" rx="2" fill="url(#g-dark)"/>
+  {%- else %}
+  <path d="M84 {{ ill_head | plus: 12 }}C46 {{ ill_head | plus: 14 }} 36 {{ ill_head | plus: 54 }} 42 {{ ill_head | plus: 120 }}" stroke="#111" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <rect x="35" y="{{ ill_head | plus: 116 }}" width="15" height="26" rx="3" fill="url(#g-dark)"/>
+  {%- endif %}
+{%- endcase %}
+</svg>

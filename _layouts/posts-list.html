@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign sec = t[page.section] -%}
+{% include page-hero.html eyebrow=sec.eyebrow title=sec.heading lead=sec.lead %}
+{%- assign list = site.posts | where: "lang", page.lang | where_exp: "p", "p.categories contains page.category" -%}
+<section class="section">
+  <div class="container">
+    {%- if list.size > 0 %}
+    <div class="grid grid--3">
+      {%- for p in list %}{% include post-card.html post=p %}{% endfor %}
+    </div>
+    {%- else %}
+    <p class="empty">{{ t.common.no_posts }}</p>
+    {%- endif %}
+  </div>
+</section>
+{% include cta-band.html %}

@@ -1,0 +1,62 @@
+{%- assign c = site.data.company -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "CCENTROSAMCI",
+      "legalName": {{ c.legal_name | jsonify }},
+      "alternateName": {{ c.alternate_names | jsonify }},
+      "url": "{{ site.url }}/",
+      "logo": "{{ site.url }}/assets/img/logo-512.png",
+      "image": "{{ site.url }}/assets/img/og-default.jpg",
+      "foundingDate": "{{ c.founded }}",
+      "description": {{ t.tagline | jsonify }},
+      "areaServed": { "@type": "Country", "name": "Honduras" },
+      "knowsAbout": ["Fire extinguishers", "Extintores", "NFPA 10", "Fire protection systems", "Sistemas contra incendio", "Recarga de extintores"],
+      "brand": [{% for b in c.brands %}{ "@type": "Brand", "name": {{ b | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      "sameAs": [{{ c.social.facebook | jsonify }}, {{ c.social.instagram | jsonify }}],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+{{ c.whatsapp.number }}",
+        "contactType": "sales",
+        "areaServed": "HN",
+        "availableLanguage": ["Spanish", "English"]
+      }],
+      "subOrganization": [{% for b in c.branches %}{ "@id": "{{ site.url }}/#{{ b.id }}" }{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    },
+    {%- for b in c.branches %}
+    {
+      "@type": "LocalBusiness",
+      "@id": "{{ site.url }}/#{{ b.id }}",
+      "name": "CCENTROSAMCI {{ b.city }}",
+      "description": {{ t.home.description | jsonify }},
+      "url": "{{ site.url }}/",
+      "image": "{{ site.url }}/assets/img/og-default.jpg",
+      "logo": "{{ site.url }}/assets/img/logo-512.png",
+      "telephone": "+504 {{ b.phones.first }}",
+      "priceRange": "$$",
+      "parentOrganization": { "@id": "{{ site.url }}/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": {{ b.address | jsonify }},
+        "addressLocality": {{ b.city | jsonify }},
+        "addressRegion": {{ b.department | jsonify }},
+        "addressCountry": "HN"
+      },
+      "areaServed": "Honduras"
+    },
+    {%- endfor %}
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": "CCENTROSAMCI",
+      "inLanguage": ["es", "en"],
+      "publisher": { "@id": "{{ site.url }}/#organization" }
+    }
+  ]
+}
+</script>

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{% include page-hero.html eyebrow=page.eyebrow title=page.title lead=page.lead %}
+<section class="section">
+  <div class="container prose">
+    {{ content }}
+  </div>
+</section>

@@ -1,0 +1,116 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign q = t.quote -%}{%- assign f = t.form -%}{%- assign c = site.data.company -%}
+{% include page-hero.html eyebrow=q.eyebrow title=q.heading lead=q.lead %}
+<section class="section">
+  <div class="container quote">
+    <aside class="quote__aside">
+      <ul class="perks">
+        {%- for p in q.perks %}<li>{% include icon.html name="check" %} {{ p }}</li>{% endfor %}
+      </ul>
+      <div class="card quote__wa">
+        <p>{{ q.wa_text }}</p>
+        <a class="btn btn--whatsapp btn--block" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ c.whatsapp.display }}</a>
+      </div>
+      <div class="since-badge"><img src="/assets/img/brand/emblem-red.svg" alt="" width="64" height="64"><span><strong>{% if page.lang == 'en' %}Since{% else %}Desde{% endif %} 1973</strong>{{ t.tagline }}</span></div>
+    </aside>
+
+    <form class="card form form-card quote__form" action="https://formsubmit.co/{{ c.form_email }}" method="POST" data-form data-quote
+          data-subject-base="{{ f.subject_quote }}" data-p-high="{{ f.priority_high }}" data-p-mid="{{ f.priority_mid }}" data-p-low="{{ f.priority_low }}">
+      {% include form-hidden.html subject=f.subject_quote %}
+      <input type="hidden" name="_autoresponse" value="{{ f.autoresponse }}">
+      <input type="hidden" name="Tipo de formulario" value="Cotización">
+      <input type="hidden" name="Prioridad del prospecto" value="" data-priority>
+      <input type="hidden" name="Total de unidades" value="" data-total>
+
+      <fieldset class="fs">
+        <legend class="fs__legend"><span>1</span>{{ f.step_1 }}</legend>
+        <div class="field">
+          <span class="label">{{ f.client_type }} <span class="req">*</span></span>
+          <div class="pills">
+            {%- for o in f.client_types %}
+            <label class="pill"><input type="radio" name="Tipo de cliente" value="{{ o }}" data-score="{% if forloop.last %}0{% else %}1{% endif %}" required{% if forloop.first %} checked{% endif %}><span>{{ o }}</span></label>
+            {%- endfor %}
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="q-name">{{ f.name }} <span class="req">*</span></label><input id="q-name" name="Nombre" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="q-position">{{ f.position }} <span class="opt">({{ f.optional }})</span></label><input id="q-position" name="Cargo" type="text" autocomplete="organization-title"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="q-company">{{ f.company }}</label><input id="q-company" name="Empresa" type="text" autocomplete="organization" data-score-filled="1"></div>
+          <div class="field"><label for="q-rtn">{{ f.rtn }} <span class="opt">({{ f.optional }})</span></label><input id="q-rtn" name="RTN" type="text" inputmode="numeric" data-score-filled="1"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="q-email">{{ f.email }} <span class="req">*</span></label><input id="q-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="q-phone">{{ f.phone }} <span class="req">*</span></label><input id="q-phone" name="Teléfono" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="q-city">{{ f.city }} <span class="req">*</span></label><input id="q-city" name="Ciudad" type="text" autocomplete="address-level2" required></div>
+          <div class="field"><label for="q-dep">{{ f.department }} <span class="req">*</span></label>
+            <select id="q-dep" name="Departamento" required><option value=""></option>{% for d in f.departments %}<option>{{ d }}</option>{% endfor %}</select></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="fs">
+        <legend class="fs__legend"><span>2</span>{{ f.step_2 }}</legend>
+        <div class="field">
+          <span class="label">{{ f.need }} <span class="req">*</span></span>
+          <div class="checks" data-needs>
+            {%- for n in f.needs %}
+            <label class="check"><input type="checkbox" name="Necesita - {{ n.label }}" value="{{ f.opt_yes }}" data-need="{{ n.v }}"><span>{{ n.label }}</span></label>
+            {%- endfor %}
+          </div>
+          <p class="field__error" data-needs-error hidden>{% if page.lang == 'en' %}Select at least one option.{% else %}Seleccione al menos una opción.{% endif %}</p>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="q-facility">{{ f.facility }} <span class="req">*</span></label>
+            <select id="q-facility" name="Tipo de instalación" required><option value=""></option>{% for o in f.facilities %}<option>{{ o }}</option>{% endfor %}</select></div>
+          <div class="field"><label for="q-when">{{ f.timeline }} <span class="req">*</span></label>
+            <select id="q-when" name="Plazo" required data-timeline><option value=""></option>{% for o in f.timelines %}<option value="{{ o.label }}" data-v="{{ o.v }}">{{ o.label }}</option>{% endfor %}</select></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="fs">
+        <legend class="fs__legend"><span>3</span>{{ f.step_3 }}</legend>
+        <p class="label">{{ f.items_title }}</p>
+        <p class="hint">{{ f.items_hint }}</p>
+        <div class="items" data-items>
+          <div class="item" data-item>
+            <div class="field item__product"><label for="q-p1">{{ f.product }}</label>
+              <select id="q-p1" name="Producto 1" data-k="Producto">{% for o in f.products_list %}<option>{{ o }}</option>{% endfor %}</select></div>
+            <div class="field item__cap"><label for="q-c1">{{ f.capacity }}</label>
+              <select id="q-c1" name="Capacidad 1" data-k="Capacidad">{% for o in f.capacities_list %}<option{% if forloop.index == 3 %} selected{% endif %}>{{ o }}</option>{% endfor %}</select></div>
+            <div class="field item__qty"><label for="q-q1">{{ f.qty }}</label>
+              <input id="q-q1" name="Cantidad 1" data-k="Cantidad" type="number" min="1" max="9999" value="1" inputmode="numeric"></div>
+            <button class="item__remove" type="button" data-remove aria-label="{{ f.remove_item }}" hidden>{% include icon.html name="trash" %}</button>
+          </div>
+        </div>
+        <button class="btn btn--outline btn--sm" type="button" data-add-item>{% include icon.html name="plus" %} {{ f.add_item }}</button>
+
+        <div class="form-row mt-md">
+          <div class="field"><label for="q-existing">{{ f.existing }}</label><input id="q-existing" name="Extintores actuales" type="number" min="0" inputmode="numeric" data-existing></div>
+          <div class="field">
+            <span class="label">{{ f.inspection }}</span>
+            <div class="pills">
+              <label class="pill"><input type="radio" name="Inspección próxima" value="{{ f.opt_yes }}" data-inspection><span>{{ f.opt_yes }}</span></label>
+              <label class="pill"><input type="radio" name="Inspección próxima" value="{{ f.opt_no }}" checked><span>{{ f.opt_no }}</span></label>
+            </div>
+          </div>
+        </div>
+        <div class="checks checks--inline">
+          <label class="check"><input type="checkbox" name="Entrega a domicilio" value="{{ f.opt_yes }}"><span>{{ f.delivery }}</span></label>
+          <label class="check"><input type="checkbox" name="Instalación" value="{{ f.opt_yes }}"><span>{{ f.install }}</span></label>
+          <label class="check"><input type="checkbox" name="Factura con RTN" value="{{ f.opt_yes }}"><span>{{ f.invoice }}</span></label>
+        </div>
+        <div class="field"><label for="q-details">{{ f.details }} <span class="opt">({{ f.optional }})</span></label><textarea id="q-details" name="Detalles" rows="4" placeholder="{{ f.details_ph }}"></textarea></div>
+      </fieldset>
+
+      <button class="btn btn--primary btn--lg btn--block" type="submit" data-sending="{{ f.sending }}">{{ f.send_quote }} {% include icon.html name="arrow" %}</button>
+      <p class="form-privacy">{{ f.privacy }}</p>
+    </form>
+  </div>
+</section>
+{%- assign prods = site.products | where: "lang", page.lang -%}
+<script type="application/json" id="product-map">{ {% for p in prods %}{{ p.ref | jsonify }}: {{ f.products_list[p.quote_item] | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} }</script>

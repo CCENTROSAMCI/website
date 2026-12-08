@@ -1,0 +1,14 @@
+{%- assign c = site.data.company -%}
+<section class="cta-band">
+  <div class="cta-band__glow" aria-hidden="true"></div>
+  <div class="container cta-band__in">
+    <div>
+      <h2 class="cta-band__title">{{ include.title | default: t.home.cta.title }}</h2>
+      <p class="cta-band__text">{{ include.text | default: t.home.cta.text }}</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--light btn--lg" href="{{ t.urls.quote }}">{{ t.common.quote }} {% include icon.html name="arrow" %}</a>
+      <a class="btn btn--ghost btn--lg" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ c.whatsapp.display }}</a>
+    </div>
+  </div>
+</section>

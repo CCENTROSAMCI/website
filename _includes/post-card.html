@@ -1,0 +1,18 @@
+{%- assign p = include.post -%}
+{%- assign m = p.date | date: "%-m" | minus: 1 -%}
+<article class="card post-card">
+  <a class="post-card__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+    {%- assign _img = p.image | default: "" -%}{%- if _img != "" %}
+    <img src="{{ p.image }}" alt="" loading="lazy" width="640" height="400">
+    {%- else %}
+    <span class="post-card__ph">{% include icon.html name="flame" %}</span>
+    {%- endif %}
+    <span class="post-card__cat">{{ p.categories | first | capitalize }}</span>
+  </a>
+  <div class="post-card__body">
+    <p class="post-card__date"><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%-d" }} {% if page.lang == 'en' %}{{ t.months[m] }}{% else %}de {{ t.months[m] }}{% endif %} {{ p.date | date: "%Y" }}</time></p>
+    <h3 class="post-card__title"><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    <p class="post-card__text">{{ p.description | default: p.excerpt | strip_html | truncate: 140 }}</p>
+    <a class="link-arrow" href="{{ p.url }}">{{ t.common.read_more }} {% include icon.html name="arrow" %}</a>
+  </div>
+</article>

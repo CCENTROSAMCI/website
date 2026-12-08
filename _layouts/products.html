@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign pr = t.products -%}
+{% include page-hero.html eyebrow=pr.eyebrow title=pr.heading lead=pr.lead %}
+{%- assign items = site.products | where: "lang", page.lang | sort: "order" -%}
+<section class="section">
+  <div class="container">
+    <div class="filters" role="tablist" data-filters>
+      <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">{{ pr.filter_all }}</button>
+      {%- for cat in t.categories %}
+      <button class="chip" type="button" data-filter="{{ cat[0] }}" aria-pressed="false">{{ cat[1] }}</button>
+      {%- endfor %}
+    </div>
+    {%- for cat in t.categories %}
+    {%- assign group = items | where: "category", cat[0] -%}
+    {%- if group.size > 0 %}
+    <div class="product-group" id="{{ cat[0] }}" data-group="{{ cat[0] }}">
+      <h2 class="group-title">{{ cat[1] }}</h2>
+      <div class="grid grid--3">
+        {%- for p in group %}{% include product-card.html product=p %}{% endfor %}
+      </div>
+    </div>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">NFPA 10</p>
+      <h2 class="section-title">{{ pr.classes_title }}</h2>
+    </div>
+    <div class="fire-classes">
+      {%- for k in pr.classes %}
+      <div class="fire-class reveal"><span class="class class--lg class--{{ k.k | downcase }}">{{ k.k }}</span><h3>{{ k.title }}</h3><p>{{ k.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include cta-band.html title=pr.help_title text=pr.help_text %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":{{ pr.heading | jsonify }},"itemListElement":[{% for p in items %}{"@type":"ListItem","position":{{ forloop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.title | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

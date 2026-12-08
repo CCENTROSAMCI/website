@@ -1,0 +1,24 @@
+<section class="section clients" id="{% if page.lang == 'en' %}clients{% else %}clientes{% endif %}">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">{{ t.home.clients.eyebrow }}</p>
+      <h2 class="section-title">{{ t.home.clients.title }}</h2>
+      <p class="section-lead">{{ t.home.clients.text }}</p>
+    </div>
+  </div>
+  <div class="marquee" data-marquee>
+    <ul class="marquee__track">
+      {%- for round in (1..2) %}
+      {%- for cl in site.data.clients.clients %}
+      <li class="client"{% if round == 2 %} aria-hidden="true"{% endif %}>
+        {%- assign cl_logo = cl.logo | default: "" -%}{%- if cl_logo != "" %}
+        <img src="{{ cl.logo }}" alt="{{ cl.name }}" loading="lazy" height="56">
+        {%- else %}
+        <span class="client__ph">{% include icon.html name="shield" %}<span>{% if cl.placeholder %}{{ t.sectors[cl.sector] | default: cl.name }}{% else %}{{ cl.name }}{% endif %}</span></span>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

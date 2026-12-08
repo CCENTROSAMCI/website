@@ -1,0 +1,680 @@
+# ─────────────────────────────────────────────────────────────
+#  Textos del sitio en español (es) e inglés (en).
+#  Edite aquí cualquier texto: los cambios se aplican a todo el sitio.
+# ─────────────────────────────────────────────────────────────
+es:
+  locale: es_HN
+  lang_name: Español
+  switch_label: English
+  skip: Saltar al contenido
+  tagline: Pioneros en extintores y protección contra incendios en Honduras desde 1973
+  nav:
+    home: { label: Inicio, url: / }
+    items:
+      - { label: Nosotros, url: /nosotros/ }
+      - { label: Productos, url: /productos/ }
+      - { label: Servicios, url: /servicios/ }
+      - { label: Clientes, url: /#clientes }
+      - { label: Blog, url: /blog/ }
+      - { label: Noticias, url: /noticias/ }
+      - { label: Contacto, url: /contacto/ }
+    cta: { label: Cotizar, url: /cotizar/ }
+  urls:
+    home: /
+    about: /nosotros/
+    products: /productos/
+    services: /servicios/
+    blog: /blog/
+    news: /noticias/
+    contact: /contacto/
+    quote: /cotizar/
+    thanks: /gracias/
+  common:
+    quote: Solicitar cotización
+    quote_short: Cotizar
+    quote_this: Cotizar este producto
+    whatsapp: Escribir por WhatsApp
+    call: Llamar
+    read_more: Leer más
+    see_all: Ver todo
+    view_product: Ver producto
+    all_products: Todos los productos
+    back_to: Volver a
+    published: Publicado el
+    minutes: min de lectura
+    capacities: Capacidades
+    fire_classes: Clases de fuego
+    brands: Marcas
+    applications: Aplicaciones recomendadas
+    related: También le puede interesar
+    no_posts: Muy pronto publicaremos contenido aquí.
+    share: Compartir
+    branch: Sede
+    phones: Teléfonos
+    address: Dirección
+    hours: Horario
+    how_to_get: Cómo llegar
+    follow: Síganos
+    legal: Todos los derechos reservados.
+    menu: Menú
+    close: Cerrar
+    breadcrumb_home: Inicio
+  months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+  categories:
+    extintores: Extintores
+    sistemas: Sistemas contra incendio
+    equipos: Equipo y señalización
+  sectors:
+    banca: Banca
+    industria: Industria
+    salud: Salud
+    comercio: Comercio
+    hoteleria: Hotelería
+    gobierno: Gobierno
+    educacion: Educación
+    logistica: Logística
+
+  home:
+    title: "Extintores en Honduras | Venta, recarga y mantenimiento NFPA 10"
+    description: "CCENTROSAMCI, pioneros en extintores en Honduras desde 1973. Venta, recarga y mantenimiento de extintores bajo norma NFPA 10, sistemas contra incendio y entrega a domicilio en Tegucigalpa y San Pedro Sula."
+    hero:
+      eyebrow: Desde 1973 · Pioneros en Honduras
+      title: "Protección contra incendios en la que Honduras <em>confía</em>"
+      lead: "Más de cinco décadas equipando a bancos, industrias e instituciones con extintores y sistemas contra incendio de marcas líderes, bajo la norma NFPA 10 y con entrega hasta su puerta."
+      primary: Solicitar cotización
+      secondary: WhatsApp Ventas
+      badges:
+        - NFPA 10
+        - Amerex
+        - Gloria
+      card_1: { title: Certificación NFPA 10, text: Cumplimiento al pie de la letra }
+      card_2: { title: Entrega a domicilio, text: Llevamos sus extintores hasta su puerta }
+    stats:
+      - { value: "1973", label: Año de fundación }
+      - { value: "{years}+", label: Años de experiencia }
+      - { value: NFPA 10, label: Empresa certificada }
+      - { value: "2", label: "Sedes: Tegucigalpa y San Pedro Sula" }
+    clients:
+      eyebrow: Quienes confían en nosotros
+      title: Bancos, industrias e instituciones nos confían su seguridad
+      text: "Muchos de nuestros clientes llevan años y décadas con nosotros. Esa confianza es nuestro mayor respaldo."
+    catalog:
+      eyebrow: Soluciones
+      title: Todo para proteger su empresa del fuego
+      text: Equipos de marcas reconocidas mundialmente y un servicio técnico que cumple la norma al pie de la letra.
+      items:
+        - { icon: extinguisher, title: Extintores, text: "PQS, CO₂, agua, espuma, Clase K y agente limpio, en todas las capacidades.", url: /productos/#extintores }
+        - { icon: system, title: Sistemas contra incendio, text: "Gabinetes, rociadores, detección y alarma, y supresión para cocinas.", url: /productos/#sistemas }
+        - { icon: wrench, title: Recarga y mantenimiento, text: "Inspección, mantenimiento y prueba hidrostática en taller con técnicos certificados.", url: /servicios/ }
+        - { icon: sign, title: Señalización y equipo, text: "Señalización fotoluminiscente, gabinetes, soportes y accesorios.", url: /productos/#equipos }
+    pillars:
+      eyebrow: Por qué CCENTROSAMCI
+      title: Cuando se trata de seguridad, la experiencia no se improvisa
+      items:
+        - { icon: legacy, title: Legado, text: "Desde 1973 somos los pioneros del rubro de extintores en Honduras. Más de medio siglo de experiencia respalda cada equipo que entregamos." }
+        - { icon: award, title: Prestigio, text: "Bancos, grandes empresas e instituciones nos confían su protección desde hace años, y en muchos casos, décadas." }
+        - { icon: shield, title: Calidad sin negociar, text: "Materiales y agentes extintores de calidad y marcas de prestigio como Amerex y Gloria. La calidad no se negocia porque su seguridad no se negocia." }
+        - { icon: check, title: Norma NFPA 10, text: "Contamos con certificación NFPA 10 y cumplimos la normativa al pie de la letra en cada venta, recarga y mantenimiento." }
+    nfpa:
+      eyebrow: Norma NFPA 10
+      title: Su extintor solo protege si recibe el mantenimiento correcto
+      text: "La norma NFPA 10 establece cómo y cada cuánto se inspeccionan, mantienen y prueban los extintores portátiles. Nosotros llevamos el control por usted."
+      steps:
+        - { when: Cada mes, title: Inspección visual, text: "Verificar presión, sello, ubicación y acceso libre al extintor." }
+        - { when: Cada año, title: Mantenimiento, text: "Revisión completa por técnicos certificados, con etiqueta y registro." }
+        - { when: Cada 6 años, title: Examen interno, text: "Para extintores de presión contenida de polvo químico y agente limpio." }
+        - { when: Cada 5 o 12 años, title: Prueba hidrostática, text: "Verifica que el cilindro resista la presión de trabajo con seguridad." }
+      cta: Programar mantenimiento
+    process:
+      eyebrow: Cómo trabajamos
+      title: Del diagnóstico a su puerta
+      steps:
+        - { title: Diagnóstico, text: Evaluamos sus instalaciones y el tipo de riesgo para recomendar el equipo correcto. }
+        - { title: Cotización, text: Le enviamos una propuesta clara con equipos certificados y tiempos de entrega. }
+        - { title: Taller certificado, text: Nuestros técnicos preparan, recargan y etiquetan cada extintor bajo NFPA 10. }
+        - { title: Entrega e instalación, text: Llevamos los extintores hasta su puerta y los dejamos listos para usar. }
+    brands:
+      eyebrow: Marcas de prestigio
+      title: Trabajamos con fabricantes líderes
+      text: Distribuimos y damos servicio a equipos de marcas reconocidas internacionalmente por su confiabilidad.
+    posts:
+      eyebrow: Blog y noticias
+      title: Conocimiento que salva vidas
+    faq:
+      eyebrow: Preguntas frecuentes
+      title: Resolvemos sus dudas
+      items:
+        - q: ¿Cada cuánto debo recargar o dar mantenimiento a mis extintores?
+          a: "Según la norma NFPA 10, los extintores deben inspeccionarse visualmente cada mes y recibir mantenimiento por un técnico certificado una vez al año. Además, deben recargarse siempre después de cada uso, aunque haya sido parcial."
+        - q: ¿Qué tipo de extintor necesito?
+          a: "Depende del riesgo. El de polvo químico seco ABC es el más versátil para oficinas, comercios y vehículos; el de CO₂ es ideal para equipos eléctricos y centros de datos; y el Clase K es obligatorio en cocinas comerciales. Con gusto le asesoramos sin costo."
+        - q: ¿Hacen entregas a domicilio?
+          a: "Sí. Llevamos los extintores hasta la puerta de su empresa o casa, y para clientes corporativos coordinamos el retiro y la devolución de los equipos para su mantenimiento."
+        - q: ¿Atienden en todo el país?
+          a: "Contamos con sedes en Tegucigalpa y San Pedro Sula y atendemos proyectos y empresas en toda Honduras."
+        - q: ¿Qué marcas de extintores venden?
+          a: "Trabajamos con marcas de prestigio internacional como Amerex y Gloria, además de repuestos y agentes extintores de calidad certificada."
+    cta:
+      title: ¿Su empresa está realmente protegida?
+      text: "Cuéntenos qué necesita y reciba una cotización con equipos certificados bajo NFPA 10."
+
+  about:
+    title: "Nosotros | Pioneros en extintores en Honduras desde 1973"
+    description: "Conozca la historia de CCENTROSAMCI: más de 50 años como pioneros en extintores y protección contra incendios en Honduras, con certificación NFPA 10."
+    eyebrow: Nosotros
+    heading: Más de medio siglo protegiendo a Honduras
+    lead: "Desde 1973, CCENTROSAMCI ha sido sinónimo de extintores en Honduras. Fuimos pioneros en el rubro y hoy seguimos siendo la referencia para las empresas que no están dispuestas a negociar con su seguridad."
+    story_title: Nuestra historia
+    story:
+      - "CCENTROSAMCI —Compañía Centroamericana de Servicios, Acoplamientos y Materiales Contra Incendio— nació en 1973 con una misión clara: que cada empresa y cada familia hondureña cuente con equipo confiable para enfrentar un incendio."
+      - "Desde entonces hemos crecido junto a nuestros clientes. Bancos, industrias, hospitales, comercios e instituciones nos han confiado su protección durante años y, en muchos casos, durante décadas. Esa relación de largo plazo es nuestro mayor orgullo."
+      - "Hoy operamos desde Tegucigalpa y San Pedro Sula, con taller propio, técnicos certificados y una operación de entrega que lleva los extintores hasta la puerta de cada cliente."
+    timeline_title: Nuestra trayectoria
+    timeline:
+      - { year: "1973", text: "Fundación de CCENTROSAMCI, pioneros del rubro de extintores en Honduras." }
+      - { year: "Décadas", text: "Crecemos junto a bancos, industrias e instituciones que siguen confiando en nosotros." }
+      - { year: "NFPA 10", text: "Obtenemos la certificación NFPA 10 y la aplicamos al pie de la letra en cada servicio." }
+      - { year: "Hoy", text: "Sedes en Tegucigalpa y San Pedro Sula, taller certificado y entrega a domicilio." }
+    values_title: Lo que nos define
+    mission_title: Misión
+    mission: "Proteger la vida y el patrimonio de nuestros clientes con equipos contra incendio de calidad y un servicio técnico que cumple rigurosamente la norma NFPA 10."
+    vision_title: Visión
+    vision: "Ser, como lo hemos sido desde 1973, la primera opción en protección contra incendios en Honduras y un referente en la región."
+
+  products:
+    title: "Extintores y equipo contra incendio en Honduras | Catálogo"
+    description: "Catálogo de extintores PQS ABC, CO₂, Clase K, agua, espuma y agente limpio, sistemas contra incendio y señalización. Marcas Amerex y Gloria. Cotice en línea."
+    eyebrow: Productos
+    heading: Equipo contra incendio certificado
+    lead: "Extintores y sistemas de marcas líderes, seleccionados y preparados bajo la norma NFPA 10. ¿No sabe cuál necesita? Le asesoramos sin costo."
+    filter_all: Todos
+    help_title: ¿No sabe qué extintor necesita?
+    help_text: Cuéntenos sobre su negocio y le recomendamos el equipo correcto según el tipo de riesgo.
+    classes_title: Clases de fuego
+    classes:
+      - { k: A, title: Combustibles sólidos, text: "Madera, papel, tela, plástico." }
+      - { k: B, title: Líquidos inflamables, text: "Gasolina, diésel, solventes, grasas." }
+      - { k: C, title: Equipo eléctrico energizado, text: "Tableros, motores, computadoras." }
+      - { k: D, title: Metales combustibles, text: "Magnesio, titanio, sodio." }
+      - { k: K, title: Aceites de cocina, text: "Freidoras y cocinas comerciales." }
+
+  services:
+    title: "Recarga y mantenimiento de extintores en Tegucigalpa y San Pedro Sula"
+    description: "Recarga, mantenimiento NFPA 10, prueba hidrostática, instalación de sistemas contra incendio y capacitación. Taller certificado y entrega a domicilio en Honduras."
+    eyebrow: Servicios
+    heading: Servicio técnico certificado bajo NFPA 10
+    lead: "Nuestro taller y nuestros técnicos certificados se encargan de que cada extintor funcione cuando más lo necesite. Y lo llevamos hasta su puerta."
+    items:
+      - { icon: refill, title: Recarga de extintores, text: "Recarga de todo tipo de extintores con agentes de calidad certificada, después de cada uso o según su vencimiento." }
+      - { icon: wrench, title: Mantenimiento NFPA 10, text: "Mantenimiento anual y examen interno de 6 años con etiqueta, collar de verificación y registro de servicio." }
+      - { icon: gauge, title: Prueba hidrostática, text: "Pruebas a cilindros cada 5 o 12 años según el tipo de extintor, para garantizar que resistan la presión de trabajo." }
+      - { icon: system, title: Sistemas contra incendio, text: "Suministro e instalación de gabinetes, rociadores, detección y alarma, y sistemas de supresión para cocinas." }
+      - { icon: clipboard, title: Inspección y asesoría, text: "Evaluamos sus instalaciones y le ayudamos a prepararse para inspecciones del Cuerpo de Bomberos y auditorías." }
+      - { icon: training, title: Capacitación, text: "Entrenamos a su personal en prevención y en el uso correcto de extintores, con práctica." }
+      - { icon: truck, title: Entrega a domicilio, text: "Retiramos y entregamos sus extintores en su empresa o su casa, para que su operación no se detenga." }
+      - { icon: sign, title: Señalización, text: "Señalización fotoluminiscente de rutas de evacuación, salidas y ubicación de equipo contra incendio." }
+    cta_title: Programe el mantenimiento de sus extintores
+    cta_text: Llevamos el control de sus fechas de vencimiento para que usted no tenga que hacerlo.
+
+  blog:
+    title: "Blog de seguridad contra incendios | CCENTROSAMCI"
+    description: "Guías y consejos sobre extintores, norma NFPA 10, prevención de incendios y seguridad para empresas y hogares en Honduras."
+    eyebrow: Blog
+    heading: Blog de seguridad contra incendios
+    lead: Guías prácticas sobre extintores, la norma NFPA 10 y prevención de incendios.
+  news:
+    title: "Noticias | CCENTROSAMCI"
+    description: "Noticias y novedades de CCENTROSAMCI, pioneros en extintores y protección contra incendios en Honduras."
+    eyebrow: Noticias
+    heading: Noticias y novedades
+    lead: Lo más reciente de CCENTROSAMCI.
+
+  contact:
+    title: "Contacto | Extintores en Tegucigalpa y San Pedro Sula"
+    description: "Contacte a CCENTROSAMCI en Tegucigalpa o San Pedro Sula. Teléfonos, WhatsApp de ventas, direcciones y formulario de contacto."
+    eyebrow: Contacto
+    heading: Hablemos de su seguridad
+    lead: Escríbanos, llámenos o visítenos. Respondemos a la brevedad.
+    form_title: Envíenos un mensaje
+    form_text: "¿Necesita precios o un pedido? Use el formulario de cotización para darle una respuesta más rápida."
+    quote_link: Ir al formulario de cotización
+
+  quote:
+    title: "Cotizar extintores en Honduras | Solicitud de cotización"
+    description: "Solicite una cotización de extintores, recargas, mantenimiento NFPA 10 o sistemas contra incendio. Respuesta rápida para empresas en toda Honduras."
+    eyebrow: Cotización
+    heading: Solicite su cotización
+    lead: "Entre más detalles nos comparta, más rápida y precisa será su cotización. Le respondemos en horario hábil."
+    perks:
+      - Equipos de marcas de prestigio
+      - Certificación NFPA 10
+      - Entrega a domicilio
+      - Asesoría sin costo
+    wa_text: "¿Es urgente? Escríbanos directamente por WhatsApp y le atendemos de inmediato."
+
+  thanks:
+    title: "¡Gracias! Recibimos su solicitud"
+    heading: ¡Gracias! Recibimos su solicitud
+    lead: "Un asesor de CCENTROSAMCI se comunicará con usted a la brevedad. Si su solicitud es urgente, escríbanos por WhatsApp."
+    back: Volver al inicio
+
+  notfound:
+    title: Página no encontrada
+    heading: No encontramos esta página
+    lead: Puede que el enlace haya cambiado. Estas opciones le pueden ayudar.
+
+  form:
+    required: obligatorio
+    optional: opcional
+    name: Nombre completo
+    company: Empresa o institución
+    email: Correo electrónico
+    phone: Teléfono / WhatsApp
+    city: Ciudad
+    message: Mensaje
+    topic: ¿Sobre qué nos escribe?
+    topics: [Información general, Productos, Servicio técnico, Recarga o mantenimiento, Trabajar con nosotros, Otro]
+    send: Enviar mensaje
+    sending: Enviando…
+    privacy: "Usaremos sus datos solo para responder a su solicitud."
+    subject_contact: "Nuevo mensaje desde el sitio web"
+    # Cotización
+    step_1: Sus datos
+    step_2: Lo que necesita
+    step_3: Detalles del pedido
+    client_type: Tipo de cliente
+    client_types: [Empresa privada, Banco o institución financiera, Gobierno o institución pública, Hospital o centro de salud, Centro educativo, Persona particular]
+    position: Cargo
+    rtn: RTN (para facturación)
+    department: Departamento
+    departments: [Atlántida, Choluteca, Colón, Comayagua, Copán, Cortés, El Paraíso, Francisco Morazán, Gracias a Dios, Intibucá, Islas de la Bahía, La Paz, Lempira, Ocotepeque, Olancho, Santa Bárbara, Valle, Yoro]
+    need: ¿Qué necesita?
+    needs:
+      - { v: compra, label: Compra de extintores nuevos }
+      - { v: recarga, label: Recarga o mantenimiento }
+      - { v: sistema, label: Sistema contra incendio }
+      - { v: inspeccion, label: Inspección o asesoría NFPA 10 }
+      - { v: capacitacion, label: Capacitación }
+      - { v: senalizacion, label: Señalización }
+    facility: Tipo de instalación
+    facilities: [Oficina, Banco o agencia, Industria o planta, Bodega o centro de distribución, Comercio o tienda, Restaurante o cocina comercial, Hospital o clínica, Centro educativo, Hotel, Residencia, Vehículo o flota, Otro]
+    items_title: Productos y cantidades
+    items_hint: Agregue cada tipo de extintor o producto que necesita.
+    product: Producto
+    capacity: Capacidad
+    qty: Cantidad
+    add_item: Agregar otro producto
+    remove_item: Quitar
+    products_list:
+      - Extintor PQS ABC (polvo químico seco)
+      - Extintor CO₂ (dióxido de carbono)
+      - Extintor de agua presurizada
+      - Extintor de espuma AFFF
+      - Extintor Clase K (cocinas)
+      - Extintor de agente limpio
+      - Extintor rodante (carretilla)
+      - Extintor para vehículo
+      - Gabinete contra incendio
+      - Señalización
+      - Otro / no estoy seguro
+    capacities_list: ["2.5 lb", "5 lb", "10 lb", "15 lb", "20 lb", "50 lb", "150 lb", "2.5 gal", "6 L", No estoy seguro]
+    existing: ¿Cuántos extintores tiene actualmente? (para recarga o mantenimiento)
+    timeline: ¿Para cuándo lo necesita?
+    timelines:
+      - { v: inmediato, label: De inmediato (esta semana) }
+      - { v: mes, label: Este mes }
+      - { v: trimestre, label: En 1 a 3 meses }
+      - { v: evaluando, label: Solo estoy evaluando opciones }
+    inspection: ¿Tiene una inspección de Bomberos o auditoría próxima?
+    opt_yes: Sí
+    opt_no: "No"
+    delivery: Necesito entrega a domicilio
+    install: Necesito instalación
+    invoice: Necesito factura con RTN
+    details: Detalles adicionales
+    details_ph: "Dirección de entrega, medidas del área, número de pisos, fecha límite, etc."
+    send_quote: Enviar solicitud de cotización
+    subject_quote: "Solicitud de cotización"
+    priority: Prioridad
+    priority_high: ALTA
+    priority_mid: MEDIA
+    priority_low: BAJA
+    autoresponse: "Gracias por contactar a CCENTROSAMCI. Recibimos su solicitud de cotización y un asesor se comunicará con usted a la brevedad. Si es urgente, escríbanos por WhatsApp al +504 9358-0119."
+
+en:
+  locale: en_US
+  lang_name: English
+  switch_label: Español
+  skip: Skip to content
+  tagline: Pioneers in fire extinguishers and fire protection in Honduras since 1973
+  nav:
+    home: { label: Home, url: /en/ }
+    items:
+      - { label: About, url: /en/about/ }
+      - { label: Products, url: /en/products/ }
+      - { label: Services, url: /en/services/ }
+      - { label: Clients, url: /en/#clients }
+      - { label: Blog, url: /en/blog/ }
+      - { label: News, url: /en/news/ }
+      - { label: Contact, url: /en/contact/ }
+    cta: { label: Get a quote, url: /en/quote/ }
+  urls:
+    home: /en/
+    about: /en/about/
+    products: /en/products/
+    services: /en/services/
+    blog: /en/blog/
+    news: /en/news/
+    contact: /en/contact/
+    quote: /en/quote/
+    thanks: /en/thank-you/
+  common:
+    quote: Request a quote
+    quote_short: Get a quote
+    quote_this: Quote this product
+    whatsapp: Message us on WhatsApp
+    call: Call
+    read_more: Read more
+    see_all: See all
+    view_product: View product
+    all_products: All products
+    back_to: Back to
+    published: Published on
+    minutes: min read
+    capacities: Capacities
+    fire_classes: Fire classes
+    brands: Brands
+    applications: Recommended applications
+    related: You may also like
+    no_posts: We will publish content here very soon.
+    share: Share
+    branch: Branch
+    phones: Phone numbers
+    address: Address
+    hours: Opening hours
+    how_to_get: Get directions
+    follow: Follow us
+    legal: All rights reserved.
+    menu: Menu
+    close: Close
+    breadcrumb_home: Home
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  categories:
+    extintores: Fire extinguishers
+    sistemas: Fire protection systems
+    equipos: Equipment & signage
+  sectors:
+    banca: Banking
+    industria: Industry
+    salud: Healthcare
+    comercio: Retail
+    hoteleria: Hospitality
+    gobierno: Government
+    educacion: Education
+    logistica: Logistics
+
+  home:
+    title: "Fire Extinguishers in Honduras | Sales, Refill & NFPA 10 Maintenance"
+    description: "CCENTROSAMCI, pioneers in fire extinguishers in Honduras since 1973. Fire extinguisher sales, refill and NFPA 10 maintenance, fire protection systems and delivery in Tegucigalpa and San Pedro Sula."
+    hero:
+      eyebrow: Since 1973 · Pioneers in Honduras
+      title: "Fire protection Honduras <em>trusts</em>"
+      lead: "For more than five decades we have equipped banks, industries and institutions with fire extinguishers and fire protection systems from leading brands, following NFPA 10 and delivered right to their door."
+      primary: Request a quote
+      secondary: Sales WhatsApp
+      badges:
+        - NFPA 10
+        - Amerex
+        - Gloria
+      card_1: { title: NFPA 10 certified, text: We follow the standard to the letter }
+      card_2: { title: Door-to-door delivery, text: We bring your extinguishers to you }
+    stats:
+      - { value: "1973", label: Year founded }
+      - { value: "{years}+", label: Years of experience }
+      - { value: NFPA 10, label: Certified company }
+      - { value: "2", label: "Branches: Tegucigalpa & San Pedro Sula" }
+    clients:
+      eyebrow: Trusted by
+      title: Banks, industries and institutions trust us with their safety
+      text: "Many of our clients have been with us for years, even decades. That trust is our strongest credential."
+    catalog:
+      eyebrow: Solutions
+      title: Everything you need to protect your business from fire
+      text: World-renowned equipment and a technical service that follows the standard to the letter.
+      items:
+        - { icon: extinguisher, title: Fire extinguishers, text: "Dry chemical, CO₂, water, foam, Class K and clean agent, in every size.", url: /en/products/#extintores }
+        - { icon: system, title: Fire protection systems, text: "Hose cabinets, sprinklers, detection and alarm, and kitchen suppression.", url: /en/products/#sistemas }
+        - { icon: wrench, title: Refill & maintenance, text: "Inspection, maintenance and hydrostatic testing by certified technicians.", url: /en/services/ }
+        - { icon: sign, title: Signage & equipment, text: "Photoluminescent signage, cabinets, brackets and accessories.", url: /en/products/#equipos }
+    pillars:
+      eyebrow: Why CCENTROSAMCI
+      title: When it comes to safety, experience cannot be improvised
+      items:
+        - { icon: legacy, title: Legacy, text: "Since 1973 we have been the pioneers of the fire extinguisher industry in Honduras. Over half a century of experience stands behind every unit we deliver." }
+        - { icon: award, title: Prestige, text: "Banks, major companies and institutions have trusted us with their protection for years, and in many cases, decades." }
+        - { icon: shield, title: Uncompromising quality, text: "Quality materials and extinguishing agents from prestigious brands such as Amerex and Gloria. We never compromise on quality because your safety is not negotiable." }
+        - { icon: check, title: NFPA 10 standard, text: "We hold NFPA 10 certification and follow the standard to the letter in every sale, refill and maintenance service." }
+    nfpa:
+      eyebrow: NFPA 10 standard
+      title: An extinguisher only protects you if it is properly maintained
+      text: "NFPA 10 defines how and how often portable fire extinguishers must be inspected, maintained and tested. We keep track of it for you."
+      steps:
+        - { when: Monthly, title: Visual inspection, text: "Check pressure, seal, location and clear access to the extinguisher." }
+        - { when: Yearly, title: Maintenance, text: "Full service by certified technicians, with tag and service record." }
+        - { when: Every 6 years, title: Internal examination, text: "For stored-pressure dry chemical and clean agent extinguishers." }
+        - { when: Every 5 or 12 years, title: Hydrostatic test, text: "Confirms the cylinder safely withstands its working pressure." }
+      cta: Schedule maintenance
+    process:
+      eyebrow: How we work
+      title: From assessment to your door
+      steps:
+        - { title: Assessment, text: We evaluate your facilities and fire risks to recommend the right equipment. }
+        - { title: Quote, text: You receive a clear proposal with certified equipment and delivery times. }
+        - { title: Certified workshop, text: "Our technicians prepare, refill and tag every extinguisher under NFPA 10." }
+        - { title: Delivery & installation, text: We bring the extinguishers to your door, ready to use. }
+    brands:
+      eyebrow: Prestigious brands
+      title: We work with leading manufacturers
+      text: We distribute and service equipment from internationally recognized brands known for their reliability.
+    posts:
+      eyebrow: Blog & news
+      title: Knowledge that saves lives
+    faq:
+      eyebrow: FAQ
+      title: Frequently asked questions
+      items:
+        - q: How often should my fire extinguishers be refilled or serviced?
+          a: "Under NFPA 10, extinguishers must be visually inspected every month and serviced by a certified technician once a year. They must also be recharged after every use, even a partial one."
+        - q: Which fire extinguisher do I need?
+          a: "It depends on the hazard. ABC dry chemical is the most versatile for offices, shops and vehicles; CO₂ is ideal for electrical equipment and data centers; and Class K is required in commercial kitchens. We are happy to advise you at no cost."
+        - q: Do you deliver?
+          a: "Yes. We bring the extinguishers to your business or home, and for corporate clients we coordinate pickup and return of units for maintenance."
+        - q: Do you serve the whole country?
+          a: "We have branches in Tegucigalpa and San Pedro Sula and serve companies and projects throughout Honduras."
+        - q: Which brands do you sell?
+          a: "We work with internationally recognized brands such as Amerex and Gloria, along with certified-quality spare parts and extinguishing agents."
+    cta:
+      title: Is your business truly protected?
+      text: "Tell us what you need and receive a quote for NFPA 10 certified equipment."
+
+  about:
+    title: "About us | Fire extinguisher pioneers in Honduras since 1973"
+    description: "The story of CCENTROSAMCI: more than 50 years as pioneers in fire extinguishers and fire protection in Honduras, NFPA 10 certified."
+    eyebrow: About us
+    heading: Over half a century protecting Honduras
+    lead: "Since 1973, CCENTROSAMCI has been synonymous with fire extinguishers in Honduras. We pioneered the industry, and today we remain the benchmark for companies that will not compromise on safety."
+    story_title: Our story
+    story:
+      - "CCENTROSAMCI (Compañía Centroamericana de Servicios, Acoplamientos y Materiales Contra Incendio) was founded in 1973 with a clear mission: to make sure every Honduran business and family has reliable equipment to fight a fire."
+      - "We have grown alongside our clients ever since. Banks, industries, hospitals, retailers and institutions have trusted us with their protection for years and, in many cases, for decades. That long-term relationship is our greatest source of pride."
+      - "Today we operate from Tegucigalpa and San Pedro Sula, with our own workshop, certified technicians and a delivery operation that brings extinguishers right to each client's door."
+    timeline_title: Our journey
+    timeline:
+      - { year: "1973", text: "CCENTROSAMCI is founded, pioneering the fire extinguisher industry in Honduras." }
+      - { year: "Decades", text: "We grow alongside banks, industries and institutions that still trust us today." }
+      - { year: "NFPA 10", text: "We earn NFPA 10 certification and apply it to the letter in every service." }
+      - { year: "Today", text: "Branches in Tegucigalpa and San Pedro Sula, a certified workshop and door-to-door delivery." }
+    values_title: What defines us
+    mission_title: Mission
+    mission: "To protect our clients' lives and property with quality fire protection equipment and a technical service that rigorously follows NFPA 10."
+    vision_title: Vision
+    vision: "To remain, as we have been since 1973, the first choice in fire protection in Honduras and a benchmark in the region."
+
+  products:
+    title: "Fire Extinguishers & Fire Protection Equipment in Honduras | Catalog"
+    description: "Catalog of ABC dry chemical, CO₂, Class K, water, foam and clean agent extinguishers, fire protection systems and signage. Amerex and Gloria brands. Request a quote online."
+    eyebrow: Products
+    heading: Certified fire protection equipment
+    lead: "Extinguishers and systems from leading brands, selected and prepared under NFPA 10. Not sure which one you need? We will advise you at no cost."
+    filter_all: All
+    help_title: Not sure which extinguisher you need?
+    help_text: Tell us about your business and we will recommend the right equipment for your fire risk.
+    classes_title: Fire classes
+    classes:
+      - { k: A, title: Ordinary combustibles, text: "Wood, paper, cloth, plastic." }
+      - { k: B, title: Flammable liquids, text: "Gasoline, diesel, solvents, grease." }
+      - { k: C, title: Energized electrical equipment, text: "Panels, motors, computers." }
+      - { k: D, title: Combustible metals, text: "Magnesium, titanium, sodium." }
+      - { k: K, title: Cooking oils, text: "Fryers and commercial kitchens." }
+
+  services:
+    title: "Fire Extinguisher Refill & Maintenance in Tegucigalpa and San Pedro Sula"
+    description: "Fire extinguisher refill, NFPA 10 maintenance, hydrostatic testing, fire protection system installation and training. Certified workshop and delivery in Honduras."
+    eyebrow: Services
+    heading: Certified technical service under NFPA 10
+    lead: "Our workshop and certified technicians make sure every extinguisher works when you need it most. And we bring it right to your door."
+    items:
+      - { icon: refill, title: Extinguisher refill, text: "Refill of all types of extinguishers with certified-quality agents, after each use or when due." }
+      - { icon: wrench, title: NFPA 10 maintenance, text: "Annual maintenance and 6-year internal examination, with tag, verification collar and service record." }
+      - { icon: gauge, title: Hydrostatic testing, text: "Cylinder testing every 5 or 12 years depending on the extinguisher type, to ensure it withstands working pressure." }
+      - { icon: system, title: Fire protection systems, text: "Supply and installation of hose cabinets, sprinklers, detection and alarm, and kitchen suppression systems." }
+      - { icon: clipboard, title: Inspection & consulting, text: "We assess your facilities and help you prepare for Fire Department inspections and audits." }
+      - { icon: training, title: Training, text: "Hands-on training for your staff in fire prevention and the correct use of extinguishers." }
+      - { icon: truck, title: Door-to-door delivery, text: "We pick up and deliver your extinguishers at your business or home, so your operation never stops." }
+      - { icon: sign, title: Signage, text: "Photoluminescent signage for evacuation routes, exits and fire equipment locations." }
+    cta_title: Schedule your extinguisher maintenance
+    cta_text: We keep track of your due dates so you don't have to.
+
+  blog:
+    title: "Fire Safety Blog | CCENTROSAMCI"
+    description: "Guides and tips about fire extinguishers, the NFPA 10 standard, fire prevention and safety for businesses and homes in Honduras."
+    eyebrow: Blog
+    heading: Fire safety blog
+    lead: Practical guides on fire extinguishers, NFPA 10 and fire prevention.
+  news:
+    title: "News | CCENTROSAMCI"
+    description: "News and updates from CCENTROSAMCI, pioneers in fire extinguishers and fire protection in Honduras."
+    eyebrow: News
+    heading: News & updates
+    lead: The latest from CCENTROSAMCI.
+
+  contact:
+    title: "Contact | Fire Extinguishers in Tegucigalpa and San Pedro Sula"
+    description: "Contact CCENTROSAMCI in Tegucigalpa or San Pedro Sula. Phone numbers, sales WhatsApp, addresses and contact form."
+    eyebrow: Contact
+    heading: Let's talk about your safety
+    lead: Write to us, call us or visit us. We will get back to you shortly.
+    form_title: Send us a message
+    form_text: "Need prices or want to place an order? Use the quote form so we can reply faster."
+    quote_link: Go to the quote form
+
+  quote:
+    title: "Fire Extinguisher Quote in Honduras | Request a Quote"
+    description: "Request a quote for fire extinguishers, refills, NFPA 10 maintenance or fire protection systems. Fast response for businesses throughout Honduras."
+    eyebrow: Quote
+    heading: Request your quote
+    lead: "The more details you share, the faster and more accurate your quote will be. We reply during business hours."
+    perks:
+      - Prestigious brands
+      - NFPA 10 certified
+      - Door-to-door delivery
+      - Free advice
+    wa_text: "Urgent? Message us directly on WhatsApp and we will help you right away."
+
+  thanks:
+    title: "Thank you! We received your request"
+    heading: Thank you! We received your request
+    lead: "A CCENTROSAMCI advisor will contact you shortly. If your request is urgent, message us on WhatsApp."
+    back: Back to home
+
+  notfound:
+    title: Page not found
+    heading: We couldn't find this page
+    lead: The link may have changed. These options may help.
+
+  form:
+    required: required
+    optional: optional
+    name: Full name
+    company: Company or institution
+    email: Email
+    phone: Phone / WhatsApp
+    city: City
+    message: Message
+    topic: What is your message about?
+    topics: [General information, Products, Technical service, Refill or maintenance, Careers, Other]
+    send: Send message
+    sending: Sending…
+    privacy: "We will only use your information to respond to your request."
+    subject_contact: "New message from the website (EN)"
+    step_1: Your details
+    step_2: What you need
+    step_3: Order details
+    client_type: Client type
+    client_types: [Private company, Bank or financial institution, Government or public institution, Hospital or healthcare, School or university, Individual]
+    position: Job title
+    rtn: RTN (tax ID for invoicing)
+    department: Department (state)
+    departments: [Atlántida, Choluteca, Colón, Comayagua, Copán, Cortés, El Paraíso, Francisco Morazán, Gracias a Dios, Intibucá, Islas de la Bahía, La Paz, Lempira, Ocotepeque, Olancho, Santa Bárbara, Valle, Yoro]
+    need: What do you need?
+    needs:
+      - { v: compra, label: New fire extinguishers }
+      - { v: recarga, label: Refill or maintenance }
+      - { v: sistema, label: Fire protection system }
+      - { v: inspeccion, label: NFPA 10 inspection or consulting }
+      - { v: capacitacion, label: Training }
+      - { v: senalizacion, label: Signage }
+    facility: Facility type
+    facilities: [Office, Bank or branch, Industrial plant, Warehouse or distribution center, Retail store, Restaurant or commercial kitchen, Hospital or clinic, School, Hotel, Home, Vehicle or fleet, Other]
+    items_title: Products and quantities
+    items_hint: Add each type of extinguisher or product you need.
+    product: Product
+    capacity: Size
+    qty: Quantity
+    add_item: Add another product
+    remove_item: Remove
+    products_list:
+      - ABC dry chemical extinguisher
+      - CO₂ extinguisher
+      - Pressurized water extinguisher
+      - AFFF foam extinguisher
+      - Class K extinguisher (kitchens)
+      - Clean agent extinguisher
+      - Wheeled extinguisher
+      - Vehicle extinguisher
+      - Fire hose cabinet
+      - Signage
+      - Other / not sure
+    capacities_list: ["2.5 lb", "5 lb", "10 lb", "15 lb", "20 lb", "50 lb", "150 lb", "2.5 gal", "6 L", Not sure]
+    existing: How many extinguishers do you currently have? (for refill or maintenance)
+    timeline: When do you need it?
+    timelines:
+      - { v: inmediato, label: Right away (this week) }
+      - { v: mes, label: This month }
+      - { v: trimestre, label: In 1 to 3 months }
+      - { v: evaluando, label: Just evaluating options }
+    inspection: Do you have an upcoming Fire Department inspection or audit?
+    opt_yes: "Yes"
+    opt_no: "No"
+    delivery: I need delivery
+    install: I need installation
+    invoice: I need an invoice with RTN
+    details: Additional details
+    details_ph: "Delivery address, area size, number of floors, deadline, etc."
+    send_quote: Send quote request
+    subject_quote: "Quote request (EN)"
+    priority: Priority
+    priority_high: HIGH
+    priority_mid: MEDIUM
+    priority_low: LOW
+    autoresponse: "Thank you for contacting CCENTROSAMCI. We received your quote request and an advisor will contact you shortly. If it is urgent, message us on WhatsApp at +504 9358-0119."

@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign docs = site.pages | concat: site.posts | concat: site.products -%}
+{%- for d in docs -%}
+  {%- unless d.url contains '.xml' or d.url contains '.txt' or d.url contains '.webmanifest' or d.url contains '.css' or d.url contains '.js' or d.sitemap == false or d.noindex or d.url == '/404.html' -%}
+  {%- if d.lang == 'en' -%}{%- assign other = 'es' -%}{%- else -%}{%- assign other = 'en' -%}{%- endif -%}
+  {%- assign alt = nil -%}
+  {%- if d.ref -%}{%- assign alt = docs | where: "ref", d.ref | where: "lang", other | first -%}{%- endif %}
+  <url>
+    <loc>{{ site.url }}{{ d.url }}</loc>
+    {%- if d.last_modified_at %}<lastmod>{{ d.last_modified_at | date_to_xmlschema }}</lastmod>{% elsif d.date %}<lastmod>{{ d.date | date_to_xmlschema }}</lastmod>{% else %}<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>{% endif %}
+    {%- if alt %}
+    <xhtml:link rel="alternate" hreflang="{{ d.lang }}" href="{{ site.url }}{{ d.url }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ other }}" href="{{ site.url }}{{ alt.url }}"/>
+    {%- endif %}
+    <priority>{% if d.url == '/' or d.url == '/en/' %}1.0{% elsif d.layout == 'product' or d.layout == 'products' or d.layout == 'quote' %}0.9{% elsif d.layout == 'post' %}0.6{% else %}0.8{% endif %}</priority>
+  </url>
+  {%- endunless -%}
+{%- endfor %}
+</urlset>

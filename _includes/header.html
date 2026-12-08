@@ -1,0 +1,43 @@
+{%- assign c = site.data.company -%}
+{%- assign tgu = c.branches[0] -%}{%- assign sps = c.branches[1] -%}
+<div class="topbar">
+  <div class="container topbar__in">
+    <div class="topbar__contact">
+      <a href="tel:+504{{ tgu.phones.first | remove: '-' }}">{% include icon.html name="phone" %}<span><strong>TGU</strong> {{ tgu.phones.first }}</span></a>
+      <a href="tel:+504{{ sps.phones.first | remove: '-' }}" class="hide-sm"><span><strong>SPS</strong> {{ sps.phones.first }}</span></a>
+      <a href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}<span>{{ c.whatsapp.display }}</span></a>
+    </div>
+    <div class="topbar__right">
+      <span class="topbar__since hide-sm">{{ t.tagline }}</span>
+      <a href="{{ c.social.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icon.html name="facebook" %}</a>
+      <a href="{{ c.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{% include icon.html name="instagram" %}</a>
+      <a class="lang-switch" href="{{ alt_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}">{% include icon.html name="globe" %}<span>{{ t.switch_label }}</span></a>
+    </div>
+  </div>
+</div>
+<header class="site-header" data-header>
+  <div class="container site-header__in">
+    <a class="brand" href="{{ t.urls.home }}" aria-label="CCENTROSAMCI – {{ t.nav.home.label }}">
+      <img src="/assets/img/brand/logo-mark-dark.svg" alt="CCENTROSAMCI" width="220" height="46">
+    </a>
+    <nav class="nav" id="site-nav" aria-label="{{ t.common.menu }}" data-nav>
+      <ul class="nav__list">
+        {%- for item in t.nav.items %}
+        <li><a href="{{ item.url }}"{% unless item.url contains '#' %}{% if page.url contains item.url %} class="is-active" aria-current="page"{% endif %}{% endunless %}>{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+      <div class="nav__mobile-extra">
+        <a class="btn btn--primary btn--block" href="{{ t.nav.cta.url }}">{{ t.common.quote }}</a>
+        <a class="btn btn--ghost-dark btn--block" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ c.whatsapp.display }}</a>
+        <a class="nav__lang" href="{{ alt_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}">{% include icon.html name="globe" %} {{ t.switch_label }}</a>
+      </div>
+    </nav>
+    <div class="site-header__actions">
+      <a class="btn btn--primary btn--sm hide-md" href="{{ t.nav.cta.url }}">{{ t.nav.cta.label }} {% include icon.html name="arrow" %}</a>
+      <button class="burger" type="button" aria-controls="site-nav" aria-expanded="false" data-burger>
+        <span class="sr-only">{{ t.common.menu }}</span>
+        <span class="burger__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>

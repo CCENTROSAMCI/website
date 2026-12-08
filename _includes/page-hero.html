@@ -1,0 +1,25 @@
+{%- comment -%} Cabecera de páginas internas. Parámetros: eyebrow, title, lead, crumb {%- endcomment -%}
+<section class="page-hero">
+  <div class="page-hero__bg" aria-hidden="true"><img src="/assets/img/brand/emblem-white.svg" alt="" width="520" height="520"></div>
+  <div class="container page-hero__in">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="{{ t.urls.home }}">{{ t.common.breadcrumb_home }}</a>
+      {%- if include.parent_url %}<span aria-hidden="true">/</span><a href="{{ include.parent_url }}">{{ include.parent_label }}</a>{% endif %}
+      <span aria-hidden="true">/</span><span aria-current="page">{{ include.crumb | default: include.eyebrow }}</span>
+    </nav>
+    {%- if include.eyebrow %}<p class="eyebrow eyebrow--light">{{ include.eyebrow }}</p>{% endif %}
+    <h1 class="page-hero__title">{{ include.title }}</h1>
+    {%- if include.lead %}<p class="page-hero__lead">{{ include.lead }}</p>{% endif %}
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":{{ t.common.breadcrumb_home | jsonify }},"item":"{{ site.url }}{{ t.urls.home }}"},
+ {%- if include.parent_url %}
+ {"@type":"ListItem","position":2,"name":{{ include.parent_label | jsonify }},"item":"{{ site.url }}{{ include.parent_url }}"},
+ {"@type":"ListItem","position":3,"name":{{ include.crumb | default: include.eyebrow | jsonify }},"item":"{{ site.url }}{{ page.url }}"}
+ {%- else %}
+ {"@type":"ListItem","position":2,"name":{{ include.crumb | default: include.eyebrow | jsonify }},"item":"{{ site.url }}{{ page.url }}"}
+ {%- endif %}
+]}
+</script>

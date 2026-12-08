@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign ct = t.contact -%}{%- assign f = t.form -%}{%- assign c = site.data.company -%}
+{% include page-hero.html eyebrow=ct.eyebrow title=ct.heading lead=ct.lead %}
+<section class="section">
+  <div class="container contact">
+    <div class="contact__info">
+      <a class="contact-wa" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">
+        <span class="contact-wa__icon">{% include icon.html name="whatsapp" %}</span>
+        <span><small>{% if page.lang == 'en' %}{{ c.whatsapp.label_en }}{% else %}{{ c.whatsapp.label_es }}{% endif %}</small><strong>{{ c.whatsapp.display }}</strong></span>
+        {% include icon.html name="arrow" %}
+      </a>
+      {%- for b in c.branches %}
+      <article class="card branch">
+        <p class="eyebrow">{{ t.common.branch }}</p>
+        <h2 class="branch__city">{{ b.city }}</h2>
+        <ul class="branch__list">
+          <li>{% include icon.html name="pin" %}<span>{{ b.address }}, {{ b.city }}, {{ b.department }}, Honduras</span></li>
+          <li>{% include icon.html name="phone" %}<span>{% for p in b.phones %}<a href="tel:+504{{ p | remove: '-' }}">(504) {{ p }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</span></li>
+          {%- assign hk = 'hours_' | append: page.lang -%}
+          {%- if b[hk] and b[hk] != "" %}<li>{% include icon.html name="clock" %}<span>{{ b[hk] }}</span></li>{% endif %}
+        </ul>
+        <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query={{ b.map_query | url_encode }}" target="_blank" rel="noopener">{{ t.common.how_to_get }} {% include icon.html name="arrow" %}</a>
+      </article>
+      {%- endfor %}
+      <div class="contact__social">
+        <p class="eyebrow">{{ t.common.follow }}</p>
+        <a href="{{ c.social.facebook }}" target="_blank" rel="noopener">{% include icon.html name="facebook" %} /centrosamci</a>
+        <a href="{{ c.social.instagram }}" target="_blank" rel="noopener">{% include icon.html name="instagram" %} @centrosamci</a>
+      </div>
+    </div>
+
+    <div class="card form-card">
+      <h2 class="form-card__title">{{ ct.form_title }}</h2>
+      <p class="form-note">{{ ct.form_text }} <a href="{{ t.urls.quote }}">{{ ct.quote_link }} →</a></p>
+      <form class="form" action="https://formsubmit.co/{{ c.form_email }}" method="POST" data-form>
+        {% include form-hidden.html subject=f.subject_contact %}
+        <input type="hidden" name="Tipo de formulario" value="Contacto general">
+        <div class="form-row">
+          <div class="field"><label for="c-name">{{ f.name }} <span class="req">*</span></label><input id="c-name" name="Nombre" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="c-company">{{ f.company }} <span class="opt">({{ f.optional }})</span></label><input id="c-company" name="Empresa" type="text" autocomplete="organization"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="c-email">{{ f.email }} <span class="req">*</span></label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-phone">{{ f.phone }} <span class="req">*</span></label><input id="c-phone" name="Teléfono" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="c-city">{{ f.city }} <span class="opt">({{ f.optional }})</span></label><input id="c-city" name="Ciudad" type="text" autocomplete="address-level2"></div>
+          <div class="field"><label for="c-topic">{{ f.topic }}</label>
+            <select id="c-topic" name="Asunto">{% for o in f.topics %}<option>{{ o }}</option>{% endfor %}</select></div>
+        </div>
+        <div class="field"><label for="c-msg">{{ f.message }} <span class="req">*</span></label><textarea id="c-msg" name="Mensaje" rows="5" required></textarea></div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit" data-sending="{{ f.sending }}">{{ f.send }} {% include icon.html name="arrow" %}</button>
+        <p class="form-privacy">{{ f.privacy }}</p>
+      </form>
+    </div>
+  </div>
+</section>

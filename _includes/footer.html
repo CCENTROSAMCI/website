@@ -1,0 +1,54 @@
+{%- assign c = site.data.company -%}
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/img/brand/logo-mark-white.svg" alt="CCENTROSAMCI" width="240" height="50">
+        <p>{{ t.tagline }}.</p>
+        <p class="footer-legal-name">{{ c.legal_name }}</p>
+        <div class="footer-social">
+          <a href="{{ c.social.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icon.html name="facebook" %}</a>
+          <a href="{{ c.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{% include icon.html name="instagram" %}</a>
+          <a href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener" aria-label="WhatsApp">{% include icon.html name="whatsapp" %}</a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer">
+        <p class="footer-col__title">CCENTROSAMCI</p>
+        <ul>
+          <li><a href="{{ t.urls.about }}">{{ t.about.eyebrow }}</a></li>
+          <li><a href="{{ t.urls.products }}">{{ t.products.eyebrow }}</a></li>
+          <li><a href="{{ t.urls.services }}">{{ t.services.eyebrow }}</a></li>
+          <li><a href="{{ t.urls.blog }}">{{ t.blog.eyebrow }}</a></li>
+          <li><a href="{{ t.urls.news }}">{{ t.news.eyebrow }}</a></li>
+          <li><a href="{{ t.urls.contact }}">{{ t.contact.eyebrow }}</a></li>
+          <li><a href="{{ t.urls.quote }}">{{ t.common.quote }}</a></li>
+        </ul>
+      </nav>
+
+      {%- for b in c.branches %}
+      <div class="footer-col">
+        <p class="footer-col__title">{{ b.city }}</p>
+        <ul class="footer-contact">
+          <li>{% include icon.html name="pin" %}<span>{{ b.address }}, {{ b.city }}, Honduras</span></li>
+          <li>{% include icon.html name="phone" %}<span>{% for p in b.phones %}<a href="tel:+504{{ p | remove: '-' }}">{{ p }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</span></li>
+          {%- assign hours_key = 'hours_' | append: page.lang -%}
+          {%- if b[hours_key] != "" and b[hours_key] %}
+          <li>{% include icon.html name="clock" %}<span>{{ b[hours_key] }}</span></li>
+          {%- endif %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {{ site.time | date: "%Y" }} CCENTROSAMCI. {{ t.common.legal }}</p>
+      <p><a href="{{ alt_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}">{% include icon.html name="globe" %} {{ t.switch_label }}</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/{{ c.whatsapp.number }}?text={% if page.lang == 'en' %}Hello%20CCENTROSAMCI%2C%20I%27d%20like%20a%20quote.{% else %}Hola%20CCENTROSAMCI%2C%20quisiera%20una%20cotizaci%C3%B3n.{% endif %}" target="_blank" rel="noopener" aria-label="{{ t.common.whatsapp }}">
+  {% include icon.html name="whatsapp" %}
+  <span class="wa-float__label">{{ t.common.whatsapp }}</span>
+</a>

@@ -1,0 +1,58 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign c = site.data.company -%}
+{%- assign cat_label = t.categories[page.category] -%}
+{% include page-hero.html eyebrow=cat_label title=page.title lead=page.summary parent_url=t.urls.products parent_label=t.products.eyebrow crumb=page.title %}
+<section class="section">
+  <div class="container product">
+    <div class="product__media">
+      {%- assign _img = page.image | default: "" -%}{%- if _img != "" %}
+      <img src="{{ page.image }}" alt="{{ page.title }}" width="600" height="600">
+      {%- else %}
+      {% include illustration.html variant=page.illustration label=page.illustration_label alt=page.title %}
+      {%- endif %}
+      {%- if page.fire_classes %}
+      <ul class="classes classes--lg" aria-label="{{ t.common.fire_classes }}">{% for k in page.fire_classes %}<li class="class class--{{ k | downcase }}">{{ k }}</li>{% endfor %}</ul>
+      {%- endif %}
+    </div>
+    <div class="product__info">
+      <dl class="specs">
+        {%- if page.capacities %}<div><dt>{{ t.common.capacities }}</dt><dd>{% for x in page.capacities %}<span class="spec-chip">{{ x }}</span>{% endfor %}</dd></div>{% endif %}
+        {%- if page.fire_classes %}<div><dt>{{ t.common.fire_classes }}</dt><dd>{{ page.fire_classes | join: " · " }}</dd></div>{% endif %}
+        {%- if page.brands %}<div><dt>{{ t.common.brands }}</dt><dd>{{ page.brands | join: " · " }}</dd></div>{% endif %}
+        <div><dt>{% if page.lang == 'en' %}Standard{% else %}Norma{% endif %}</dt><dd>NFPA 10</dd></div>
+      </dl>
+      {%- if page.applications %}
+      <h2 class="h4">{{ t.common.applications }}</h2>
+      <ul class="ticks">{% for a in page.applications %}<li>{% include icon.html name="check" %}{{ a }}</li>{% endfor %}</ul>
+      {%- endif %}
+      <div class="product__actions">
+        <a class="btn btn--primary btn--lg" href="{{ t.urls.quote }}?producto={{ page.ref }}">{{ t.common.quote_this }} {% include icon.html name="arrow" %}</a>
+        <a class="btn btn--whatsapp btn--lg" href="https://wa.me/{{ c.whatsapp.number }}?text={{ page.title | prepend: ': ' | prepend: t.common.quote | url_encode }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} WhatsApp</a>
+      </div>
+      <div class="prose product__body">{{ content }}</div>
+    </div>
+  </div>
+</section>
+{%- assign related = site.products | where: "lang", page.lang | where: "category", page.category | sort: "order" -%}
+{%- if related.size > 1 %}
+<section class="section section--alt">
+  <div class="container">
+    <h2 class="section-title">{{ t.common.related }}</h2>
+    <div class="grid grid--3 mt-lg">
+      {%- assign shown = 0 -%}
+      {%- for p in related %}{% if p.url != page.url and shown < 3 %}{% include product-card.html product=p %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+{% include cta-band.html %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":{{ page.title | jsonify }},"description":{{ page.summary | jsonify }},
+"image":"{% assign _img = page.image | default: "" %}{% if _img != "" %}{{ site.url }}{{ page.image }}{% else %}{{ site.url }}/assets/img/og-default.jpg{% endif %}",
+"category":{{ t.categories[page.category] | jsonify }},
+{%- if page.brands %}"brand":{"@type":"Brand","name":{{ page.brands.first | jsonify }}},{% endif %}
+"manufacturer":{"@id":"{{ site.url }}/#organization"},
+"url":"{{ site.url }}{{ page.url }}"}
+</script>

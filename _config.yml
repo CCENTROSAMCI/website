@@ -1,0 +1,46 @@
+# ─────────────────────────────────────────────────────────────
+#  CCENTROSAMCI · Sitio oficial
+#  GitHub Pages compila este sitio automáticamente con Jekyll.
+# ─────────────────────────────────────────────────────────────
+title: CCENTROSAMCI
+url: "https://www.centrosamci.com"
+baseurl: ""
+timezone: America/Tegucigalpa
+encoding: utf-8
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+# Idiomas: el español vive en la raíz (/) y el inglés en /en/
+languages: [es, en]
+default_lang: es
+
+collections:
+  products:
+    output: true
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page, lang: es }
+  - scope: { path: "en" }
+    values: { lang: en }
+  # Blog y noticias
+  - scope: { path: "_posts/es", type: posts }
+    values: { layout: post, lang: es, permalink: "/:categories/:title/" }
+  - scope: { path: "_posts/en", type: posts }
+    values: { layout: post, lang: en, permalink: "/en/:categories/:title/" }
+  # Productos
+  - scope: { path: "_products/es", type: products }
+    values: { layout: product, lang: es, permalink: "/productos/:title/" }
+  - scope: { path: "_products/en", type: products }
+    values: { layout: product, lang: en, permalink: "/en/products/:title/" }
+
+exclude:
+  - README.md
+  - CMS.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .pages.yml

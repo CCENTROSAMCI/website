@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign c = site.data.company -%}
+<section class="thanks">
+  <div class="container thanks__in">
+    {%- assign th_icon = page.icon | default: "check" -%}
+    <span class="thanks__icon">{% include icon.html name=th_icon %}</span>
+    <h1 class="thanks__title">{{ page.heading }}</h1>
+    <p class="thanks__lead">{{ page.lead }}</p>
+    <div class="thanks__actions">
+      <a class="btn btn--primary btn--lg" href="{{ t.urls.home }}">{{ t.thanks.back }}</a>
+      <a class="btn btn--whatsapp btn--lg" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ c.whatsapp.display }}</a>
+    </div>
+    {%- if page.links %}
+    <ul class="thanks__links">
+      <li><a href="{{ t.urls.products }}">{{ t.products.eyebrow }}</a></li>
+      <li><a href="{{ t.urls.services }}">{{ t.services.eyebrow }}</a></li>
+      <li><a href="{{ t.urls.blog }}">{{ t.blog.eyebrow }}</a></li>
+      <li><a href="{{ t.urls.contact }}">{{ t.contact.eyebrow }}</a></li>
+    </ul>
+    {%- endif %}
+  </div>
+</section>

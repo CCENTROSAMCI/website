@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign cat = page.categories | first -%}
+{%- if cat == 'noticias' or cat == 'news' -%}{%- assign parent = t.news -%}{%- assign parent_url = t.urls.news -%}{%- else -%}{%- assign parent = t.blog -%}{%- assign parent_url = t.urls.blog -%}{%- endif -%}
+{%- assign m = page.date | date: "%-m" | minus: 1 -%}
+{%- assign words = content | number_of_words -%}{%- assign mins = words | divided_by: 200 | plus: 1 -%}
+{% include page-hero.html eyebrow=parent.eyebrow title=page.title lead=page.description parent_url=parent_url parent_label=parent.eyebrow crumb=page.title %}
+<article class="section">
+  <div class="container article">
+    <p class="article__meta">{{ t.common.published }} <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d" }} {% if page.lang == 'en' %}{{ t.months[m] }}{% else %}de {{ t.months[m] }} de{% endif %} {{ page.date | date: "%Y" }}</time> · {{ mins }} {{ t.common.minutes }}</p>
+    {%- assign _img = page.image | default: "" -%}{%- if _img != "" %}<img class="article__cover" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title }}">{% endif %}
+    <div class="prose">{{ content }}</div>
+    <div class="article__share">
+      <span>{{ t.common.share }}:</span>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ page.url | url_encode }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icon.html name="facebook" %}</a>
+      <a href="https://wa.me/?text={{ page.title | append: ' ' | append: site.url | append: page.url | url_encode }}" target="_blank" rel="noopener" aria-label="WhatsApp">{% include icon.html name="whatsapp" %}</a>
+    </div>
+    <p><a class="link-arrow link-arrow--back" href="{{ parent_url }}">{% include icon.html name="arrow-left" %} {{ t.common.back_to }} {{ parent.eyebrow }}</a></p>
+  </div>
+</article>
+{% include cta-band.html %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":"{{ page.lang }}",
+"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+"image":"{% assign _img = page.image | default: "" %}{% if _img != "" %}{{ site.url }}{{ page.image }}{% else %}{{ site.url }}/assets/img/og-default.jpg{% endif %}",
+"mainEntityOfPage":"{{ site.url }}{{ page.url }}",
+"author":{"@id":"{{ site.url }}/#organization"},"publisher":{"@id":"{{ site.url }}/#organization"}}
+</script>

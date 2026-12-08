@@ -1,0 +1,69 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign a = t.about -%}
+{% include page-hero.html eyebrow=a.eyebrow title=a.heading lead=a.lead %}
+
+<section class="section">
+  <div class="container split">
+    <div class="split__text">
+      <p class="eyebrow">{{ a.story_title }}</p>
+      <h2 class="section-title">{{ t.tagline }}</h2>
+      {%- for p in a.story %}<p>{{ p }}</p>{% endfor %}
+    </div>
+    <div class="split__media">
+      {%- assign _img = page.photo | default: "" -%}{%- if _img != "" %}
+      <img class="rounded-media" src="{{ page.photo }}" alt="{{ a.heading }}" loading="lazy">
+      {%- else %}
+      <div class="legacy-card">
+        <img src="/assets/img/brand/emblem-white.svg" alt="" width="200" height="200" aria-hidden="true">
+        <p class="legacy-card__year">1973</p>
+        <p class="legacy-card__text">{{ site.data.company.legal_name }}</p>
+      </div>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">{{ a.timeline_title }}</p>
+      <h2 class="section-title">{{ a.heading }}</h2>
+    </div>
+    <ol class="milestones">
+      {%- for m in a.timeline %}
+      <li class="milestone reveal"><span class="milestone__year">{{ m.year }}</span><p>{{ m.text }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid--2">
+    <article class="card mv-card"><span class="feature-card__icon">{% include icon.html name="shield" %}</span><h2 class="mv-card__title">{{ a.mission_title }}</h2><p>{{ a.mission }}</p></article>
+    <article class="card mv-card"><span class="feature-card__icon">{% include icon.html name="award" %}</span><h2 class="mv-card__title">{{ a.vision_title }}</h2><p>{{ a.vision }}</p></article>
+  </div>
+</section>
+
+<section class="section section--dark pillars">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--light">{{ a.values_title }}</p>
+      <h2 class="section-title">{{ t.home.pillars.title }}</h2>
+    </div>
+    <div class="grid grid--4">
+      {%- for it in t.home.pillars.items %}
+      <article class="pillar reveal">
+        <span class="pillar__num">0{{ forloop.index }}</span>
+        <span class="pillar__icon">{% include icon.html name=it.icon %}</span>
+        <h3 class="pillar__title">{{ it.title }}</h3>
+        <p class="pillar__text">{{ it.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include clients.html %}
+{% include cta-band.html %}

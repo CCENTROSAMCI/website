@@ -1,0 +1,36 @@
+# "Quienes confían en nosotros"
+# Para agregar un cliente: suba su logo (SVG o PNG con fondo transparente)
+# a /assets/uploads/ y agregue una entrada como esta:
+#
+#   - name: Banco Ejemplo
+#     logo: /assets/uploads/banco-ejemplo.svg
+#     sector: banca
+#
+# Mientras una entrada no tenga logo, se muestra su nombre como texto.
+# Las entradas marcadas con placeholder: true son temporales: bórrelas
+# cuando agregue los logos reales.
+clients:
+  - name: Banca
+    sector: banca
+    placeholder: true
+  - name: Industria
+    sector: industria
+    placeholder: true
+  - name: Salud
+    sector: salud
+    placeholder: true
+  - name: Comercio
+    sector: comercio
+    placeholder: true
+  - name: Hotelería
+    sector: hoteleria
+    placeholder: true
+  - name: Gobierno
+    sector: gobierno
+    placeholder: true
+  - name: Educación
+    sector: educacion
+    placeholder: true
+  - name: Logística
+    sector: logistica
+    placeholder: true

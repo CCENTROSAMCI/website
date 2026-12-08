@@ -1,0 +1,198 @@
+# ─────────────────────────────────────────────────────────────
+#  Configuración del portal de contenidos (Pages CMS)
+#  Entre en https://app.pagescms.org con su cuenta de GitHub
+#  y abra este repositorio para publicar blogs, noticias y productos.
+# ─────────────────────────────────────────────────────────────
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  extensions: [jpg, jpeg, png, webp, svg, gif, pdf]
+
+content:
+  # ───────────── BLOG Y NOTICIAS ─────────────
+  - name: posts-es
+    label: "📰 Blog y noticias (Español)"
+    type: collection
+    path: _posts/es
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, categories, date]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: "Título", type: string, required: true }
+      - name: categories
+        label: "Sección"
+        type: select
+        default: blog
+        required: true
+        options: { values: [blog, noticias] }
+      - { name: date, label: "Fecha de publicación", type: date, required: true }
+      - name: description
+        label: "Resumen (aparece en Google y en las tarjetas; máx. 160 caracteres)"
+        type: text
+        required: true
+      - { name: image, label: "Imagen de portada (horizontal, mín. 1200 px de ancho)", type: image }
+      - { name: image_alt, label: "Descripción de la imagen (accesibilidad y SEO)", type: string }
+      - name: ref
+        label: "Clave de traducción (opcional: la misma en la versión en inglés)"
+        type: string
+      - { name: body, label: "Contenido", type: rich-text }
+
+  - name: posts-en
+    label: "📰 Blog & news (English)"
+    type: collection
+    path: _posts/en
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, categories, date]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: "Title", type: string, required: true }
+      - name: categories
+        label: "Section"
+        type: select
+        default: blog
+        required: true
+        options: { values: [blog, news] }
+      - { name: date, label: "Publish date", type: date, required: true }
+      - { name: description, label: "Summary (Google & cards, max. 160 characters)", type: text, required: true }
+      - { name: image, label: "Cover image (landscape, min. 1200 px wide)", type: image }
+      - { name: image_alt, label: "Image description", type: string }
+      - { name: ref, label: "Translation key (optional: same as the Spanish version)", type: string }
+      - { name: body, label: "Content", type: rich-text }
+
+  # ───────────── PRODUCTOS ─────────────
+  - name: products-es
+    label: "🧯 Productos (Español)"
+    type: collection
+    path: _products/es
+    filename: "{primary}.md"
+    view:
+      fields: [title, category, order]
+      primary: title
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields: &product_fields
+      - { name: title, label: "Nombre del producto", type: string, required: true }
+      - { name: summary, label: "Resumen corto (tarjeta y encabezado)", type: text, required: true }
+      - { name: description, label: "Descripción para Google (máx. 160 caracteres)", type: text, required: true }
+      - name: category
+        label: "Categoría"
+        type: select
+        required: true
+        options:
+          values:
+            - { value: extintores, label: "Extintores" }
+            - { value: sistemas, label: "Sistemas contra incendio" }
+            - { value: equipos, label: "Equipo y señalización" }
+      - { name: image, label: "Fotografía (fondo blanco o transparente, cuadrada)", type: image }
+      - name: illustration
+        label: "Ilustración (se usa si no hay fotografía)"
+        type: select
+        default: pqs
+        options: { values: [pqs, co2, water, foam, k, clean, wheeled, vehicle, cabinet, sprinkler, alarm, sign] }
+      - { name: illustration_label, label: "Texto en la etiqueta de la ilustración (ej. ABC, CO₂)", type: string }
+      - name: fire_classes
+        label: "Clases de fuego"
+        type: select
+        options: { multiple: true, values: [A, B, C, D, K] }
+      - { name: capacities, label: "Capacidades (ej. 10 lb)", type: string, list: true }
+      - { name: brands, label: "Marcas", type: string, list: true }
+      - { name: applications, label: "Aplicaciones recomendadas", type: string, list: true }
+      - { name: featured, label: "Destacar en la página de inicio", type: boolean, default: false }
+      - { name: order, label: "Orden en el catálogo (número menor = primero)", type: number, default: 50 }
+      - name: quote_item
+        label: "Producto equivalente en el formulario de cotización"
+        type: select
+        default: 10
+        options:
+          values:
+            - { value: 0, label: "Extintor PQS ABC" }
+            - { value: 1, label: "Extintor CO₂" }
+            - { value: 2, label: "Extintor de agua" }
+            - { value: 3, label: "Extintor de espuma AFFF" }
+            - { value: 4, label: "Extintor Clase K" }
+            - { value: 5, label: "Extintor de agente limpio" }
+            - { value: 6, label: "Extintor rodante" }
+            - { value: 7, label: "Extintor para vehículo" }
+            - { value: 8, label: "Gabinete contra incendio" }
+            - { value: 9, label: "Señalización" }
+            - { value: 10, label: "Otro" }
+      - { name: ref, label: "Clave de traducción (la misma en español e inglés, sin espacios)", type: string, required: true }
+      - { name: body, label: "Descripción completa", type: rich-text }
+
+  - name: products-en
+    label: "🧯 Products (English)"
+    type: collection
+    path: _products/en
+    filename: "{primary}.md"
+    view:
+      fields: [title, category, order]
+      primary: title
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields: *product_fields
+
+  # ───────────── CLIENTES Y DATOS DE LA EMPRESA ─────────────
+  - name: clients
+    label: "🏦 Clientes (logos)"
+    type: file
+    path: _data/clients.yml
+    fields:
+      - name: clients
+        label: "Clientes"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Nombre", type: string, required: true }
+          - { name: logo, label: "Logo (SVG o PNG con fondo transparente)", type: image }
+          - name: sector
+            label: "Sector"
+            type: select
+            options: { values: [banca, industria, salud, comercio, hoteleria, gobierno, educacion, logistica] }
+          - { name: placeholder, label: "Es temporal (bórrelo al subir logos reales)", type: boolean, default: false }
+
+  - name: company
+    label: "🏢 Datos de la empresa"
+    type: file
+    path: _data/company.yml
+    fields:
+      - { name: name, label: "Nombre comercial", type: string }
+      - { name: legal_name, label: "Razón social", type: string }
+      - { name: alternate_names, label: "Otros nombres (SEO)", type: string, list: true }
+      - { name: founded, label: "Año de fundación", type: number }
+      - { name: country, label: "País", type: string }
+      - { name: form_email, label: "Correo que recibe los formularios", type: string }
+      - { name: public_email, label: "Correo público (opcional)", type: string }
+      - name: whatsapp
+        label: "WhatsApp de ventas"
+        type: object
+        fields:
+          - { name: number, label: "Número (solo dígitos, con 504)", type: string }
+          - { name: display, label: "Cómo se muestra", type: string }
+          - { name: label_es, label: "Etiqueta (español)", type: string }
+          - { name: label_en, label: "Etiqueta (inglés)", type: string }
+      - name: social
+        label: "Redes sociales"
+        type: object
+        fields:
+          - { name: facebook, label: "Facebook", type: string }
+          - { name: instagram, label: "Instagram", type: string }
+      - name: branches
+        label: "Sedes"
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "Código (tgu, sps…)", type: string }
+          - { name: city, label: "Ciudad", type: string }
+          - { name: department, label: "Departamento", type: string }
+          - { name: address, label: "Dirección", type: string }
+          - { name: phones, label: "Teléfonos", type: string, list: true }
+          - { name: map_query, label: "Búsqueda en Google Maps", type: string }
+          - { name: hours_es, label: "Horario (español)", type: string }
+          - { name: hours_en, label: "Horario (inglés)", type: string }
+      - { name: brands, label: "Marcas", type: string, list: true }

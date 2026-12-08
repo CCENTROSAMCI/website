@@ -1,0 +1,202 @@
+---
+layout: default
+body_class: is-home
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign h = t.home -%}
+{%- assign c = site.data.company -%}
+{%- assign years = site.time | date: "%Y" | minus: c.founded -%}
+
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    {%- assign _img = page.hero_image | default: "" -%}{%- if _img != "" %}<img class="hero__photo" src="{{ page.hero_image }}" alt="" fetchpriority="high">{% endif %}
+    <div class="hero__grid"></div>
+    <img class="hero__emblem" src="/assets/img/brand/emblem-white.svg" alt="" width="900" height="900">
+  </div>
+  <div class="container hero__in">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light reveal">{{ h.hero.eyebrow }}</p>
+      <h1 class="hero__title reveal">{{ h.hero.title }}</h1>
+      <p class="hero__lead reveal">{{ h.hero.lead }}</p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--primary btn--lg" href="{{ t.urls.quote }}">{{ h.hero.primary }} {% include icon.html name="arrow" %}</a>
+        <a class="btn btn--ghost btn--lg" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ h.hero.secondary }}</a>
+      </div>
+      <ul class="hero__badges reveal">
+        {%- for b in h.hero.badges %}<li>{% include icon.html name="check" %} {{ b }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__glow"></div>
+      <div class="hero__ext hero__ext--back">{% include illustration.html variant="co2" label="CO₂" %}</div>
+      <div class="hero__ext hero__ext--front">{% include illustration.html variant="pqs" label="ABC" %}</div>
+      <div class="float-card float-card--a">
+        <span class="float-card__icon">{% include icon.html name="check" %}</span>
+        <span><strong>{{ h.hero.card_1.title }}</strong><small>{{ h.hero.card_1.text }}</small></span>
+      </div>
+      <div class="float-card float-card--b">
+        <span class="float-card__icon">{% include icon.html name="truck" %}</span>
+        <span><strong>{{ h.hero.card_2.title }}</strong><small>{{ h.hero.card_2.text }}</small></span>
+      </div>
+      <div class="since-seal"><span>{% if page.lang == 'en' %}Since{% else %}Desde{% endif %}</span><strong>1973</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="CCENTROSAMCI">
+  <div class="container stats__in">
+    {%- for s in h.stats %}
+    {%- assign val = s.value | replace: "{years}", years -%}
+    <div class="stat reveal">
+      {%- assign num = val | remove: "+" -%}{%- assign num_chk = num | plus: 0 | append: "" -%}
+      <p class="stat__value"{% if num_chk == num %} data-count="{{ num }}"{% if val contains '+' %} data-suffix="+"{% endif %}{% endif %}>{{ val }}</p>
+      <p class="stat__label">{{ s.label }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+{% include clients.html %}
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ h.catalog.eyebrow }}</p>
+        <h2 class="section-title">{{ h.catalog.title }}</h2>
+      </div>
+      <p class="section-lead">{{ h.catalog.text }}</p>
+    </div>
+    <div class="grid grid--4">
+      {%- for it in h.catalog.items %}
+      <a class="card feature-card reveal" href="{{ it.url }}">
+        <span class="feature-card__icon">{% include icon.html name=it.icon %}</span>
+        <h3 class="feature-card__title">{{ it.title }}</h3>
+        <p class="feature-card__text">{{ it.text }}</p>
+        <span class="link-arrow">{{ t.common.see_all }} {% include icon.html name="arrow" %}</span>
+      </a>
+      {%- endfor %}
+    </div>
+    {%- assign featured = site.products | where: "lang", page.lang | where: "featured", true | sort: "order" -%}
+    {%- if featured.size > 0 %}
+    <div class="grid grid--3 mt-xl">
+      {%- for p in featured limit: 3 %}{% include product-card.html product=p %}{% endfor %}
+    </div>
+    <p class="center mt-lg"><a class="btn btn--dark" href="{{ t.urls.products }}">{{ t.common.all_products }} {% include icon.html name="arrow" %}</a></p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="section section--dark pillars">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--light">{{ h.pillars.eyebrow }}</p>
+      <h2 class="section-title">{{ h.pillars.title }}</h2>
+    </div>
+    <div class="grid grid--4">
+      {%- for it in h.pillars.items %}
+      <article class="pillar reveal">
+        <span class="pillar__num">0{{ forloop.index }}</span>
+        <span class="pillar__icon">{% include icon.html name=it.icon %}</span>
+        <h3 class="pillar__title">{{ it.title }}</h3>
+        <p class="pillar__text">{{ it.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section nfpa">
+  <div class="container nfpa__in">
+    <div class="nfpa__intro">
+      <p class="eyebrow">{{ h.nfpa.eyebrow }}</p>
+      <h2 class="section-title">{{ h.nfpa.title }}</h2>
+      <p class="section-lead">{{ h.nfpa.text }}</p>
+      <a class="btn btn--primary" href="{{ t.urls.quote }}?servicio=recarga">{{ h.nfpa.cta }} {% include icon.html name="arrow" %}</a>
+      <div class="nfpa__seal" aria-hidden="true"><span>NFPA</span><strong>10</strong><small>{% if page.lang == 'en' %}Certified{% else %}Certificados{% endif %}</small></div>
+    </div>
+    <ol class="timeline">
+      {%- for s in h.nfpa.steps %}
+      <li class="timeline__item reveal">
+        <span class="timeline__when">{{ s.when }}</span>
+        <h3 class="timeline__title">{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section--alt process">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">{{ h.process.eyebrow }}</p>
+      <h2 class="section-title">{{ h.process.title }}</h2>
+    </div>
+    <ol class="steps">
+      {%- for s in h.process.steps %}
+      <li class="step reveal">
+        <span class="step__n">{{ forloop.index }}</span>
+        <h3 class="step__title">{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section brands">
+  <div class="container brands__in">
+    <div>
+      <p class="eyebrow">{{ h.brands.eyebrow }}</p>
+      <h2 class="section-title">{{ h.brands.title }}</h2>
+      <p class="section-lead">{{ h.brands.text }}</p>
+    </div>
+    <ul class="brand-list">
+      {%- for b in c.brands %}<li class="brand-chip reveal">{{ b }}</li>{% endfor %}
+      <li class="brand-chip brand-chip--nfpa reveal">NFPA 10</li>
+    </ul>
+  </div>
+</section>
+
+{%- assign posts = site.posts | where: "lang", page.lang -%}
+{%- if posts.size > 0 %}
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ h.posts.eyebrow }}</p>
+        <h2 class="section-title">{{ h.posts.title }}</h2>
+      </div>
+      <a class="btn btn--outline" href="{{ t.urls.blog }}">{{ t.common.see_all }} {% include icon.html name="arrow" %}</a>
+    </div>
+    <div class="grid grid--3">
+      {%- for p in posts limit: 3 %}{% include post-card.html post=p %}{% endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="section faq">
+  <div class="container faq__in">
+    <div>
+      <p class="eyebrow">{{ h.faq.eyebrow }}</p>
+      <h2 class="section-title">{{ h.faq.title }}</h2>
+      <p class="section-lead">{{ t.products.help_text }}</p>
+      <a class="btn btn--dark" href="{{ t.urls.contact }}">{{ t.contact.eyebrow }} {% include icon.html name="arrow" %}</a>
+    </div>
+    <div class="accordion">
+      {%- for f in h.faq.items %}
+      <details class="accordion__item"{% if forloop.first %} open{% endif %}>
+        <summary>{{ f.q }}<span class="accordion__icon" aria-hidden="true">{% include icon.html name="plus" %}</span></summary>
+        <div class="accordion__body"><p>{{ f.a }}</p></div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"{{ page.lang }}","mainEntity":[{% for f in h.faq.items %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+
+{% include cta-band.html %}
