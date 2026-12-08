@@ -49,5 +49,5 @@ layout: default
 
 {% include cta-band.html title=s.cta_title text=s.cta_text %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{% for it in s.items %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Service","name":{{ it.title | jsonify }},"description":{{ it.text | jsonify }},"provider":{"@id":"{{ site.url }}/#organization"},"areaServed":{"@type":"Country","name":"Honduras"}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{% for it in s.items %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Service","name":{{ it.title | jsonify }},"description":{{ it.text | jsonify }},"provider":{"@id":"{{ site.url }}{{ site.baseurl }}/#organization"},"areaServed":{"@type":"Country","name":"Honduras"}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>

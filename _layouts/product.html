@@ -50,9 +50,9 @@ layout: default
 {% include cta-band.html %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","name":{{ page.title | jsonify }},"description":{{ page.summary | jsonify }},
-"image":"{% assign _img = page.image | default: "" %}{% if _img != "" %}{{ site.url }}{{ page.image }}{% else %}{{ site.url }}/assets/img/og-default.jpg{% endif %}",
+"image":"{% assign _img = page.image | default: "" %}{% if _img != "" %}{{ site.url }}{{ site.baseurl }}{{ page.image }}{% else %}{{ site.url }}{{ site.baseurl }}/assets/img/og-default.jpg{% endif %}",
 "category":{{ t.categories[page.category] | jsonify }},
 {%- if page.brands %}"brand":{"@type":"Brand","name":{{ page.brands.first | jsonify }}},{% endif %}
-"manufacturer":{"@id":"{{ site.url }}/#organization"},
-"url":"{{ site.url }}{{ page.url }}"}
+"manufacturer":{"@id":"{{ site.url }}{{ site.baseurl }}/#organization"},
+"url":"{{ site.url }}{{ site.baseurl }}{{ page.url }}"}
 </script>

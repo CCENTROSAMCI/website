@@ -1,3 +1,4 @@
+{%- capture page_html -%}
 <!doctype html>
 <html lang="{{ page.lang | default: 'es' }}">
 <head>
@@ -14,3 +15,17 @@
 <script src="/assets/js/main.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
+{%- endcapture -%}
+{%- comment -%}
+  Antepone site.baseurl a todos los enlaces internos que empiezan con "/"
+  (incluidos los que se escriben desde el portal de contenidos).
+  Cuando baseurl está vacío (dominio propio) no cambia nada.
+{%- endcomment -%}
+{%- if site.baseurl != "" -%}
+  {%- assign b_href = 'href="' | append: site.baseurl | append: '/' -%}
+  {%- assign b_src = 'src="' | append: site.baseurl | append: '/' -%}
+  {%- assign b_action = 'action="' | append: site.baseurl | append: '/' -%}
+  {{ page_html | replace: 'href="//', 'href="§§' | replace: 'href="/', b_href | replace: 'href="§§', 'href="//' | replace: 'src="/', b_src | replace: 'action="/', b_action }}
+{%- else -%}
+  {{ page_html }}
+{%- endif -%}

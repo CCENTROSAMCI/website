@@ -6,16 +6,16 @@ permalink: /feed.xml
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Blog CCENTROSAMCI</title>
-  <link>{{ site.url }}/</link>
-  <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+  <link>{{ site.url }}{{ site.baseurl }}/</link>
+  <atom:link href="{{ site.url }}{{ site.baseurl }}/feed.xml" rel="self" type="application/rss+xml"/>
   <description>{{ site.data.i18n.es.tagline | xml_escape }}</description>
   <language>es</language>
   {%- assign list = site.posts | where: "lang", "es" %}
   {%- for p in list limit: 20 %}
   <item>
     <title>{{ p.title | xml_escape }}</title>
-    <link>{{ site.url }}{{ p.url }}</link>
-    <guid>{{ site.url }}{{ p.url }}</guid>
+    <link>{{ site.url }}{{ site.baseurl }}{{ p.url }}</link>
+    <guid>{{ site.url }}{{ site.baseurl }}{{ p.url }}</guid>
     <pubDate>{{ p.date | date_to_rfc822 }}</pubDate>
     <description>{{ p.description | default: p.excerpt | strip_html | xml_escape }}</description>
   </item>

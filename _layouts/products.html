@@ -42,5 +42,5 @@ layout: default
 
 {% include cta-band.html title=pr.help_title text=pr.help_text %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ItemList","name":{{ pr.heading | jsonify }},"itemListElement":[{% for p in items %}{"@type":"ListItem","position":{{ forloop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.title | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+{"@context":"https://schema.org","@type":"ItemList","name":{{ pr.heading | jsonify }},"itemListElement":[{% for p in items %}{"@type":"ListItem","position":{{ forloop.index }},"url":"{{ site.url }}{{ site.baseurl }}{{ p.url }}","name":{{ p.title | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>

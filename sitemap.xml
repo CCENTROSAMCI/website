@@ -11,11 +11,11 @@ permalink: /sitemap.xml
   {%- assign alt = nil -%}
   {%- if d.ref -%}{%- assign alt = docs | where: "ref", d.ref | where: "lang", other | first -%}{%- endif %}
   <url>
-    <loc>{{ site.url }}{{ d.url }}</loc>
+    <loc>{{ site.url }}{{ site.baseurl }}{{ d.url }}</loc>
     {%- if d.last_modified_at %}<lastmod>{{ d.last_modified_at | date_to_xmlschema }}</lastmod>{% elsif d.date %}<lastmod>{{ d.date | date_to_xmlschema }}</lastmod>{% else %}<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>{% endif %}
     {%- if alt %}
-    <xhtml:link rel="alternate" hreflang="{{ d.lang }}" href="{{ site.url }}{{ d.url }}"/>
-    <xhtml:link rel="alternate" hreflang="{{ other }}" href="{{ site.url }}{{ alt.url }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ d.lang }}" href="{{ site.url }}{{ site.baseurl }}{{ d.url }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ other }}" href="{{ site.url }}{{ site.baseurl }}{{ alt.url }}"/>
     {%- endif %}
     <priority>{% if d.url == '/' or d.url == '/en/' %}1.0{% elsif d.layout == 'product' or d.layout == 'products' or d.layout == 'quote' %}0.9{% elsif d.layout == 'post' %}0.6{% else %}0.8{% endif %}</priority>
   </url>

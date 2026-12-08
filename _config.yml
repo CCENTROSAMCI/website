@@ -3,8 +3,15 @@
 #  GitHub Pages compila este sitio automáticamente con Jekyll.
 # ─────────────────────────────────────────────────────────────
 title: CCENTROSAMCI
-url: "https://www.centrosamci.com"
-baseurl: ""
+# ── MODO VISTA PREVIA (ccentrosamci.github.io/website) ──
+# Para el lanzamiento en www.centrosamci.com cambie estas 3 líneas a:
+#   url: "https://www.centrosamci.com"
+#   baseurl: ""
+#   preview: false
+# y vuelva a crear el archivo CNAME con:  www.centrosamci.com
+url: "https://ccentrosamci.github.io"
+baseurl: "/website"
+preview: true
 timezone: America/Tegucigalpa
 encoding: utf-8
 markdown: kramdown

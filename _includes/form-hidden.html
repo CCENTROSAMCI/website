@@ -1,8 +1,8 @@
 {%- comment -%} Campos ocultos de FormSubmit (https://formsubmit.co) {%- endcomment -%}
 <input type="hidden" name="_subject" value="{{ include.subject }}" data-subject>
-<input type="hidden" name="_next" value="{{ site.url }}{{ t.urls.thanks }}">
+<input type="hidden" name="_next" value="{{ site.url }}{{ site.baseurl }}{{ t.urls.thanks }}">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="Idioma" value="{{ t.lang_name }}">
-<input type="hidden" name="Página" value="{{ site.url }}{{ page.url }}">
+<input type="hidden" name="Página" value="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
 <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">

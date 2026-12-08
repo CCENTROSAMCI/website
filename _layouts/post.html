@@ -14,8 +14,8 @@ layout: default
     <div class="prose">{{ content }}</div>
     <div class="article__share">
       <span>{{ t.common.share }}:</span>
-      <a href="https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ page.url | url_encode }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icon.html name="facebook" %}</a>
-      <a href="https://wa.me/?text={{ page.title | append: ' ' | append: site.url | append: page.url | url_encode }}" target="_blank" rel="noopener" aria-label="WhatsApp">{% include icon.html name="whatsapp" %}</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ site.baseurl }}{{ page.url | url_encode }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icon.html name="facebook" %}</a>
+      <a href="https://wa.me/?text={{ page.title | append: ' ' | append: site.url | append: site.baseurl | append: page.url | url_encode }}" target="_blank" rel="noopener" aria-label="WhatsApp">{% include icon.html name="whatsapp" %}</a>
     </div>
     <p><a class="link-arrow link-arrow--back" href="{{ parent_url }}">{% include icon.html name="arrow-left" %} {{ t.common.back_to }} {{ parent.eyebrow }}</a></p>
   </div>
@@ -24,7 +24,7 @@ layout: default
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":"{{ page.lang }}",
 "datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
-"image":"{% assign _img = page.image | default: "" %}{% if _img != "" %}{{ site.url }}{{ page.image }}{% else %}{{ site.url }}/assets/img/og-default.jpg{% endif %}",
-"mainEntityOfPage":"{{ site.url }}{{ page.url }}",
-"author":{"@id":"{{ site.url }}/#organization"},"publisher":{"@id":"{{ site.url }}/#organization"}}
+"image":"{% assign _img = page.image | default: "" %}{% if _img != "" %}{{ site.url }}{{ site.baseurl }}{{ page.image }}{% else %}{{ site.url }}{{ site.baseurl }}/assets/img/og-default.jpg{% endif %}",
+"mainEntityOfPage":"{{ site.url }}{{ site.baseurl }}{{ page.url }}",
+"author":{"@id":"{{ site.url }}{{ site.baseurl }}/#organization"},"publisher":{"@id":"{{ site.url }}{{ site.baseurl }}/#organization"}}
 </script>

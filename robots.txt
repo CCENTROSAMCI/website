@@ -3,9 +3,10 @@ layout: null
 permalink: /robots.txt
 ---
 User-agent: *
-Allow: /
+{% if site.preview %}Disallow: /
+{% else %}Allow: /{% endif %}
 Disallow: /gracias/
 Disallow: /en/thank-you/
 Disallow: /admin/
 
-Sitemap: {{ site.url }}/sitemap.xml
+Sitemap: {{ site.url }}{{ site.baseurl }}/sitemap.xml

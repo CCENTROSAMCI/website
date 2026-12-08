@@ -10,11 +10,24 @@ Dominio: **https://www.centrosamci.com**
 
 ---
 
+## 0. Vista previa actual
+
+Mientras el proyecto está en desarrollo, el sitio se ve en **https://ccentrosamci.github.io/website/**.
+En este modo, Google no indexa el sitio (`preview: true`).
+
+**Para el lanzamiento en www.centrosamci.com:**
+1. En `_config.yml` cambie:
+   - `url: "https://www.centrosamci.com"`
+   - `baseurl: ""`
+   - `preview: false`
+2. Cree el archivo `CNAME` con el texto `www.centrosamci.com`.
+3. Configure los DNS en GoDaddy (ver sección 1).
+
 ## 1. Publicar el sitio en GitHub Pages
 
 1. En GitHub abra **Settings → Pages**.
 2. En *Build and deployment* elija **Deploy from a branch**, rama `main` y carpeta `/ (root)`.
-3. En *Custom domain* escriba `www.centrosamci.com` y guarde. El archivo `CNAME` ya está en el repositorio.
+3. Al lanzar: en *Custom domain* escriba `www.centrosamci.com` y guarde (junto con el archivo `CNAME`).
 4. Cuando el certificado esté listo, active **Enforce HTTPS**.
 
 ### DNS en GoDaddy

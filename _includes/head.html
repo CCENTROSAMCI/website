@@ -3,24 +3,24 @@
 {%- include alt.html -%}
 {%- if page.seo_title -%}{%- assign seo_title = page.seo_title -%}{%- else -%}{%- assign seo_title = page.title | append: " | CCENTROSAMCI" -%}{%- endif -%}
 {%- if page.description -%}{%- assign seo_desc = page.description -%}{%- elsif page.excerpt -%}{%- assign seo_desc = page.excerpt | strip_html | strip_newlines | truncate: 158 -%}{%- else -%}{%- assign seo_desc = t.home.description -%}{%- endif -%}
-{%- assign _img = page.image | default: "" -%}{%- if _img != "" -%}{%- assign seo_img = page.image | prepend: site.url -%}{%- else -%}{%- assign seo_img = "/assets/img/og-default.jpg" | prepend: site.url -%}{%- endif -%}
-{%- assign canonical = page.url | replace: "index.html", "" | prepend: site.url -%}
+{%- assign _img = page.image | default: "" -%}{%- if _img != "" -%}{%- assign seo_img = page.image | prepend: site.baseurl | prepend: site.url -%}{%- else -%}{%- assign seo_img = "/assets/img/og-default.jpg" | prepend: site.baseurl | prepend: site.url -%}{%- endif -%}
+{%- assign canonical = page.url | replace: "index.html", "" | prepend: site.baseurl | prepend: site.url -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("js")</script>
 <title>{{ seo_title | strip_html }}</title>
 <meta name="description" content="{{ seo_desc | strip_html | escape }}">
 <link rel="canonical" href="{{ canonical }}">
-{%- if page.noindex %}
+{%- if page.noindex or site.preview %}
 <meta name="robots" content="noindex, follow">
 {%- else %}
 <meta name="robots" content="index, follow, max-image-preview:large">
 {%- endif %}
 {%- if has_alt %}
 {%- if page.lang == 'es' %}{% assign es_url = page.url %}{% assign en_url = alt_url %}{% else %}{% assign es_url = alt_url %}{% assign en_url = page.url %}{% endif %}
-<link rel="alternate" hreflang="es" href="{{ site.url }}{{ es_url }}">
-<link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ es_url }}">
+<link rel="alternate" hreflang="es" href="{{ site.url }}{{ site.baseurl }}{{ es_url }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ en_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}{{ es_url }}">
 {%- endif %}
 <meta name="theme-color" content="#ed1c24">
 <meta name="author" content="CCENTROSAMCI">
@@ -53,8 +53,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/css/main.css?v={{ site.time | date: '%s' }}">
 {%- if page.lang == 'en' %}
-<link rel="alternate" type="application/rss+xml" title="CCENTROSAMCI Blog" href="{{ site.url }}/en/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="CCENTROSAMCI Blog" href="{{ site.url }}{{ site.baseurl }}/en/feed.xml">
 {%- else %}
-<link rel="alternate" type="application/rss+xml" title="Blog CCENTROSAMCI" href="{{ site.url }}/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Blog CCENTROSAMCI" href="{{ site.url }}{{ site.baseurl }}/feed.xml">
 {%- endif %}
 {% include schema.html %}
