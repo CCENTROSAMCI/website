@@ -7,7 +7,7 @@ layout: default
   <div class="container">
     <div class="grid grid--4">
       {%- for it in s.items %}
-      <article class="card feature-card reveal">
+      <article class="card feature-card feature-card--plain reveal">
         <span class="feature-card__icon">{% include icon.html name=it.icon %}</span>
         <h2 class="feature-card__title">{{ it.title }}</h2>
         <p class="feature-card__text">{{ it.text }}</p>
@@ -23,7 +23,6 @@ layout: default
       <p class="eyebrow">{{ t.home.nfpa.eyebrow }}</p>
       <h2 class="section-title">{{ t.home.nfpa.title }}</h2>
       <p class="section-lead">{{ t.home.nfpa.text }}</p>
-      <div class="nfpa__seal" aria-hidden="true"><span>NFPA</span><strong>10</strong><small>{% if page.lang == 'en' %}Certified{% else %}Certificados{% endif %}</small></div>
     </div>
     <ol class="timeline">
       {%- for st in t.home.nfpa.steps %}

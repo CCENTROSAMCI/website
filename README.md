@@ -87,16 +87,15 @@ Todos los textos de las secciones (inicio, nosotros, servicios, preguntas frecue
 
 ## 5. Fotografías
 
-Mientras no haya fotos, el sitio usa ilustraciones vectoriales. Para agregar fotos reales:
+Las fotografías de productos están en `assets/img/products/` (formato WebP, sin fondo). Los productos que aún no tienen foto (agente limpio, espuma AFFF y señalización) muestran una ilustración hasta que se les suba una.
 
 | Dónde | Cómo |
 |---|---|
-| Imagen principal del inicio | Súbala a `assets/uploads/` y en `index.html` y `en/index.html` quite el `#` de la línea `hero_image:` |
-| Foto en «Nosotros» | Igual, con la línea `photo:` en `nosotros/index.html` y `en/about/index.html` |
-| Productos | Campo «Fotografía» del producto en el portal |
-| Blog y noticias | Campo «Imagen de portada» en el portal |
+| Productos | Campo «Fotografía principal» del producto en el portal; «Más fotografías» crea la galería de la ficha |
+| Foto en «Nosotros» | Súbala a `assets/uploads/` y quite el `#` de la línea `photo:` en `nosotros/index.html` y `en/about/index.html` |
+| Blog y noticias | Campo «Imagen de portada» en el portal (horizontal, 1200 × 675 px) |
 
-Recomendación: JPG o WebP de hasta 300 KB. Los productos se ven mejor con fondo blanco y formato cuadrado.
+Recomendación: WebP o PNG sin fondo para productos (hasta 300 KB); JPG para portadas del blog.
 
 ## 6. Estructura del proyecto
 

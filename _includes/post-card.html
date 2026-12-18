@@ -5,7 +5,7 @@
     {%- assign _img = p.image | default: "" -%}{%- if _img != "" %}
     <img src="{{ p.image }}" alt="" loading="lazy" width="640" height="400">
     {%- else %}
-    <span class="post-card__ph">{% include icon.html name="flame" %}</span>
+    <span class="post-card__ph"><img src="/assets/img/brand/emblem-red.svg" alt="" width="96" height="96"></span>
     {%- endif %}
     <span class="post-card__cat">{{ p.categories | first | capitalize }}</span>
   </a>

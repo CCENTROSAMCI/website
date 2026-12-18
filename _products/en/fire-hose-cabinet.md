@@ -18,7 +18,7 @@ applications:
   - "Hospitals and hotels"
   - "Industrial plants"
 quote_item: 8
-image: ""
+image: "/assets/img/products/kit-manguera.webp"
 ---
 
 We supply and install **fire hose cabinets** with hose, nozzle, valve and extinguisher space, as part of your building's fire protection water network.

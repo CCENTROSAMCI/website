@@ -89,7 +89,8 @@ content:
             - { value: extintores, label: "Extintores" }
             - { value: sistemas, label: "Sistemas contra incendio" }
             - { value: equipos, label: "Equipo y señalización" }
-      - { name: image, label: "Fotografía (fondo blanco o transparente, cuadrada)", type: image }
+      - { name: image, label: "Fotografía principal (PNG o WebP sin fondo)", type: image }
+      - { name: gallery, label: "Más fotografías (opcional)", type: image, list: true }
       - name: illustration
         label: "Ilustración (se usa si no hay fotografía)"
         type: select
@@ -108,7 +109,7 @@ content:
       - name: quote_item
         label: "Producto equivalente en el formulario de cotización"
         type: select
-        default: 10
+        default: 14
         options:
           values:
             - { value: 0, label: "Extintor PQS ABC" }
@@ -121,7 +122,11 @@ content:
             - { value: 7, label: "Extintor para vehículo" }
             - { value: 8, label: "Gabinete contra incendio" }
             - { value: 9, label: "Señalización" }
-            - { value: 10, label: "Otro" }
+            - { value: 10, label: "Rociadores automáticos" }
+            - { value: 11, label: "Detectores de humo o monóxido" }
+            - { value: 12, label: "Válvula siamesa" }
+            - { value: 13, label: "Gabinete o base para extintor" }
+            - { value: 14, label: "Otro" }
       - { name: ref, label: "Clave de traducción (la misma en español e inglés, sin espacios)", type: string, required: true }
       - { name: body, label: "Descripción completa", type: rich-text }
 

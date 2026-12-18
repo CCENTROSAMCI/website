@@ -11,14 +11,18 @@ illustration: co2
 illustration_label: "CO₂"
 fire_classes: ["B", "C"]
 capacities: ["5 lb", "10 lb", "15 lb", "20 lb"]
-brands: ["Amerex", "Gloria"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Centros de datos y cuartos de servidores"
   - "Tableros y subestaciones eléctricas"
   - "Laboratorios y equipo médico"
   - "Áreas con maquinaria sensible"
 quote_item: 1
-image: ""
+image: "/assets/img/products/extintor-co2-10lb-ul.webp"
+gallery:
+  - "/assets/img/products/extintor-co2-10lb-ul.webp"
+  - "/assets/img/products/extintor-co2-10lb-ce.webp"
+  - "/assets/img/products/extintor-co2-20lb.webp"
 ---
 
 El extintor de **dióxido de carbono (CO₂)** sofoca el fuego desplazando el oxígeno y enfriando la zona, sin dejar residuos. Por eso es la opción preferida para proteger equipos electrónicos costosos.

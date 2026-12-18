@@ -11,14 +11,14 @@ illustration: vehicle
 illustration_label: "ABC"
 fire_classes: ["A", "B", "C"]
 capacities: ["2.5 lb", "5 lb"]
-brands: ["Amerex", "Gloria"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Private cars"
   - "Company fleets"
   - "Cargo and passenger transport"
   - "Heavy machinery"
 quote_item: 7
-image: ""
+image: "/assets/img/products/extintor-pqs-2-5lb.webp"
 ---
 
 A compact **vehicle extinguisher** can stop a small fire before it becomes a total loss. It includes a bracket designed to withstand vibration.

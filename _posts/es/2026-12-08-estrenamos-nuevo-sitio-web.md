@@ -4,7 +4,8 @@ description: "Ahora puede conocer nuestro catálogo, solicitar cotizaciones en l
 date: 2026-12-08 08:00:00 -0600
 categories: noticias
 ref: nuevo-sitio-web
-image: ""
+image: "/assets/img/blog/nuevo-sitio-web.jpg"
+image_alt: "Logotipo de CCENTROSAMCI junto a extintores Gloria"
 ---
 
 Después de más de cinco décadas protegiendo a Honduras, **CCENTROSAMCI estrena su nuevo sitio web oficial** en [www.centrosamci.com](https://www.centrosamci.com).

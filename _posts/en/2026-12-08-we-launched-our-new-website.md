@@ -4,7 +4,8 @@ description: "You can now browse our catalog, request quotes online and read fir
 date: 2026-12-08 08:00:00 -0600
 categories: news
 ref: nuevo-sitio-web
-image: ""
+image: "/assets/img/blog/nuevo-sitio-web.jpg"
+image_alt: "CCENTROSAMCI logo next to Gloria fire extinguishers"
 ---
 
 After more than five decades protecting Honduras, **CCENTROSAMCI is launching its new official website** at [www.centrosamci.com](https://www.centrosamci.com).

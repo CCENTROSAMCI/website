@@ -11,14 +11,18 @@ illustration: co2
 illustration_label: "CO₂"
 fire_classes: ["B", "C"]
 capacities: ["5 lb", "10 lb", "15 lb", "20 lb"]
-brands: ["Amerex", "Gloria"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Data centers and server rooms"
   - "Electrical panels and substations"
   - "Laboratories and medical equipment"
   - "Areas with sensitive machinery"
 quote_item: 1
-image: ""
+image: "/assets/img/products/extintor-co2-10lb-ul.webp"
+gallery:
+  - "/assets/img/products/extintor-co2-10lb-ul.webp"
+  - "/assets/img/products/extintor-co2-10lb-ce.webp"
+  - "/assets/img/products/extintor-co2-20lb.webp"
 ---
 
 The **carbon dioxide (CO₂)** extinguisher smothers fire by displacing oxygen and cooling the area, leaving no residue. That makes it the preferred choice to protect expensive electronic equipment.

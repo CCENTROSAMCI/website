@@ -4,7 +4,8 @@ description: "Monthly inspection, annual maintenance, 6-year examination and hyd
 date: 2026-11-20 09:00:00 -0600
 categories: blog
 ref: guia-nfpa-10
-image: ""
+image: "/assets/img/blog/guia-nfpa-10.jpg"
+image_alt: "Extinguisher with stand and extinguisher cabinet, NFPA 10"
 ---
 
 Having fire extinguishers is not enough: **an extinguisher only protects you if it works when you need it**. That is why NFPA 10, the international standard for portable fire extinguishers, sets a clear schedule for inspection, maintenance and testing.

@@ -187,4 +187,16 @@
     var subject = '[' + label + '] ' + form.getAttribute('data-subject-base') + ' · ' + company + (total ? ' · ' + total + ' u.' : '');
     $('[data-subject]', form).value = subject.slice(0, 150);
   }
+
+  // Galería de fotos en la ficha de producto
+  var galMain = document.querySelector('[data-gallery-main]');
+  if (galMain) {
+    var thumbs = Array.prototype.slice.call(document.querySelectorAll('.gallery__thumb'));
+    thumbs.forEach(function (b) {
+      b.addEventListener('click', function () {
+        galMain.src = b.querySelector('img').src;
+        thumbs.forEach(function (x) { x.classList.toggle('is-active', x === b); });
+      });
+    });
+  }
 })();

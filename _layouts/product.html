@@ -8,7 +8,14 @@ layout: default
   <div class="container product">
     <div class="product__media">
       {%- assign _img = page.image | default: "" -%}{%- if _img != "" %}
-      <img src="{{ page.image }}" alt="{{ page.title }}" width="600" height="600">
+      <img src="{{ page.image }}" alt="{{ page.title }}" width="600" height="600" data-gallery-main>
+      {%- if page.gallery and page.gallery.size > 1 %}
+      <ul class="gallery" aria-label="{% if page.lang == 'en' %}More photos{% else %}Más fotografías{% endif %}">
+        {%- for g in page.gallery %}
+        <li><button type="button" class="gallery__thumb{% if g == page.image %} is-active{% endif %}" aria-label="{% if page.lang == 'en' %}Photo{% else %}Foto{% endif %} {{ forloop.index }}"><img src="{{ g }}" alt="" loading="lazy" width="80" height="80"></button></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
       {%- else %}
       {% include illustration.html variant=page.illustration label=page.illustration_label alt=page.title %}
       {%- endif %}

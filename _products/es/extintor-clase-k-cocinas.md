@@ -11,14 +11,14 @@ illustration: k
 illustration_label: "K"
 fire_classes: ["A", "K"]
 capacities: ["6 L"]
-brands: ["Amerex"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Restaurantes y cafeterías"
   - "Hoteles y centros de eventos"
   - "Comedores industriales"
   - "Hospitales y centros educativos"
 quote_item: 4
-image: ""
+image: "/assets/img/products/extintor-clase-k-6l.webp"
 ---
 
 El extintor **Clase K** utiliza una solución de acetato de potasio que enfría el aceite y forma una capa jabonosa que evita que el fuego se reavive. Es el único tipo recomendado por la norma NFPA 10 para freidoras y cocinas comerciales.

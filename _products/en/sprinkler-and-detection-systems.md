@@ -18,7 +18,10 @@ applications:
   - "Hotels and hospitals"
   - "Industry"
 quote_item: 10
-image: ""
+image: "/assets/img/products/rociador-montante.webp"
+gallery:
+  - "/assets/img/products/rociador-montante.webp"
+  - "/assets/img/products/rociador-colgante.webp"
 ---
 
 A **sprinkler and detection system** works automatically: it detects smoke or heat, sounds the alarm and controls the fire at its earliest stage, even when nobody is around.

@@ -10,15 +10,18 @@ featured: false
 illustration: wheeled
 illustration_label: "ABC"
 fire_classes: ["A", "B", "C"]
-capacities: ["50 lb", "150 lb"]
-brands: ["Amerex"]
+capacities: ["50 lb", "100 lb", "150 lb"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Plantas industriales"
   - "Bodegas y centros logísticos"
   - "Gasolineras"
   - "Puertos y patios de maniobra"
 quote_item: 6
-image: ""
+image: "/assets/img/products/extintor-pqs-50lb.webp"
+gallery:
+  - "/assets/img/products/extintor-pqs-50lb.webp"
+  - "/assets/img/products/extintor-pqs-100lb.webp"
 ---
 
 Los **extintores rodantes** ofrecen mucha más capacidad de agente y mayor alcance que los portátiles, para riesgos de gran escala. Se desplazan fácilmente sobre ruedas y los opera una sola persona.

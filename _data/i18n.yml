@@ -7,7 +7,7 @@ es:
   lang_name: Español
   switch_label: English
   skip: Saltar al contenido
-  tagline: Pioneros en extintores y protección contra incendios en Honduras desde 1973
+  tagline: Pioneros en extintores en Honduras desde 1973 · Distribuidores exclusivos de extintores Gloria
   nav:
     home: { label: Inicio, url: / }
     items:
@@ -76,23 +76,17 @@ es:
 
   home:
     title: "Extintores en Honduras | Venta, recarga y mantenimiento NFPA 10"
-    description: "CCENTROSAMCI, pioneros en extintores en Honduras desde 1973. Venta, recarga y mantenimiento de extintores bajo norma NFPA 10, sistemas contra incendio y entrega a domicilio en Tegucigalpa y San Pedro Sula."
+    description: "CCENTROSAMCI, pioneros en extintores en Honduras desde 1973 y distribuidores exclusivos de extintores Gloria. Venta, recarga y mantenimiento de extintores bajo norma NFPA 10, sistemas contra incendio y entrega a domicilio en Tegucigalpa y San Pedro Sula."
     hero:
       eyebrow: Desde 1973 · Pioneros en Honduras
       title: "Protección contra incendios en la que Honduras <em>confía</em>"
-      lead: "Más de cinco décadas equipando a bancos, industrias e instituciones con extintores y sistemas contra incendio de marcas líderes, bajo la norma NFPA 10 y con entrega hasta su puerta."
+      lead: "Más de cinco décadas equipando a bancos, industrias e instituciones. Distribuidores exclusivos de extintores Gloria en Honduras, con servicio bajo norma NFPA 10 y entrega hasta su puerta."
       primary: Solicitar cotización
       secondary: WhatsApp Ventas
-      badges:
-        - NFPA 10
-        - Amerex
-        - Gloria
-      card_1: { title: Certificación NFPA 10, text: Cumplimiento al pie de la letra }
-      card_2: { title: Entrega a domicilio, text: Llevamos sus extintores hasta su puerta }
     stats:
-      - { value: "1973", label: Año de fundación }
-      - { value: "{years}+", label: Años de experiencia }
-      - { value: NFPA 10, label: Empresa certificada }
+      - { value: "{years}+", label: "Años de experiencia, desde 1973" }
+      - { value: Gloria, label: Distribuidor exclusivo en Honduras }
+      - { value: NFPA 10, label: Servicio certificado }
       - { value: "2", label: "Sedes: Tegucigalpa y San Pedro Sula" }
     clients:
       eyebrow: Quienes confían en nosotros
@@ -103,17 +97,17 @@ es:
       title: Todo para proteger su empresa del fuego
       text: Equipos de marcas reconocidas mundialmente y un servicio técnico que cumple la norma al pie de la letra.
       items:
-        - { icon: extinguisher, title: Extintores, text: "PQS, CO₂, agua, espuma, Clase K y agente limpio, en todas las capacidades.", url: /productos/#extintores }
-        - { icon: system, title: Sistemas contra incendio, text: "Gabinetes, rociadores, detección y alarma, y supresión para cocinas.", url: /productos/#sistemas }
-        - { icon: wrench, title: Recarga y mantenimiento, text: "Inspección, mantenimiento y prueba hidrostática en taller con técnicos certificados.", url: /servicios/ }
-        - { icon: sign, title: Señalización y equipo, text: "Señalización fotoluminiscente, gabinetes, soportes y accesorios.", url: /productos/#equipos }
+        - { icon: extinguisher, img: /assets/img/products/extintor-pqs-20lb.webp, title: Extintores, text: "PQS, CO₂, agua, espuma, Clase K y agente limpio, en todas las capacidades.", url: /productos/#extintores }
+        - { icon: system, img: /assets/img/products/rociador-colgante.webp, title: Sistemas contra incendio, text: "Gabinetes, rociadores, detección y alarma, y supresión para cocinas.", url: /productos/#sistemas }
+        - { icon: wrench, img: /assets/img/products/extintor-co2-20lb.webp, title: Recarga y mantenimiento, text: "Inspección, mantenimiento y prueba hidrostática en taller con técnicos certificados.", url: /servicios/ }
+        - { icon: sign, img: /assets/img/products/gabinete-metal-extintor.webp, title: Señalización y equipo, text: "Señalización fotoluminiscente, gabinetes, soportes y accesorios.", url: /productos/#equipos }
     pillars:
       eyebrow: Por qué CCENTROSAMCI
       title: Cuando se trata de seguridad, la experiencia no se improvisa
       items:
         - { icon: legacy, title: Legado, text: "Desde 1973 somos los pioneros del rubro de extintores en Honduras. Más de medio siglo de experiencia respalda cada equipo que entregamos." }
         - { icon: award, title: Prestigio, text: "Bancos, grandes empresas e instituciones nos confían su protección desde hace años, y en muchos casos, décadas." }
-        - { icon: shield, title: Calidad sin negociar, text: "Materiales y agentes extintores de calidad y marcas de prestigio como Amerex y Gloria. La calidad no se negocia porque su seguridad no se negocia." }
+        - { icon: shield, title: Calidad sin negociar, text: "Somos distribuidores exclusivos de extintores Gloria en Honduras y trabajamos con Amerex. La calidad no se negocia porque su seguridad no se negocia." }
         - { icon: check, title: Norma NFPA 10, text: "Contamos con certificación NFPA 10 y cumplimos la normativa al pie de la letra en cada venta, recarga y mantenimiento." }
     nfpa:
       eyebrow: Norma NFPA 10
@@ -136,7 +130,17 @@ es:
     brands:
       eyebrow: Marcas de prestigio
       title: Trabajamos con fabricantes líderes
-      text: Distribuimos y damos servicio a equipos de marcas reconocidas internacionalmente por su confiabilidad.
+      text: Además de Gloria, distribuimos y damos servicio a equipos de marcas reconocidas internacionalmente por su confiabilidad.
+    gloria:
+      eyebrow: Distribuidor exclusivo
+      title: "Extintores Gloria: en Honduras, solo con CCENTROSAMCI"
+      text: "Somos los distribuidores exclusivos de la marca de extintores Gloria en Honduras. Polvo químico seco, CO₂, agua y Clase K, con respaldo de fábrica, repuestos originales y el servicio de nuestro taller certificado."
+      points:
+        - "Equipos nuevos con garantía y certificación de fábrica"
+        - "Repuestos y agentes originales para recarga"
+        - "Capacidades desde 2.5 lb hasta 100 lb"
+      cta: Cotizar extintores Gloria
+      more: Ver catálogo
     posts:
       eyebrow: Blog y noticias
       title: Conocimiento que salva vidas
@@ -153,7 +157,7 @@ es:
         - q: ¿Atienden en todo el país?
           a: "Contamos con sedes en Tegucigalpa y San Pedro Sula y atendemos proyectos y empresas en toda Honduras."
         - q: ¿Qué marcas de extintores venden?
-          a: "Trabajamos con marcas de prestigio internacional como Amerex y Gloria, además de repuestos y agentes extintores de calidad certificada."
+          a: "Somos distribuidores exclusivos de la marca de extintores Gloria en Honduras. También trabajamos con Amerex, además de repuestos y agentes extintores de calidad certificada."
     cta:
       title: ¿Su empresa está realmente protegida?
       text: "Cuéntenos qué necesita y reciba una cotización con equipos certificados bajo NFPA 10."
@@ -165,16 +169,18 @@ es:
     heading: Más de medio siglo protegiendo a Honduras
     lead: "Desde 1973, CCENTROSAMCI ha sido sinónimo de extintores en Honduras. Fuimos pioneros en el rubro y hoy seguimos siendo la referencia para las empresas que no están dispuestas a negociar con su seguridad."
     story_title: Nuestra historia
+    story_heading: Pioneros en extintores en Honduras desde 1973
+    gloria_line: Distribuidores exclusivos de extintores Gloria en Honduras
     story:
       - "CCENTROSAMCI —Compañía Centroamericana de Servicios, Acoplamientos y Materiales Contra Incendio— nació en 1973 con una misión clara: que cada empresa y cada familia hondureña cuente con equipo confiable para enfrentar un incendio."
       - "Desde entonces hemos crecido junto a nuestros clientes. Bancos, industrias, hospitales, comercios e instituciones nos han confiado su protección durante años y, en muchos casos, durante décadas. Esa relación de largo plazo es nuestro mayor orgullo."
-      - "Hoy operamos desde Tegucigalpa y San Pedro Sula, con taller propio, técnicos certificados y una operación de entrega que lleva los extintores hasta la puerta de cada cliente."
+      - "Hoy somos los distribuidores exclusivos de la marca de extintores Gloria en Honduras y operamos desde Tegucigalpa y San Pedro Sula, con taller propio, técnicos certificados y una operación de entrega que lleva los extintores hasta la puerta de cada cliente."
     timeline_title: Nuestra trayectoria
     timeline:
       - { year: "1973", text: "Fundación de CCENTROSAMCI, pioneros del rubro de extintores en Honduras." }
       - { year: "Décadas", text: "Crecemos junto a bancos, industrias e instituciones que siguen confiando en nosotros." }
       - { year: "NFPA 10", text: "Obtenemos la certificación NFPA 10 y la aplicamos al pie de la letra en cada servicio." }
-      - { year: "Hoy", text: "Sedes en Tegucigalpa y San Pedro Sula, taller certificado y entrega a domicilio." }
+      - { year: "Hoy", text: "Distribuidores exclusivos de extintores Gloria, con sedes en Tegucigalpa y San Pedro Sula, taller certificado y entrega a domicilio." }
     values_title: Lo que nos define
     mission_title: Misión
     mission: "Proteger la vida y el patrimonio de nuestros clientes con equipos contra incendio de calidad y un servicio técnico que cumple rigurosamente la norma NFPA 10."
@@ -183,7 +189,7 @@ es:
 
   products:
     title: "Extintores y equipo contra incendio en Honduras | Catálogo"
-    description: "Catálogo de extintores PQS ABC, CO₂, Clase K, agua, espuma y agente limpio, sistemas contra incendio y señalización. Marcas Amerex y Gloria. Cotice en línea."
+    description: "Catálogo de extintores PQS ABC, CO₂, Clase K, agua, espuma y agente limpio, sistemas contra incendio y señalización. Distribuidor exclusivo de Gloria en Honduras. Cotice en línea."
     eyebrow: Productos
     heading: Equipo contra incendio certificado
     lead: "Extintores y sistemas de marcas líderes, seleccionados y preparados bajo la norma NFPA 10. ¿No sabe cuál necesita? Le asesoramos sin costo."
@@ -316,8 +322,12 @@ es:
       - Extintor para vehículo
       - Gabinete contra incendio
       - Señalización
+      - Rociadores automáticos
+      - Detectores de humo o monóxido
+      - Válvula siamesa
+      - Gabinete o base para extintor
       - Otro / no estoy seguro
-    capacities_list: ["2.5 lb", "5 lb", "10 lb", "15 lb", "20 lb", "50 lb", "150 lb", "2.5 gal", "6 L", No estoy seguro]
+    capacities_list: ["2.5 lb", "5 lb", "10 lb", "15 lb", "20 lb", "50 lb", "100 lb", "150 lb", "2.5 gal", "6 L", No estoy seguro]
     existing: ¿Cuántos extintores tiene actualmente? (para recarga o mantenimiento)
     timeline: ¿Para cuándo lo necesita?
     timelines:
@@ -346,7 +356,7 @@ en:
   lang_name: English
   switch_label: Español
   skip: Skip to content
-  tagline: Pioneers in fire extinguishers and fire protection in Honduras since 1973
+  tagline: Fire extinguisher pioneers in Honduras since 1973 · Exclusive distributors of Gloria extinguishers
   nav:
     home: { label: Home, url: /en/ }
     items:
@@ -415,23 +425,17 @@ en:
 
   home:
     title: "Fire Extinguishers in Honduras | Sales, Refill & NFPA 10 Maintenance"
-    description: "CCENTROSAMCI, pioneers in fire extinguishers in Honduras since 1973. Fire extinguisher sales, refill and NFPA 10 maintenance, fire protection systems and delivery in Tegucigalpa and San Pedro Sula."
+    description: "CCENTROSAMCI, pioneers in fire extinguishers in Honduras since 1973 and exclusive distributors of Gloria extinguishers. Fire extinguisher sales, refill and NFPA 10 maintenance, fire protection systems and delivery in Tegucigalpa and San Pedro Sula."
     hero:
       eyebrow: Since 1973 · Pioneers in Honduras
       title: "Fire protection Honduras <em>trusts</em>"
-      lead: "For more than five decades we have equipped banks, industries and institutions with fire extinguishers and fire protection systems from leading brands, following NFPA 10 and delivered right to their door."
+      lead: "For more than five decades we have equipped banks, industries and institutions. Exclusive distributors of Gloria fire extinguishers in Honduras, with NFPA 10 service and delivery right to your door."
       primary: Request a quote
       secondary: Sales WhatsApp
-      badges:
-        - NFPA 10
-        - Amerex
-        - Gloria
-      card_1: { title: NFPA 10 certified, text: We follow the standard to the letter }
-      card_2: { title: Door-to-door delivery, text: We bring your extinguishers to you }
     stats:
-      - { value: "1973", label: Year founded }
-      - { value: "{years}+", label: Years of experience }
-      - { value: NFPA 10, label: Certified company }
+      - { value: "{years}+", label: "Years of experience, since 1973" }
+      - { value: Gloria, label: Exclusive distributor in Honduras }
+      - { value: NFPA 10, label: Certified service }
       - { value: "2", label: "Branches: Tegucigalpa & San Pedro Sula" }
     clients:
       eyebrow: Trusted by
@@ -442,17 +446,17 @@ en:
       title: Everything you need to protect your business from fire
       text: World-renowned equipment and a technical service that follows the standard to the letter.
       items:
-        - { icon: extinguisher, title: Fire extinguishers, text: "Dry chemical, CO₂, water, foam, Class K and clean agent, in every size.", url: /en/products/#extintores }
-        - { icon: system, title: Fire protection systems, text: "Hose cabinets, sprinklers, detection and alarm, and kitchen suppression.", url: /en/products/#sistemas }
-        - { icon: wrench, title: Refill & maintenance, text: "Inspection, maintenance and hydrostatic testing by certified technicians.", url: /en/services/ }
-        - { icon: sign, title: Signage & equipment, text: "Photoluminescent signage, cabinets, brackets and accessories.", url: /en/products/#equipos }
+        - { icon: extinguisher, img: /assets/img/products/extintor-pqs-20lb.webp, title: Fire extinguishers, text: "Dry chemical, CO₂, water, foam, Class K and clean agent, in every size.", url: /en/products/#extintores }
+        - { icon: system, img: /assets/img/products/rociador-colgante.webp, title: Fire protection systems, text: "Hose cabinets, sprinklers, detection and alarm, and kitchen suppression.", url: /en/products/#sistemas }
+        - { icon: wrench, img: /assets/img/products/extintor-co2-20lb.webp, title: Refill & maintenance, text: "Inspection, maintenance and hydrostatic testing by certified technicians.", url: /en/services/ }
+        - { icon: sign, img: /assets/img/products/gabinete-metal-extintor.webp, title: Signage & equipment, text: "Photoluminescent signage, cabinets, brackets and accessories.", url: /en/products/#equipos }
     pillars:
       eyebrow: Why CCENTROSAMCI
       title: When it comes to safety, experience cannot be improvised
       items:
         - { icon: legacy, title: Legacy, text: "Since 1973 we have been the pioneers of the fire extinguisher industry in Honduras. Over half a century of experience stands behind every unit we deliver." }
         - { icon: award, title: Prestige, text: "Banks, major companies and institutions have trusted us with their protection for years, and in many cases, decades." }
-        - { icon: shield, title: Uncompromising quality, text: "Quality materials and extinguishing agents from prestigious brands such as Amerex and Gloria. We never compromise on quality because your safety is not negotiable." }
+        - { icon: shield, title: Uncompromising quality, text: "We are the exclusive distributors of Gloria fire extinguishers in Honduras and also work with Amerex. We never compromise on quality because your safety is not negotiable." }
         - { icon: check, title: NFPA 10 standard, text: "We hold NFPA 10 certification and follow the standard to the letter in every sale, refill and maintenance service." }
     nfpa:
       eyebrow: NFPA 10 standard
@@ -475,7 +479,17 @@ en:
     brands:
       eyebrow: Prestigious brands
       title: We work with leading manufacturers
-      text: We distribute and service equipment from internationally recognized brands known for their reliability.
+      text: Besides Gloria, we distribute and service equipment from internationally recognized brands known for their reliability.
+    gloria:
+      eyebrow: Exclusive distributor
+      title: "Gloria fire extinguishers: in Honduras, only at CCENTROSAMCI"
+      text: "We are the exclusive distributors of Gloria fire extinguishers in Honduras. Dry chemical, CO₂, water and Class K, with factory backing, original spare parts and the service of our certified workshop."
+      points:
+        - "New units with factory warranty and certification"
+        - "Original parts and agents for refills"
+        - "Sizes from 2.5 lb up to 100 lb"
+      cta: Quote Gloria extinguishers
+      more: View catalog
     posts:
       eyebrow: Blog & news
       title: Knowledge that saves lives
@@ -492,7 +506,7 @@ en:
         - q: Do you serve the whole country?
           a: "We have branches in Tegucigalpa and San Pedro Sula and serve companies and projects throughout Honduras."
         - q: Which brands do you sell?
-          a: "We work with internationally recognized brands such as Amerex and Gloria, along with certified-quality spare parts and extinguishing agents."
+          a: "We are the exclusive distributors of Gloria fire extinguishers in Honduras. We also work with Amerex, along with certified-quality spare parts and extinguishing agents."
     cta:
       title: Is your business truly protected?
       text: "Tell us what you need and receive a quote for NFPA 10 certified equipment."
@@ -504,16 +518,18 @@ en:
     heading: Over half a century protecting Honduras
     lead: "Since 1973, CCENTROSAMCI has been synonymous with fire extinguishers in Honduras. We pioneered the industry, and today we remain the benchmark for companies that will not compromise on safety."
     story_title: Our story
+    story_heading: Fire extinguisher pioneers in Honduras since 1973
+    gloria_line: Exclusive distributors of Gloria fire extinguishers in Honduras
     story:
       - "CCENTROSAMCI (Compañía Centroamericana de Servicios, Acoplamientos y Materiales Contra Incendio) was founded in 1973 with a clear mission: to make sure every Honduran business and family has reliable equipment to fight a fire."
       - "We have grown alongside our clients ever since. Banks, industries, hospitals, retailers and institutions have trusted us with their protection for years and, in many cases, for decades. That long-term relationship is our greatest source of pride."
-      - "Today we operate from Tegucigalpa and San Pedro Sula, with our own workshop, certified technicians and a delivery operation that brings extinguishers right to each client's door."
+      - "Today we are the exclusive distributors of Gloria fire extinguishers in Honduras and operate from Tegucigalpa and San Pedro Sula, with our own workshop, certified technicians and a delivery operation that brings extinguishers right to each client's door."
     timeline_title: Our journey
     timeline:
       - { year: "1973", text: "CCENTROSAMCI is founded, pioneering the fire extinguisher industry in Honduras." }
       - { year: "Decades", text: "We grow alongside banks, industries and institutions that still trust us today." }
       - { year: "NFPA 10", text: "We earn NFPA 10 certification and apply it to the letter in every service." }
-      - { year: "Today", text: "Branches in Tegucigalpa and San Pedro Sula, a certified workshop and door-to-door delivery." }
+      - { year: "Today", text: "Exclusive Gloria distributors, with branches in Tegucigalpa and San Pedro Sula, a certified workshop and door-to-door delivery." }
     values_title: What defines us
     mission_title: Mission
     mission: "To protect our clients' lives and property with quality fire protection equipment and a technical service that rigorously follows NFPA 10."
@@ -522,7 +538,7 @@ en:
 
   products:
     title: "Fire Extinguishers & Fire Protection Equipment in Honduras | Catalog"
-    description: "Catalog of ABC dry chemical, CO₂, Class K, water, foam and clean agent extinguishers, fire protection systems and signage. Amerex and Gloria brands. Request a quote online."
+    description: "Catalog of ABC dry chemical, CO₂, Class K, water, foam and clean agent extinguishers, fire protection systems and signage. Exclusive Gloria distributor in Honduras. Request a quote online."
     eyebrow: Products
     heading: Certified fire protection equipment
     lead: "Extinguishers and systems from leading brands, selected and prepared under NFPA 10. Not sure which one you need? We will advise you at no cost."
@@ -654,8 +670,12 @@ en:
       - Vehicle extinguisher
       - Fire hose cabinet
       - Signage
+      - Automatic sprinklers
+      - Smoke or CO detectors
+      - Siamese valve
+      - Extinguisher cabinet or stand
       - Other / not sure
-    capacities_list: ["2.5 lb", "5 lb", "10 lb", "15 lb", "20 lb", "50 lb", "150 lb", "2.5 gal", "6 L", Not sure]
+    capacities_list: ["2.5 lb", "5 lb", "10 lb", "15 lb", "20 lb", "50 lb", "100 lb", "150 lb", "2.5 gal", "6 L", Not sure]
     existing: How many extinguishers do you currently have? (for refill or maintenance)
     timeline: When do you need it?
     timelines:

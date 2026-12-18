@@ -4,7 +4,8 @@ description: "Inspección mensual, mantenimiento anual, examen de 6 años y prue
 date: 2026-11-20 09:00:00 -0600
 categories: blog
 ref: guia-nfpa-10
-image: ""
+image: "/assets/img/blog/guia-nfpa-10.jpg"
+image_alt: "Extintor con base y gabinete para extintor, norma NFPA 10"
 ---
 
 Tener extintores no es suficiente: **un extintor solo protege si funciona en el momento en que se necesita**. Por eso la norma NFPA 10, el estándar internacional para extintores portátiles, establece un calendario claro de inspección, mantenimiento y pruebas.

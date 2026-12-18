@@ -4,7 +4,8 @@ description: "ABC dry chemical, CO₂, Class K, water or clean agent: learn the 
 date: 2026-12-01 09:00:00 -0600
 categories: blog
 ref: tipos-de-extintores
-image: ""
+image: "/assets/img/blog/tipos-de-extintores.jpg"
+image_alt: "Gloria ABC, CO₂, water and Class K fire extinguishers"
 ---
 
 Using the wrong extinguisher can be useless, or even dangerous. The first step to choosing well is understanding **fire classes**.

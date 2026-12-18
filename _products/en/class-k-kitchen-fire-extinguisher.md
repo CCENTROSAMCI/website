@@ -11,14 +11,14 @@ illustration: k
 illustration_label: "K"
 fire_classes: ["A", "K"]
 capacities: ["6 L"]
-brands: ["Amerex"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Restaurants and cafés"
   - "Hotels and event venues"
   - "Industrial cafeterias"
   - "Hospitals and schools"
 quote_item: 4
-image: ""
+image: "/assets/img/products/extintor-clase-k-6l.webp"
 ---
 
 The **Class K** extinguisher uses a potassium acetate solution that cools the oil and forms a soapy layer that prevents re-ignition. It is the type recommended by NFPA 10 for fryers and commercial kitchens.

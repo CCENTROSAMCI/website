@@ -4,7 +4,8 @@ description: "PQS ABC, CO₂, Clase K, agua o agente limpio: conozca las clases 
 date: 2026-12-01 09:00:00 -0600
 categories: blog
 ref: tipos-de-extintores
-image: ""
+image: "/assets/img/blog/tipos-de-extintores.jpg"
+image_alt: "Extintores Gloria de PQS, CO₂, agua y Clase K"
 ---
 
 Usar el extintor equivocado puede ser inútil, o incluso peligroso. El primer paso para elegir bien es conocer **las clases de fuego**.

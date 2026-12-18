@@ -18,7 +18,7 @@ applications:
   - "Hospitales y hoteles"
   - "Plantas industriales"
 quote_item: 8
-image: ""
+image: "/assets/img/products/kit-manguera.webp"
 ---
 
 Suministramos e instalamos **gabinetes contra incendio** con manguera, pitón, válvula y espacio para extintor, como parte de la red hidráulica de protección de su edificio.

@@ -11,14 +11,14 @@ illustration: vehicle
 illustration_label: "ABC"
 fire_classes: ["A", "B", "C"]
 capacities: ["2.5 lb", "5 lb"]
-brands: ["Amerex", "Gloria"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Automóviles particulares"
   - "Flotas empresariales"
   - "Transporte de carga y pasajeros"
   - "Maquinaria pesada"
 quote_item: 7
-image: ""
+image: "/assets/img/products/extintor-pqs-2-5lb.webp"
 ---
 
 Un **extintor para vehículo** compacto puede detener un conato de incendio antes de que se convierta en una pérdida total. Incluye soporte diseñado para resistir vibraciones.

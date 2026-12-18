@@ -18,7 +18,10 @@ applications:
   - "Hoteles y hospitales"
   - "Industria"
 quote_item: 10
-image: ""
+image: "/assets/img/products/rociador-montante.webp"
+gallery:
+  - "/assets/img/products/rociador-montante.webp"
+  - "/assets/img/products/rociador-colgante.webp"
 ---
 
 Un **sistema de rociadores y detección** actúa de forma automática: detecta el humo o el calor, da la alarma y controla el fuego en su etapa inicial, incluso cuando no hay nadie presente.

@@ -11,14 +11,14 @@ illustration: water
 illustration_label: "H₂O"
 fire_classes: ["A"]
 capacities: ["2.5 gal"]
-brands: ["Amerex"]
+brands: ["Gloria", "Amerex"]
 applications:
   - "Archivos y bodegas de papel"
   - "Centros educativos"
   - "Hoteles y áreas comunes"
   - "Industria textil y maderera"
 quote_item: 2
-image: ""
+image: "/assets/img/products/extintor-agua-2-5gal.webp"
 ---
 
 El extintor de **agua presurizada** enfría los materiales combustibles sólidos y es muy eficaz en fuegos Clase A. **No debe usarse** en equipo eléctrico energizado ni en líquidos inflamables.
