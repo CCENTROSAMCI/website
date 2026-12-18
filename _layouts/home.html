@@ -17,37 +17,11 @@ body_class: is-home
         <a class="btn btn--primary btn--lg" href="{{ t.urls.quote }}">{{ h.hero.primary }} {% include icon.html name="arrow" %}</a>
         <a class="btn btn--wa-outline btn--lg" href="{% include wa-url.html %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ h.hero.secondary }}</a>
       </div>
-      <ul class="hero__trust reveal">
-        {%- for x in h.hero.trust %}
-        <li><span class="hero__trust-icon">{% include icon.html name=x.icon %}</span><span><strong>{{ x.k }}</strong><small>{{ x.v }}</small></span></li>
-        {%- endfor %}
-      </ul>
     </div>
     <div class="hero__visual reveal">
       <div class="hero__stage">
         <img class="hero__img" src="/assets/img/products/linea-gloria-pqs.webp" alt="{% if page.lang == 'en' %}Gloria ABC dry chemical fire extinguishers{% else %}Extintores Gloria de polvo químico seco ABC{% endif %}" width="725" height="1100" fetchpriority="high">
       </div>
-      <a class="hero__showcase" href="{{ t.urls.products }}#extintores">
-        <span><strong>{{ h.hero.showcase.title }}</strong><small>{{ h.hero.showcase.text }}</small></span>
-        <span class="hero__showcase-link">{{ h.hero.showcase.link }} {% include icon.html name="arrow" %}</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="quick" aria-label="{{ h.hero.actions_title }}">
-  <div class="container">
-    <div class="quick__card">
-      <p class="quick__title">{{ h.hero.actions_title }}</p>
-      <ul class="quick__list">
-        {%- for x in h.hero.actions %}
-        <li><a class="quick__item" href="{{ t.urls.quote }}?servicio={{ x.q }}">
-          <span class="quick__icon">{% include icon.html name=x.icon %}</span>
-          <span class="quick__txt"><strong>{{ x.title }}</strong><small>{{ x.text }}</small></span>
-          <span class="quick__go">{% include icon.html name="arrow" %}</span>
-        </a></li>
-        {%- endfor %}
-      </ul>
     </div>
   </div>
 </section>
