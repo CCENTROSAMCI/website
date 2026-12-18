@@ -1,0 +1,1 @@
+{%- assign _wt = site.data.i18n[page.lang] -%}{%- assign _wmsg = include.msg | default: _wt.common.wa_msg -%}https://wa.me/{{ site.data.company.whatsapp.number }}?text={{ _wmsg | url_encode | replace: "+", "%20" }}

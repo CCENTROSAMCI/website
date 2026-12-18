@@ -12,7 +12,7 @@
       {%- for cl in site.data.clients.clients %}
       <li class="client"{% if round == 2 %} aria-hidden="true"{% endif %}>
         {%- assign cl_logo = cl.logo | default: "" -%}{%- if cl_logo != "" %}
-        <img src="{{ cl.logo }}" alt="{{ cl.name }}" loading="lazy" height="56">
+        <span class="client__logo" style="--logo: url('{{ cl.logo | relative_url }}')"><span class="client__mask" aria-hidden="true"></span><img src="{{ cl.logo }}" alt="{{ cl.name }}" loading="lazy" height="56"></span>
         {%- else %}
         <span class="client__ph">{% include icon.html name="shield" %}<span>{% if cl.placeholder %}{{ t.sectors[cl.sector] | default: cl.name }}{% else %}{{ cl.name }}{% endif %}</span></span>
         {%- endif %}

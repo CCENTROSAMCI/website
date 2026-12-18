@@ -51,11 +51,12 @@
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
         var el = en.target, end = parseInt(el.getAttribute('data-count'), 10), suffix = el.getAttribute('data-suffix') || '';
-        var start = end > 1000 ? end - 60 : 0, t0 = null, dur = 1400;
+        var prefix = el.getAttribute('data-prefix') || '';
+        var start = 0, t0 = null, dur = 1400;
         var step = function (ts) {
           if (!t0) t0 = ts;
           var p = Math.min((ts - t0) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
-          el.textContent = Math.round(start + (end - start) * eased) + suffix;
+          el.textContent = prefix + Math.round(start + (end - start) * eased).toLocaleString('en-US') + suffix;
           if (p < 1) requestAnimationFrame(step);
         };
         requestAnimationFrame(step);

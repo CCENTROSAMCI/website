@@ -34,6 +34,9 @@ es:
     quote_short: Cotizar
     quote_this: Cotizar este producto
     whatsapp: Escribir por WhatsApp
+    wa_msg: "Hola CCENTROSAMCI, vi la información en su sitio web y me gustaría recibir más información."
+    wa_product: "Hola CCENTROSAMCI, vi en su sitio web el producto «{p}» y quisiera una cotización."
+    advice: Solicitar asesoría
     call: Llamar
     read_more: Leer más
     see_all: Ver todo
@@ -83,11 +86,22 @@ es:
       lead: "Más de cinco décadas equipando a bancos, industrias e instituciones. Distribuidores exclusivos de extintores Gloria en Honduras, con servicio bajo norma NFPA 10 y entrega hasta su puerta."
       primary: Solicitar cotización
       secondary: WhatsApp Ventas
+      badge: Distribuidor exclusivo de extintores Gloria en Honduras
+      trust:
+        - { icon: legacy, k: "Desde 1973", v: Pioneros en Honduras }
+        - { icon: users, k: "+2,000", v: Clientes }
+        - { icon: shield, k: NFPA 10, v: Servicio certificado }
+      showcase: { title: Línea Gloria PQS, text: "2.5 a 20 lb · Clases A, B y C", link: Ver extintores }
+      actions_title: ¿Qué necesita hoy?
+      actions:
+        - { icon: cart, title: Comprar extintores, text: "Equipos nuevos Gloria y Amerex, con entrega a domicilio.", q: compra }
+        - { icon: refill, title: Recarga y mantenimiento, text: "Taller certificado y control de fechas bajo NFPA 10.", q: recarga }
+        - { icon: chat, title: Asesoría gratuita, text: "Le decimos qué equipo necesita según su tipo de riesgo.", q: inspeccion }
     stats:
-      - { value: "{years}+", label: "Años de experiencia, desde 1973" }
+      - { value: "{years}+", count: "{years}", suffix: "+", label: "Años de experiencia, desde 1973" }
+      - { value: "+2,000", count: "2000", prefix: "+", label: Clientes confían en nosotros }
       - { value: Gloria, label: Distribuidor exclusivo en Honduras }
       - { value: NFPA 10, label: Servicio certificado }
-      - { value: "2", label: "Sedes: Tegucigalpa y San Pedro Sula" }
     clients:
       eyebrow: Quienes confían en nosotros
       title: Bancos, industrias e instituciones nos confían su seguridad
@@ -97,8 +111,8 @@ es:
       title: Todo para proteger su empresa del fuego
       text: Equipos de marcas reconocidas mundialmente y un servicio técnico que cumple la norma al pie de la letra.
       items:
-        - { icon: extinguisher, img: /assets/img/products/extintor-pqs-20lb.webp, title: Extintores, text: "PQS, CO₂, agua, espuma, Clase K y agente limpio, en todas las capacidades.", url: /productos/#extintores }
-        - { icon: system, img: /assets/img/products/rociador-colgante.webp, title: Sistemas contra incendio, text: "Gabinetes, rociadores, detección y alarma, y supresión para cocinas.", url: /productos/#sistemas }
+        - { icon: extinguisher, img: /assets/img/products/linea-gloria-pqs.webp, title: Extintores, text: "PQS, CO₂, agua, espuma, Clase K y agente limpio, en todas las capacidades.", url: /productos/#extintores }
+        - { icon: system, img: /assets/img/products/rociador-cromado.webp, title: Sistemas contra incendio, text: "Gabinetes, rociadores, detección y alarma, y supresión para cocinas.", url: /productos/#sistemas }
         - { icon: wrench, img: /assets/img/products/extintor-co2-20lb.webp, title: Recarga y mantenimiento, text: "Inspección, mantenimiento y prueba hidrostática en taller con técnicos certificados.", url: /servicios/ }
         - { icon: sign, img: /assets/img/products/gabinete-metal-extintor.webp, title: Señalización y equipo, text: "Señalización fotoluminiscente, gabinetes, soportes y accesorios.", url: /productos/#equipos }
     pillars:
@@ -379,6 +393,9 @@ en:
     quote: /en/quote/
     thanks: /en/thank-you/
   common:
+    wa_msg: "Hello CCENTROSAMCI, I saw your website and would like more information."
+    wa_product: "Hello CCENTROSAMCI, I saw the product “{p}” on your website and would like a quote."
+    advice: Request a consultation
     quote: Request a quote
     quote_short: Get a quote
     quote_this: Quote this product
@@ -432,11 +449,22 @@ en:
       lead: "For more than five decades we have equipped banks, industries and institutions. Exclusive distributors of Gloria fire extinguishers in Honduras, with NFPA 10 service and delivery right to your door."
       primary: Request a quote
       secondary: Sales WhatsApp
+      badge: Exclusive distributor of Gloria fire extinguishers in Honduras
+      trust:
+        - { icon: legacy, k: "Since 1973", v: Pioneers in Honduras }
+        - { icon: users, k: "+2,000", v: Clients }
+        - { icon: shield, k: NFPA 10, v: Certified service }
+      showcase: { title: Gloria ABC line, text: "2.5 to 20 lb · Classes A, B and C", link: View extinguishers }
+      actions_title: What do you need today?
+      actions:
+        - { icon: cart, title: Buy extinguishers, text: "New Gloria and Amerex units, delivered to your door.", q: compra }
+        - { icon: refill, title: Refill & maintenance, text: "Certified workshop and NFPA 10 date tracking.", q: recarga }
+        - { icon: chat, title: Free consultation, text: "We tell you which equipment you need for your risk.", q: inspeccion }
     stats:
-      - { value: "{years}+", label: "Years of experience, since 1973" }
+      - { value: "{years}+", count: "{years}", suffix: "+", label: "Years of experience, since 1973" }
+      - { value: "+2,000", count: "2000", prefix: "+", label: Clients trust us }
       - { value: Gloria, label: Exclusive distributor in Honduras }
       - { value: NFPA 10, label: Certified service }
-      - { value: "2", label: "Branches: Tegucigalpa & San Pedro Sula" }
     clients:
       eyebrow: Trusted by
       title: Banks, industries and institutions trust us with their safety
@@ -446,8 +474,8 @@ en:
       title: Everything you need to protect your business from fire
       text: World-renowned equipment and a technical service that follows the standard to the letter.
       items:
-        - { icon: extinguisher, img: /assets/img/products/extintor-pqs-20lb.webp, title: Fire extinguishers, text: "Dry chemical, CO₂, water, foam, Class K and clean agent, in every size.", url: /en/products/#extintores }
-        - { icon: system, img: /assets/img/products/rociador-colgante.webp, title: Fire protection systems, text: "Hose cabinets, sprinklers, detection and alarm, and kitchen suppression.", url: /en/products/#sistemas }
+        - { icon: extinguisher, img: /assets/img/products/linea-gloria-pqs.webp, title: Fire extinguishers, text: "Dry chemical, CO₂, water, foam, Class K and clean agent, in every size.", url: /en/products/#extintores }
+        - { icon: system, img: /assets/img/products/rociador-cromado.webp, title: Fire protection systems, text: "Hose cabinets, sprinklers, detection and alarm, and kitchen suppression.", url: /en/products/#sistemas }
         - { icon: wrench, img: /assets/img/products/extintor-co2-20lb.webp, title: Refill & maintenance, text: "Inspection, maintenance and hydrostatic testing by certified technicians.", url: /en/services/ }
         - { icon: sign, img: /assets/img/products/gabinete-metal-extintor.webp, title: Signage & equipment, text: "Photoluminescent signage, cabinets, brackets and accessories.", url: /en/products/#equipos }
     pillars:

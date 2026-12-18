@@ -11,7 +11,7 @@ layout: default
       </ul>
       <div class="card quote__wa">
         <p>{{ q.wa_text }}</p>
-        <a class="btn btn--whatsapp btn--block" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ c.whatsapp.display }}</a>
+        <a class="btn btn--whatsapp btn--block" href="{% include wa-url.html %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ c.whatsapp.display }}</a>
       </div>
       <div class="since-badge"><img src="/assets/img/brand/emblem-red.svg" alt="" width="64" height="64"><span><strong>{% if page.lang == 'en' %}Since{% else %}Desde{% endif %} 1973</strong>{{ t.tagline }}</span></div>
     </aside>

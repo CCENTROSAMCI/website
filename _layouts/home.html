@@ -10,18 +10,44 @@ body_class: is-home
 <section class="hero">
   <div class="container hero__in">
     <div class="hero__copy">
-      <p class="eyebrow reveal">{{ h.hero.eyebrow }}</p>
+      <p class="hero__badge reveal"><span class="hero__dot" aria-hidden="true"></span>{{ h.hero.badge }}</p>
       <h1 class="hero__title reveal">{{ h.hero.title }}</h1>
       <p class="hero__lead reveal">{{ h.hero.lead }}</p>
       <div class="hero__actions reveal">
         <a class="btn btn--primary btn--lg" href="{{ t.urls.quote }}">{{ h.hero.primary }} {% include icon.html name="arrow" %}</a>
-        <a class="btn btn--outline btn--lg" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ h.hero.secondary }}</a>
+        <a class="btn btn--wa-outline btn--lg" href="{% include wa-url.html %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %} {{ h.hero.secondary }}</a>
       </div>
+      <ul class="hero__trust reveal">
+        {%- for x in h.hero.trust %}
+        <li><span class="hero__trust-icon">{% include icon.html name=x.icon %}</span><span><strong>{{ x.k }}</strong><small>{{ x.v }}</small></span></li>
+        {%- endfor %}
+      </ul>
     </div>
-    <div class="hero__visual" aria-hidden="true">
-      <img class="hero__prod hero__prod--k" src="/assets/img/products/extintor-clase-k-6l.webp" alt="" width="335" height="1000" fetchpriority="high">
-      <img class="hero__prod hero__prod--pqs" src="/assets/img/products/extintor-pqs-10lb-base.webp" alt="" width="462" height="1000" fetchpriority="high">
-      <p class="hero__caption"><span>Gloria</span> {% if page.lang == 'en' %}PQS 10 lb · Class K 6 L{% else %}PQS 10 lb · Clase K 6 L{% endif %}</p>
+    <div class="hero__visual reveal">
+      <div class="hero__stage">
+        <img class="hero__img" src="/assets/img/products/linea-gloria-pqs.webp" alt="{% if page.lang == 'en' %}Gloria ABC dry chemical fire extinguishers{% else %}Extintores Gloria de polvo químico seco ABC{% endif %}" width="725" height="1100" fetchpriority="high">
+      </div>
+      <a class="hero__showcase" href="{{ t.urls.products }}#extintores">
+        <span><strong>{{ h.hero.showcase.title }}</strong><small>{{ h.hero.showcase.text }}</small></span>
+        <span class="hero__showcase-link">{{ h.hero.showcase.link }} {% include icon.html name="arrow" %}</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="quick" aria-label="{{ h.hero.actions_title }}">
+  <div class="container">
+    <div class="quick__card">
+      <p class="quick__title">{{ h.hero.actions_title }}</p>
+      <ul class="quick__list">
+        {%- for x in h.hero.actions %}
+        <li><a class="quick__item" href="{{ t.urls.quote }}?servicio={{ x.q }}">
+          <span class="quick__icon">{% include icon.html name=x.icon %}</span>
+          <span class="quick__txt"><strong>{{ x.title }}</strong><small>{{ x.text }}</small></span>
+          <span class="quick__go">{% include icon.html name="arrow" %}</span>
+        </a></li>
+        {%- endfor %}
+      </ul>
     </div>
   </div>
 </section>
@@ -30,9 +56,9 @@ body_class: is-home
   <div class="container stats__in">
     {%- for s in h.stats %}
     {%- assign val = s.value | replace: "{years}", years -%}
+    {%- assign cnt = s.count | default: "" | replace: "{years}", years -%}
     <div class="stat reveal">
-      {%- assign num = val | remove: "+" -%}{%- assign num_chk = num | plus: 0 | append: "" -%}
-      <p class="stat__value"{% if num_chk == num %} data-count="{{ num }}"{% if val contains '+' %} data-suffix="+"{% endif %}{% endif %}>{{ val }}</p>
+      <p class="stat__value"{% if cnt != "" %} data-count="{{ cnt }}" data-prefix="{{ s.prefix }}" data-suffix="{{ s.suffix }}"{% endif %}>{{ val }}</p>
       <p class="stat__label">{{ s.label }}</p>
     </div>
     {%- endfor %}
@@ -83,15 +109,11 @@ body_class: is-home
         <a class="btn btn--primary" href="{{ t.urls.quote }}">{{ h.gloria.cta }} {% include icon.html name="arrow" %}</a>
         <a class="btn btn--outline" href="{{ t.urls.products }}">{{ h.gloria.more }}</a>
       </div>
-      <p class="gloria__also">{% if page.lang == 'en' %}We also work with{% else %}También trabajamos con{% endif %} <strong>Amerex</strong></p>
+      <p class="gloria__also"><span>{% if page.lang == 'en' %}We also work with{% else %}También trabajamos con{% endif %}</span> <img src="/assets/img/brands/amerex.webp" alt="Amerex" width="150" height="50" loading="lazy"></p>
     </div>
-    <div class="gloria__lineup" aria-hidden="true">
-      <img src="/assets/img/products/extintor-pqs-2-5lb.webp" alt="" loading="lazy" width="404" height="1000" style="--h:42%">
-      <img src="/assets/img/products/extintor-co2-10lb-ce.webp" alt="" loading="lazy" width="423" height="1000" style="--h:72%">
-      <img src="/assets/img/products/extintor-pqs-20lb.webp" alt="" loading="lazy" width="436" height="1000" style="--h:86%">
-      <img src="/assets/img/products/extintor-clase-k-6l.webp" alt="" loading="lazy" width="335" height="1000" style="--h:80%">
-      <img src="/assets/img/products/extintor-pqs-100lb.webp" alt="" loading="lazy" width="442" height="1000" style="--h:100%">
-    </div>
+    <figure class="gloria__media">
+      <img src="/assets/img/products/extintores-gloria.webp" alt="{% if page.lang == 'en' %}Gloria fire extinguisher range: dry chemical, CO₂, Class K and wheeled{% else %}Línea de extintores Gloria: polvo químico, CO₂, Clase K y rodante{% endif %}" width="1176" height="864" loading="lazy">
+    </figure>
   </div>
 </section>
 
@@ -175,7 +197,7 @@ body_class: is-home
       <p class="eyebrow">{{ h.faq.eyebrow }}</p>
       <h2 class="section-title">{{ h.faq.title }}</h2>
       <p class="section-lead">{{ t.products.help_text }}</p>
-      <a class="btn btn--dark" href="{{ t.urls.contact }}">{{ t.contact.eyebrow }} {% include icon.html name="arrow" %}</a>
+      <a class="btn btn--dark" href="{{ t.urls.quote }}?servicio=inspeccion">{{ t.common.advice }} {% include icon.html name="arrow" %}</a>
     </div>
     <div class="accordion">
       {%- for f in h.faq.items %}

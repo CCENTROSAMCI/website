@@ -9,7 +9,7 @@
         <div class="footer-social">
           <a href="{{ c.social.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icon.html name="facebook" %}</a>
           <a href="{{ c.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{% include icon.html name="instagram" %}</a>
-          <a href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener" aria-label="WhatsApp">{% include icon.html name="whatsapp" %}</a>
+          <a href="{% include wa-url.html %}" target="_blank" rel="noopener" aria-label="WhatsApp">{% include icon.html name="whatsapp" %}</a>
         </div>
       </div>
 
@@ -48,7 +48,7 @@
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/{{ c.whatsapp.number }}?text={% if page.lang == 'en' %}Hello%20CCENTROSAMCI%2C%20I%27d%20like%20a%20quote.{% else %}Hola%20CCENTROSAMCI%2C%20quisiera%20una%20cotizaci%C3%B3n.{% endif %}" target="_blank" rel="noopener" aria-label="{{ t.common.whatsapp }}">
+<a class="wa-float" href="{% include wa-url.html %}" target="_blank" rel="noopener" aria-label="{{ t.common.whatsapp }}">
   {% include icon.html name="whatsapp" %}
   <span class="wa-float__label">{{ t.common.whatsapp }}</span>
 </a>

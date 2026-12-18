@@ -6,7 +6,7 @@ layout: default
 <section class="section">
   <div class="container contact">
     <div class="contact__info">
-      <a class="contact-wa" href="https://wa.me/{{ c.whatsapp.number }}" target="_blank" rel="noopener">
+      <a class="contact-wa" href="{% include wa-url.html %}" target="_blank" rel="noopener">
         <span class="contact-wa__icon">{% include icon.html name="whatsapp" %}</span>
         <span><small>{% if page.lang == 'en' %}{{ c.whatsapp.label_en }}{% else %}{{ c.whatsapp.label_es }}{% endif %}</small><strong>{{ c.whatsapp.display }}</strong></span>
         {% include icon.html name="arrow" %}
