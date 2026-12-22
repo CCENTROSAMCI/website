@@ -19,8 +19,18 @@ body_class: is-home
       </div>
     </div>
     <div class="hero__visual reveal">
-      <div class="hero__stage">
-        <img class="hero__img" src="/assets/img/products/linea-gloria-pqs.webp" alt="{% if page.lang == 'en' %}Gloria ABC dry chemical fire extinguishers{% else %}Extintores Gloria de polvo químico seco ABC{% endif %}" width="725" height="1100" fetchpriority="high">
+      <div class="hero__stage" data-hero-slider>
+        {%- for sl in site.data.hero.slides %}
+        {%- assign sl_alt = sl.alt_es %}{% if page.lang == 'en' %}{% assign sl_alt = sl.alt_en | default: sl.alt_es %}{% endif %}
+        <img class="hero__img hero__slide{% if forloop.first %} is-active{% endif %}" src="{{ sl.img }}" alt="{{ sl_alt }}"{% if sl.tamano %} style="--size: {{ sl.tamano }}%"{% endif %}{% if forloop.first %} fetchpriority="high"{% else %} loading="lazy" aria-hidden="true"{% endif %}>
+        {%- endfor %}
+        {%- if site.data.hero.slides.size > 1 %}
+        <div class="hero__dots" role="group" aria-label="{% if page.lang == 'en' %}Products{% else %}Productos{% endif %}">
+          {%- for sl in site.data.hero.slides %}
+          <button type="button" class="hero__dot{% if forloop.first %} is-active{% endif %}" aria-label="{% if page.lang == 'en' %}{{ sl.alt_en | default: sl.alt_es }}{% else %}{{ sl.alt_es }}{% endif %}"></button>
+          {%- endfor %}
+        </div>
+        {%- endif %}
       </div>
     </div>
   </div>

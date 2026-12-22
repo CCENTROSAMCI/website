@@ -939,3 +939,15 @@ a.feature-card:hover .feature-card__media img { transform: scale(1.05); }
 @media (max-width: 520px) { .hero__stage { height: 360px; } }
 .hero__copy h1 { font-size: clamp(2.2rem, 4.1vw, 3.75rem); line-height: 1.06; }
 @media (max-width:520px){.hero__badge{font-size:.72rem}}
+
+/* Hero: fotos de productos que van rotando */
+.hero__slide { left: 0; right: 0; width: 100%; height: var(--size, 100%); object-fit: contain; object-position: center bottom;
+  opacity: 0; transform: translateX(48px); transition: opacity .7s var(--ease), transform .9s var(--ease); pointer-events: none; }
+.hero__slide.is-active { opacity: 1; transform: none; }
+.hero__slide.is-leaving { opacity: 0; transform: translateX(-48px); }
+.hero__dots { position: absolute; z-index: 2; left: 0; right: 0; bottom: -1.75rem; display: flex; justify-content: center; gap: .5rem; }
+.hero__dot { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 99px; background: var(--gray-300); cursor: pointer; transition: width .35s var(--ease), background .35s; }
+.hero__dot:hover { background: var(--gray-500); }
+.hero__dot.is-active { width: 26px; background: var(--red); }
+.hero__dot:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .hero__slide { transition: opacity .3s; transform: none !important; } }

@@ -1,0 +1,31 @@
+# Fotos que van rotando en la sección principal (hero) de la página de inicio.
+# Use fotos de producto SIN FONDO (PNG o WebP transparente).
+# "tamano" es opcional: porcentaje de la altura (100 = todo el alto). Úselo para
+# fotos cuadradas o anchas (detectores, válvulas) que se ven demasiado grandes.
+slides:
+  - img: /assets/img/products/linea-gloria-pqs.webp
+    alt_es: Extintores Gloria de polvo químico seco ABC
+    alt_en: Gloria ABC dry chemical fire extinguishers
+  - img: /assets/img/products/extintor-co2-20lb.webp
+    alt_es: Extintor de CO₂ de 20 lb
+    alt_en: 20 lb CO₂ fire extinguisher
+    tamano: 92
+  - img: /assets/img/products/detector-humo.webp
+    alt_es: Detector de humo
+    alt_en: Smoke detector
+    tamano: 46
+  - img: /assets/img/products/extintor-clase-k-6l.webp
+    alt_es: Extintor Clase K para cocinas comerciales
+    alt_en: Class K fire extinguisher for commercial kitchens
+    tamano: 92
+  - img: /assets/img/products/rociador-cromado.webp
+    alt_es: Rociador contra incendio cromado
+    alt_en: Chrome fire sprinkler
+    tamano: 72
+  - img: /assets/img/products/extintor-pqs-100lb.webp
+    alt_es: Extintor rodante de polvo químico de 100 lb
+    alt_en: 100 lb wheeled dry chemical fire extinguisher
+  - img: /assets/img/products/gabinete-metal-extintor.webp
+    alt_es: Gabinete metálico para extintor
+    alt_en: Metal fire extinguisher cabinet
+    tamano: 92

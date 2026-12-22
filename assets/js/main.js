@@ -201,3 +201,40 @@
     });
   }
 })();
+
+// Hero: rota las fotos de productos dentro del recuadro rojo
+(function () {
+  var stage = document.querySelector('[data-hero-slider]');
+  if (!stage) return;
+  var slides = stage.querySelectorAll('.hero__slide');
+  var dots = stage.querySelectorAll('.hero__dot');
+  if (slides.length < 2) return;
+  var current = 0, timer = null, DELAY = 4200;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function show(n) {
+    n = (n + slides.length) % slides.length;
+    if (n === current) return;
+    var prev = slides[current];
+    prev.classList.remove('is-active');
+    prev.classList.add('is-leaving');
+    prev.setAttribute('aria-hidden', 'true');
+    setTimeout(function () { prev.classList.remove('is-leaving'); }, 900);
+    slides[n].classList.add('is-active');
+    slides[n].removeAttribute('aria-hidden');
+    dots.forEach(function (d, i) { d.classList.toggle('is-active', i === n); });
+    current = n;
+    // Precarga la siguiente para que no aparezca vacía
+    var next = slides[(n + 1) % slides.length];
+    if (next.loading === 'lazy') next.loading = 'eager';
+  }
+  function start() { if (!reduce && !timer) timer = setInterval(function () { show(current + 1); }, DELAY); }
+  function stop() { clearInterval(timer); timer = null; }
+
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { stop(); show(i); start(); }); });
+  stage.addEventListener('mouseenter', stop);
+  stage.addEventListener('mouseleave', start);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+  slides[1].loading = 'eager';
+  start();
+})();

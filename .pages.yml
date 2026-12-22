@@ -142,6 +142,22 @@ content:
       default: { sort: order, order: asc }
     fields: *product_fields
 
+  # ───────────── FOTOS DEL HERO (PÁGINA DE INICIO) ─────────────
+  - name: hero
+    label: "🖼️ Fotos del inicio (hero)"
+    type: file
+    path: _data/hero.yml
+    fields:
+      - name: slides
+        label: "Fotos que van rotando (sin fondo)"
+        type: object
+        list: true
+        fields:
+          - { name: img, label: "Foto del producto (PNG o WebP sin fondo)", type: image, required: true }
+          - { name: alt_es, label: "Descripción (español)", type: string, required: true }
+          - { name: alt_en, label: "Descripción (inglés)", type: string }
+          - { name: tamano, label: "Tamaño en % de la altura (opcional; ej. 62 para fotos cuadradas)", type: number }
+
   # ───────────── CLIENTES Y DATOS DE LA EMPRESA ─────────────
   - name: clients
     label: "🏦 Clientes (logos)"
