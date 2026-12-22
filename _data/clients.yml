@@ -120,7 +120,7 @@ clients:
     logo_rojo: /assets/img/clients/uno-rojo.webp
     sector: comercio
     oscuro: true
-    color_fondo: "#00843D"
+    color_fondo: "#00338D"
   - name: "Grupo Comidas"
     logo: /assets/img/clients/grupo-comidas.webp
     logo_rojo: /assets/img/clients/grupo-comidas-rojo.webp
