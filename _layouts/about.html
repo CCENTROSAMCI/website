@@ -74,6 +74,22 @@ layout: default
       <input class="compare__range" type="range" min="0" max="100" step="0.5" value="50" aria-label="{{ fl.label }}">
     </div>
     <p class="compare-legend" aria-hidden="true"><span>← {{ fl.before }}</span><span>{{ fl.after }} →</span></p>
+    {%- if a.logos %}
+    <h3 class="logos-tl__title">{{ a.logos_title }}</h3>
+    <ol class="logos-tl">
+      {%- for lg in a.logos %}
+      <li class="logos-tl__item{% if lg.current %} logos-tl__item--current{% endif %} reveal">
+        <span class="logos-tl__dot" aria-hidden="true"></span>
+        <p class="logos-tl__years">{{ lg.years }}{% if lg.current %} <span class="logos-tl__badge">{{ a.logos_current }}</span>{% endif %}</p>
+        <div class="logos-tl__card">
+          <div class="logos-tl__media"><img src="{{ lg.img }}" alt="{{ lg.title }} ({{ lg.years }})" loading="lazy"></div>
+          <h4 class="logos-tl__name">{{ lg.title }}</h4>
+          <p class="logos-tl__text">{{ lg.text }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- endif %}
   </div>
 </section>
 {%- endif %}

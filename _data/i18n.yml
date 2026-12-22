@@ -208,7 +208,7 @@ es:
     archive_heading: Cinco décadas de trabajo, en imágenes
     archive_lead: "Algunas fotografías de nuestro archivo que muestran de dónde venimos."
     first_logo:
-      eyebrow: Nuestro primer logo
+      eyebrow: Nuestra identidad
       heading: Del periódico a hoy
       lead: "Así apareció nuestro primer logotipo en un periódico de la época. Deslice la barra para compararlo con la versión restaurada."
       before: Periódico de la época
@@ -218,6 +218,12 @@ es:
       old_alt: Primer logotipo de CCENTROSAMCI impreso en un periódico de la época
       new_img: /assets/img/about/primer-logo-vectorizado.webp
       new_alt: Primer logotipo de CCENTROSAMCI restaurado en versión vectorial
+    logos_title: Nuestros logos a través del tiempo
+    logos:
+      - { years: "1973 – 2009", img: /assets/img/about/logo-1973.webp, title: Primer logo, text: "El logotipo con el que nació la empresa y nos acompañó durante 36 años." }
+      - { years: "2009 – 2019", img: /assets/img/about/logo-2009.webp, title: El escudo de bombero, text: "Incorporamos el escudo con el extintor y el lema «¡La prevención es la mejor arma contra el fuego!»." }
+      - { years: "2019 – hoy", img: /assets/img/brand/logo-full-dark.svg, title: Nuestra imagen actual, text: "Una identidad más moderna que conserva el escudo como símbolo de protección.", current: true }
+    logos_current: Actual
     archive:
       - { img: /assets/img/about/capacitacion.webp, size: third, caption: "Una de nuestras primeras capacitaciones en el uso de extintores, en campo abierto." }
       - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: third, caption: "Extintores Gloria en nuestra sala de exhibición, en nuestros primeros años." }
@@ -593,7 +599,7 @@ en:
     archive_heading: Five decades of work, in pictures
     archive_lead: "A few photographs from our archive that show where we come from."
     first_logo:
-      eyebrow: Our first logo
+      eyebrow: Our identity
       heading: From newsprint to today
       lead: "This is how our first logo appeared in a newspaper of the time. Drag the bar to compare it with the restored version."
       before: Original newspaper
@@ -603,6 +609,12 @@ en:
       old_alt: CCENTROSAMCI's first logo printed in a newspaper of the time
       new_img: /assets/img/about/primer-logo-vectorizado.webp
       new_alt: CCENTROSAMCI's first logo restored as a vector graphic
+    logos_title: Our logos through the years
+    logos:
+      - { years: "1973 – 2009", img: /assets/img/about/logo-1973.webp, title: Our first logo, text: "The logo the company was born with, which stayed with us for 36 years." }
+      - { years: "2009 – 2019", img: /assets/img/about/logo-2009.webp, title: The firefighter badge, text: "We added the badge with the extinguisher and the motto “Prevention is the best weapon against fire!”." }
+      - { years: "2019 – today", img: /assets/img/brand/logo-full-dark.svg, title: Our current identity, text: "A more modern identity that keeps the badge as a symbol of protection.", current: true }
+    logos_current: Current
     archive:
       - { img: /assets/img/about/capacitacion.webp, size: third, caption: "One of our first outdoor fire extinguisher training sessions." }
       - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: third, caption: "Gloria fire extinguishers in our showroom during our early years." }
