@@ -1027,3 +1027,14 @@ a.feature-card:hover .feature-card__media img { transform: scale(1.05); }
   .logos-tl__dot { position: absolute; left: -2rem; top: 2px; }
   .logos-tl__years { margin-top: 0; }
 }
+.archive__item--quarter { grid-column: span 3; }
+.archive__item--quarter .archive__frame { min-height: 0; }
+.archive__item--quarter .archive__frame img { aspect-ratio: 4 / 3; }
+@media (max-width: 1024px) { .archive__item--quarter { grid-column: span 6; } }
+@media (max-width: 560px) { .archive__item--quarter { grid-column: 1 / -1; } }
+.archive__frame { flex: none; }
+@media (max-width: 1024px) {
+  .archive__item--third { grid-column: span 6; }
+  .archive__item--third:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) { .archive__item--third { grid-column: 1 / -1; } }

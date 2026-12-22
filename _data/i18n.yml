@@ -206,7 +206,7 @@ es:
       role: Fundador de CCENTROSAMCI
     archive_title: Nuestra historia en fotos
     archive_heading: Cinco décadas de trabajo, en imágenes
-    archive_lead: "Algunas fotografías de nuestro archivo que muestran de dónde venimos."
+    archive_lead: "Algunas fotografías de nuestro archivo: de nuestros primeros años a las capacitaciones que impartimos."
     first_logo:
       eyebrow: Nuestra identidad
       heading: Del periódico a hoy
@@ -228,6 +228,10 @@ es:
       - { img: /assets/img/about/capacitacion.webp, size: third, caption: "Una de nuestras primeras capacitaciones en el uso de extintores, en campo abierto." }
       - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: third, caption: "Extintores Gloria en nuestra sala de exhibición, en nuestros primeros años." }
       - { img: /assets/img/about/tecnico-unidad.webp, size: third, caption: "Nuestro servicio de entrega: los extintores llegan hasta la puerta del cliente." }
+      - { img: /assets/img/about/capacitacion-planta.webp, size: quarter, caption: "Capacitación teórica en planta industrial." }
+      - { img: /assets/img/about/practica-fuego-real.webp, size: quarter, caption: "Práctica de extinción con fuego real." }
+      - { img: /assets/img/about/practica-campo.webp, size: quarter, caption: "Práctica de uso de extintores en campo abierto." }
+      - { img: /assets/img/about/capacitacion-sala.webp, size: quarter, caption: "Capacitación en uso de extintores para el personal de un cliente." }
 
   products:
     title: "Extintores y equipo contra incendio en Honduras | Catálogo"
@@ -597,7 +601,7 @@ en:
       role: Founder of CCENTROSAMCI
     archive_title: Our history in photos
     archive_heading: Five decades of work, in pictures
-    archive_lead: "A few photographs from our archive that show where we come from."
+    archive_lead: "A few photographs from our archive: from our early years to the training sessions we deliver."
     first_logo:
       eyebrow: Our identity
       heading: From newsprint to today
@@ -619,6 +623,10 @@ en:
       - { img: /assets/img/about/capacitacion.webp, size: third, caption: "One of our first outdoor fire extinguisher training sessions." }
       - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: third, caption: "Gloria fire extinguishers in our showroom during our early years." }
       - { img: /assets/img/about/tecnico-unidad.webp, size: third, caption: "Our delivery service: fire extinguishers brought right to the customer's door." }
+      - { img: /assets/img/about/capacitacion-planta.webp, size: quarter, caption: "Classroom training at an industrial plant." }
+      - { img: /assets/img/about/practica-fuego-real.webp, size: quarter, caption: "Live-fire extinguishing practice." }
+      - { img: /assets/img/about/practica-campo.webp, size: quarter, caption: "Outdoor fire extinguisher practice." }
+      - { img: /assets/img/about/capacitacion-sala.webp, size: quarter, caption: "Fire extinguisher training for a client's staff." }
 
   products:
     title: "Fire Extinguishers & Fire Protection Equipment in Honduras | Catalog"
