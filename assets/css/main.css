@@ -925,7 +925,7 @@ a.feature-card:hover .feature-card__media img { transform: scale(1.05); }
 .client__mask { position: absolute; inset: 0; background: var(--red); -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; transition: opacity .3s; }
 .client:hover .client__mask, .client:hover .client__red { opacity: 0; }
 .client:hover .client__color { opacity: 1; }
-.client--oscuro:hover { background: var(--ink); border-color: var(--ink); }
+.client--oscuro:hover { background: var(--brand, var(--ink)); border-color: var(--brand, var(--ink)); }
 
 /* Preguntas frecuentes y formularios */
 .accordion__item { border-radius: 14px; }

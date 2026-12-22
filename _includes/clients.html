@@ -10,7 +10,7 @@
     <ul class="marquee__track" style="--marquee-dur: {{ site.data.clients.clients.size | times: 3.2 | at_least: 40 }}s">
       {%- for round in (1..2) %}
       {%- for cl in site.data.clients.clients %}
-      <li class="client{% if cl.oscuro %} client--oscuro{% endif %}"{% if round == 2 %} aria-hidden="true"{% endif %}>
+      <li class="client{% if cl.oscuro %} client--oscuro{% endif %}"{% if cl.oscuro and cl.color_fondo %} style="--brand: {{ cl.color_fondo }}"{% endif %}{% if round == 2 %} aria-hidden="true"{% endif %}>
         {%- assign cl_logo = cl.logo | default: "" -%}{%- if cl_logo != "" %}
         <span class="client__logo{% if cl.oscuro %} client__logo--oscuro{% endif %}" title="{{ cl.name }}">
           {%- if cl.logo_rojo %}<img class="client__red" src="{{ cl.logo_rojo }}" alt="" aria-hidden="true" loading="lazy" height="56">

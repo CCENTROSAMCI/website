@@ -156,7 +156,8 @@ content:
           - { name: name, label: "Nombre", type: string, required: true }
           - { name: logo, label: "Logo (SVG o PNG con fondo transparente)", type: image }
           - { name: logo_rojo, label: "Logo en rojo (opcional; si no se sube, se pinta de rojo solo)", type: image }
-          - { name: oscuro, label: "El logo es blanco (al pasar el mouse se muestra sobre fondo negro)", type: boolean, default: false }
+          - { name: oscuro, label: "El logo es blanco (al pasar el mouse se muestra sobre su color institucional)", type: boolean, default: false }
+          - { name: color_fondo, label: "Color institucional para logos blancos (ej. #0061A8; si se deja vacío, negro)", type: string }
           - name: sector
             label: "Sector"
             type: select
