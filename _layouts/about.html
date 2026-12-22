@@ -12,18 +12,12 @@ layout: default
       {%- for p in a.story %}<p>{{ p }}</p>{% endfor %}
     </div>
     <div class="split__media">
-      {%- assign _img = page.photo | default: "" -%}{%- if _img != "" %}
-      <img class="rounded-media" src="{{ page.photo }}" alt="{{ a.heading }}" loading="lazy">
-      {%- else %}
-      <div class="legacy-card">
-        <div class="legacy-card__copy">
-          <img src="/assets/img/brand/emblem-white.svg" alt="" width="64" height="64" aria-hidden="true">
-          <p class="legacy-card__year">1973</p>
-          <p class="legacy-card__text">{{ site.data.company.legal_name }}</p>
-          <p class="legacy-card__gloria">{{ a.gloria_line }}</p>
-        </div>
-        <img class="legacy-card__prod" src="/assets/img/products/extintor-pqs-20lb.webp" alt="" width="436" height="1000" loading="lazy" aria-hidden="true">
-      </div>
+      {%- if a.founder.img %}
+      <figure class="founder">
+        <img src="{{ a.founder.img }}" alt="{{ a.founder.name }}, {{ a.founder.role | downcase }}" width="680" height="880" loading="lazy">
+        <figcaption><strong>{{ a.founder.name }}</strong><span>{{ a.founder.role }}</span></figcaption>
+        <span class="founder__year" aria-hidden="true">1973</span>
+      </figure>
       {%- endif %}
     </div>
   </div>
@@ -42,6 +36,26 @@ layout: default
     </ol>
   </div>
 </section>
+
+{%- if a.archive %}
+<section class="section archive-section">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">{{ a.archive_title }}</p>
+      <h2 class="section-title">{{ a.archive_heading }}</h2>
+      <p class="section-lead">{{ a.archive_lead }}</p>
+    </div>
+    <div class="archive">
+      {%- for ph in a.archive %}
+      <figure class="archive__item archive__item--{{ ph.size | default: 'half' }} reveal">
+        <div class="archive__frame"><img src="{{ ph.img }}" alt="{{ ph.caption }}" loading="lazy"></div>
+        <figcaption>{{ ph.caption }}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
 
 <section class="section">
   <div class="container grid grid--2">

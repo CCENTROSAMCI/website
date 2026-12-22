@@ -200,6 +200,18 @@ es:
     mission: "Proteger la vida y el patrimonio de nuestros clientes con equipos contra incendio de calidad y un servicio técnico que cumple rigurosamente la norma NFPA 10."
     vision_title: Visión
     vision: "Ser, como lo hemos sido desde 1973, la primera opción en protección contra incendios en Honduras y un referente en la región."
+    founder:
+      img: /assets/img/about/fundador.webp
+      name: Don Carlos Alberto Ordóñez
+      role: Fundador de CCENTROSAMCI
+    archive_title: Nuestra historia en fotos
+    archive_heading: Cinco décadas de trabajo, en imágenes
+    archive_lead: "Algunas fotografías de nuestro archivo que muestran de dónde venimos."
+    archive:
+      - { img: /assets/img/about/capacitacion.webp, size: wide, caption: "Una de nuestras primeras capacitaciones en el uso de extintores, en campo abierto." }
+      - { img: /assets/img/about/primer-logo.webp, size: logo, caption: "Nuestro primer logotipo." }
+      - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: half, caption: "Extintores Gloria en nuestra sala de exhibición, en nuestros primeros años." }
+      - { img: /assets/img/about/tecnico-unidad.webp, size: half, caption: "Nuestro servicio de entrega: los extintores llegan hasta la puerta del cliente." }
 
   products:
     title: "Extintores y equipo contra incendio en Honduras | Catálogo"
@@ -563,6 +575,18 @@ en:
     mission: "To protect our clients' lives and property with quality fire protection equipment and a technical service that rigorously follows NFPA 10."
     vision_title: Vision
     vision: "To remain, as we have been since 1973, the first choice in fire protection in Honduras and a benchmark in the region."
+    founder:
+      img: /assets/img/about/fundador.webp
+      name: Don Carlos Alberto Ordóñez
+      role: Founder of CCENTROSAMCI
+    archive_title: Our history in photos
+    archive_heading: Five decades of work, in pictures
+    archive_lead: "A few photographs from our archive that show where we come from."
+    archive:
+      - { img: /assets/img/about/capacitacion.webp, size: wide, caption: "One of our first outdoor fire extinguisher training sessions." }
+      - { img: /assets/img/about/primer-logo.webp, size: logo, caption: "Our first logo." }
+      - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: half, caption: "Gloria fire extinguishers in our showroom during our early years." }
+      - { img: /assets/img/about/tecnico-unidad.webp, size: half, caption: "Our delivery service: fire extinguishers brought right to the customer's door." }
 
   products:
     title: "Fire Extinguishers & Fire Protection Equipment in Honduras | Catalog"
