@@ -1,6 +1,12 @@
-{%- comment -%} Cabecera de páginas internas. Parámetros: eyebrow, title, lead, crumb {%- endcomment -%}
-<section class="page-hero">
+{%- comment -%} Cabecera de páginas internas. Parámetros: eyebrow, title, lead, crumb, photos (lista de fotos de fondo que se funden) {%- endcomment -%}
+<section class="page-hero{% if include.photos %} page-hero--photos{% endif %}">
+  {%- if include.photos %}
+  <div class="page-hero__photos" data-fade aria-hidden="true">
+    {%- for ph in include.photos %}<img src="{{ ph }}" alt=""{% if forloop.first %} class="is-active"{% else %} loading="lazy"{% endif %}>{% endfor %}
+  </div>
+  {%- else %}
   <div class="page-hero__bg" aria-hidden="true"><img src="/assets/img/brand/emblem-white.svg" alt="" width="520" height="520"></div>
+  {%- endif %}
   <div class="container page-hero__in">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="{{ t.urls.home }}">{{ t.common.breadcrumb_home }}</a>

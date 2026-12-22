@@ -200,6 +200,10 @@ es:
     mission: "Proteger la vida y el patrimonio de nuestros clientes con equipos contra incendio de calidad y un servicio técnico que cumple rigurosamente la norma NFPA 10."
     vision_title: Visión
     vision: "Ser, como lo hemos sido desde 1973, la primera opción en protección contra incendios en Honduras y un referente en la región."
+    hero_photos:
+      - /assets/img/about/capacitacion.webp
+      - /assets/img/about/extintores-gloria-antiguos.webp
+      - /assets/img/about/capacitacion-planta.webp
     founder:
       img: /assets/img/about/fundador.webp
       name: Don Carlos Alberto Ordóñez
@@ -595,6 +599,10 @@ en:
     mission: "To protect our clients' lives and property with quality fire protection equipment and a technical service that rigorously follows NFPA 10."
     vision_title: Vision
     vision: "To remain, as we have been since 1973, the first choice in fire protection in Honduras and a benchmark in the region."
+    hero_photos:
+      - /assets/img/about/capacitacion.webp
+      - /assets/img/about/extintores-gloria-antiguos.webp
+      - /assets/img/about/capacitacion-planta.webp
     founder:
       img: /assets/img/about/fundador.webp
       name: Don Carlos Alberto Ordóñez

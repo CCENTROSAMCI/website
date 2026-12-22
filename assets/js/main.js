@@ -249,3 +249,97 @@
     set(range.value);
   });
 })();
+
+// Cabeceras con fotos: cambian con un fundido lento
+(function () {
+  document.querySelectorAll('[data-fade]').forEach(function (box) {
+    var imgs = box.querySelectorAll('img');
+    if (imgs.length < 2) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    imgs.forEach(function (i) { i.loading = 'eager'; });
+    var cur = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      imgs[cur].classList.remove('is-active');
+      cur = (cur + 1) % imgs.length;
+      imgs[cur].classList.add('is-active');
+    }, 5500);
+  });
+})();
+
+// Visor de fotos: al hacer clic en una foto de la galería se abre en grande
+(function () {
+  var groups = document.querySelectorAll('[data-lightbox]');
+  if (!groups.length) return;
+  var arrow = function (d) { return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="' + d + '"/></svg>'; };
+
+  groups.forEach(function (group) {
+    var items = Array.prototype.slice.call(group.querySelectorAll('[data-lightbox-item]'));
+    var box, img, cap, count, idx = 0, opener = null, touchX = null;
+
+    function build() {
+      box = document.createElement('div');
+      box.className = 'lightbox';
+      box.setAttribute('role', 'dialog');
+      box.setAttribute('aria-modal', 'true');
+      box.innerHTML =
+        '<div class="lightbox__top"><span class="lightbox__count"></span>' +
+        '<button type="button" class="lightbox__btn lightbox__close" aria-label="' + group.getAttribute('data-lb-close') + '">' + arrow('M6 6l12 12M18 6L6 18') + '</button></div>' +
+        '<div class="lightbox__stage">' +
+        '<button type="button" class="lightbox__btn lightbox__prev" aria-label="' + group.getAttribute('data-lb-prev') + '">' + arrow('M15 6l-6 6 6 6') + '</button>' +
+        '<img class="lightbox__img" alt="">' +
+        '<button type="button" class="lightbox__btn lightbox__next" aria-label="' + group.getAttribute('data-lb-next') + '">' + arrow('M9 6l6 6-6 6') + '</button>' +
+        '</div><p class="lightbox__cap"></p>';
+      img = box.querySelector('.lightbox__img');
+      cap = box.querySelector('.lightbox__cap');
+      count = box.querySelector('.lightbox__count');
+      box.querySelector('.lightbox__close').addEventListener('click', close);
+      box.querySelector('.lightbox__prev').addEventListener('click', function () { show(idx - 1); });
+      box.querySelector('.lightbox__next').addEventListener('click', function () { show(idx + 1); });
+      box.addEventListener('click', function (e) { if (e.target === box || e.target.classList.contains('lightbox__stage')) close(); });
+      box.addEventListener('touchstart', function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', function (e) {
+        if (touchX === null) return;
+        var dx = e.changedTouches[0].clientX - touchX; touchX = null;
+        if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+      });
+      document.body.appendChild(box);
+    }
+    function show(n) {
+      idx = (n + items.length) % items.length;
+      var src = items[idx].querySelector('img');
+      img.src = src.currentSrc || src.src;
+      img.alt = src.alt;
+      cap.textContent = src.alt;
+      count.textContent = (idx + 1) + ' / ' + items.length;
+    }
+    function onKey(e) {
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowRight') show(idx + 1);
+      else if (e.key === 'ArrowLeft') show(idx - 1);
+      else if (e.key === 'Tab') { // mantiene el foco dentro del visor
+        var f = box.querySelectorAll('button'), first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    }
+    function open(n) {
+      if (!box) build();
+      opener = document.activeElement;
+      show(n);
+      box.hidden = false;
+      document.body.classList.add('lb-open');
+      requestAnimationFrame(function () { box.classList.add('is-open'); });
+      box.querySelector('.lightbox__close').focus();
+      document.addEventListener('keydown', onKey);
+    }
+    function close() {
+      box.classList.remove('is-open');
+      document.body.classList.remove('lb-open');
+      document.removeEventListener('keydown', onKey);
+      setTimeout(function () { box.hidden = true; }, 250);
+      if (opener) opener.focus();
+    }
+    items.forEach(function (it, i) { it.addEventListener('click', function () { open(i); }); });
+  });
+})();

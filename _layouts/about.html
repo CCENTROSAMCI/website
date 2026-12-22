@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign t = site.data.i18n[page.lang] -%}{%- assign a = t.about -%}
-{% include page-hero.html eyebrow=a.eyebrow title=a.heading lead=a.lead %}
+{% include page-hero.html eyebrow=a.eyebrow title=a.heading lead=a.lead photos=a.hero_photos %}
 
 <section class="section">
   <div class="container split">
@@ -45,10 +45,10 @@ layout: default
       <h2 class="section-title">{{ a.archive_heading }}</h2>
       <p class="section-lead">{{ a.archive_lead }}</p>
     </div>
-    <div class="archive">
+    <div class="archive" data-lightbox data-lb-close="{{ t.common.close }}" data-lb-prev="{% if page.lang == 'en' %}Previous photo{% else %}Foto anterior{% endif %}" data-lb-next="{% if page.lang == 'en' %}Next photo{% else %}Foto siguiente{% endif %}">
       {%- for ph in a.archive %}
       <figure class="archive__item archive__item--{{ ph.size | default: 'half' }} reveal">
-        <div class="archive__frame"><img src="{{ ph.img }}" alt="{{ ph.caption }}" loading="lazy"></div>
+        <button type="button" class="archive__frame" data-lightbox-item aria-label="{% if page.lang == 'en' %}Enlarge photo{% else %}Ampliar foto{% endif %}: {{ ph.caption }}"><img src="{{ ph.img }}" alt="{{ ph.caption }}" loading="lazy"></button>
         <figcaption>{{ ph.caption }}</figcaption>
       </figure>
       {%- endfor %}
