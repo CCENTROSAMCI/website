@@ -7,12 +7,15 @@
     </div>
   </div>
   <div class="marquee" data-marquee>
-    <ul class="marquee__track">
+    <ul class="marquee__track" style="--marquee-dur: {{ site.data.clients.clients.size | times: 3.2 | at_least: 40 }}s">
       {%- for round in (1..2) %}
       {%- for cl in site.data.clients.clients %}
-      <li class="client"{% if round == 2 %} aria-hidden="true"{% endif %}>
+      <li class="client{% if cl.oscuro %} client--oscuro{% endif %}"{% if round == 2 %} aria-hidden="true"{% endif %}>
         {%- assign cl_logo = cl.logo | default: "" -%}{%- if cl_logo != "" %}
-        <span class="client__logo" style="--logo: url('{{ cl.logo | relative_url }}')"><span class="client__mask" aria-hidden="true"></span><img src="{{ cl.logo }}" alt="{{ cl.name }}" loading="lazy" height="56"></span>
+        <span class="client__logo{% if cl.oscuro %} client__logo--oscuro{% endif %}" title="{{ cl.name }}">
+          {%- if cl.logo_rojo %}<img class="client__red" src="{{ cl.logo_rojo }}" alt="" aria-hidden="true" loading="lazy" height="56">
+          {%- else %}<span class="client__mask" style="--logo: url('{{ cl.logo | relative_url }}')" aria-hidden="true"></span>{% endif -%}
+          <img class="client__color" src="{{ cl.logo }}" alt="{{ cl.name }}" loading="lazy" height="56"></span>
         {%- else %}
         <span class="client__ph">{% include icon.html name="shield" %}<span>{% if cl.placeholder %}{{ t.sectors[cl.sector] | default: cl.name }}{% else %}{{ cl.name }}{% endif %}</span></span>
         {%- endif %}

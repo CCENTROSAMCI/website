@@ -333,7 +333,7 @@ a.feature-card:hover::before { transform: scaleX(1); }
 /* ---------- Clients marquee ---------- */
 .clients { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
 .marquee { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-.marquee__track { display: flex; gap: 1.25rem; width: max-content; list-style: none; padding: .5rem 0; animation: marquee 40s linear infinite; }
+.marquee__track { display: flex; gap: 1.25rem; width: max-content; list-style: none; padding: .5rem 0; animation: marquee var(--marquee-dur, 40s) linear infinite; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(calc(-50% - .625rem)); } }
 .client {
@@ -918,11 +918,14 @@ a.feature-card:hover .feature-card__media img { transform: scale(1.05); }
 /* Clientes: logos en rojo, color original al pasar el mouse */
 .client { border-radius: 14px; transition: border-color .25s, box-shadow .25s; }
 .client:hover { border-color: var(--gray-300); box-shadow: 0 14px 28px -20px rgba(13, 14, 16, .35); }
-.client__logo { position: relative; display: block; width: 100%; height: 56px; }
-.client__logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; max-height: none; filter: none; opacity: 0; transition: opacity .3s; }
+.client { transition: border-color .25s, box-shadow .25s, background-color .3s; }
+.client__logo { position: relative; display: block; width: 100%; height: 66px; }
+.client__logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; max-height: none; filter: none; opacity: 1; transition: opacity .3s; }
+.client__logo .client__color { opacity: 0; }
 .client__mask { position: absolute; inset: 0; background: var(--red); -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; transition: opacity .3s; }
-.client:hover .client__mask { opacity: 0; }
-.client:hover .client__logo img { opacity: 1; }
+.client:hover .client__mask, .client:hover .client__red { opacity: 0; }
+.client:hover .client__color { opacity: 1; }
+.client--oscuro:hover { background: var(--ink); border-color: var(--ink); }
 
 /* Preguntas frecuentes y formularios */
 .accordion__item { border-radius: 14px; }

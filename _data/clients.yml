@@ -1,36 +1,195 @@
 # "Quienes confían en nosotros"
+# Los logos se muestran en rojo y, al pasar el mouse, en su color original.
 # Para agregar un cliente: suba su logo (SVG o PNG con fondo transparente)
-# a /assets/uploads/ y agregue una entrada como esta:
+# y agregue una entrada como esta:
 #
 #   - name: Banco Ejemplo
 #     logo: /assets/uploads/banco-ejemplo.svg
 #     sector: banca
 #
-# Mientras una entrada no tenga logo, se muestra su nombre como texto.
-# Las entradas marcadas con placeholder: true son temporales: bórrelas
-# cuando agregue los logos reales.
+# "logo_rojo" es opcional: si no se sube, el sitio pinta el logo de rojo solo.
+# Marque "oscuro: true" si el logo es blanco (al pasar el mouse se muestra sobre fondo negro).
 clients:
-  - name: Banca
-    sector: banca
-    placeholder: true
-  - name: Industria
-    sector: industria
-    placeholder: true
-  - name: Salud
-    sector: salud
-    placeholder: true
-  - name: Comercio
+  - name: "Walmart"
+    logo: /assets/img/clients/walmart.webp
+    logo_rojo: /assets/img/clients/walmart-rojo.webp
     sector: comercio
-    placeholder: true
-  - name: Hotelería
-    sector: hoteleria
-    placeholder: true
-  - name: Gobierno
+  - name: "BAC Credomatic"
+    logo: /assets/img/clients/bac.webp
+    logo_rojo: /assets/img/clients/bac-rojo.webp
+    sector: banca
+  - name: "Unilever"
+    logo: /assets/img/clients/unilever.webp
+    logo_rojo: /assets/img/clients/unilever-rojo.webp
+    sector: industria
+  - name: "Banco Central de Honduras"
+    logo: /assets/img/clients/banco-central-honduras.webp
+    logo_rojo: /assets/img/clients/banco-central-honduras-rojo.webp
     sector: gobierno
-    placeholder: true
-  - name: Educación
+    oscuro: true
+  - name: "Chevron"
+    logo: /assets/img/clients/chevron.webp
+    logo_rojo: /assets/img/clients/chevron-rojo.webp
+    sector: industria
+  - name: "Claro"
+    logo: /assets/img/clients/claro.webp
+    logo_rojo: /assets/img/clients/claro-rojo.webp
+    sector: comercio
+  - name: "Grupo Bimbo"
+    logo: /assets/img/clients/grupo-bimbo.webp
+    logo_rojo: /assets/img/clients/grupo-bimbo-rojo.webp
+    sector: industria
+  - name: "Banco de Occidente"
+    logo: /assets/img/clients/banco-occidente.webp
+    logo_rojo: /assets/img/clients/banco-occidente-rojo.webp
+    sector: banca
+  - name: "Cargill"
+    logo: /assets/img/clients/cargill.webp
+    logo_rojo: /assets/img/clients/cargill-rojo.webp
+    sector: industria
+  - name: "Holiday Inn"
+    logo: /assets/img/clients/holiday-inn.webp
+    logo_rojo: /assets/img/clients/holiday-inn-rojo.webp
+    sector: hoteleria
+  - name: "PriceSmart"
+    logo: /assets/img/clients/pricesmart.webp
+    logo_rojo: /assets/img/clients/pricesmart-rojo.webp
+    sector: comercio
+    oscuro: true
+  - name: "BCIE"
+    logo: /assets/img/clients/bcie.webp
+    logo_rojo: /assets/img/clients/bcie-rojo.webp
+    sector: banca
+    oscuro: true
+  - name: "Corporación Multi Inversiones (CMI)"
+    logo: /assets/img/clients/cmi.webp
+    logo_rojo: /assets/img/clients/cmi-rojo.webp
+    sector: industria
+  - name: "Diunsa"
+    logo: /assets/img/clients/diunsa.webp
+    logo_rojo: /assets/img/clients/diunsa-rojo.webp
+    sector: comercio
+  - name: "Puma Energy"
+    logo: /assets/img/clients/puma-energy.webp
+    logo_rojo: /assets/img/clients/puma-energy-rojo.webp
+    sector: industria
+  - name: "Banco Lafise"
+    logo: /assets/img/clients/banco-lafise.webp
+    logo_rojo: /assets/img/clients/banco-lafise-rojo.webp
+    sector: banca
+    oscuro: true
+  - name: "UNAH"
+    logo: /assets/img/clients/unah.webp
+    logo_rojo: /assets/img/clients/unah-rojo.webp
     sector: educacion
-    placeholder: true
-  - name: Logística
+  - name: "Grupo Q"
+    logo: /assets/img/clients/grupo-q.webp
+    logo_rojo: /assets/img/clients/grupo-q-rojo.webp
+    sector: comercio
+  - name: "Banhcafé"
+    logo: /assets/img/clients/banhcafe.webp
+    logo_rojo: /assets/img/clients/banhcafe-rojo.webp
+    sector: banca
+  - name: "Aerolíneas Sosa"
+    logo: /assets/img/clients/aerolineas-sosa.webp
+    logo_rojo: /assets/img/clients/aerolineas-sosa-rojo.webp
     sector: logistica
-    placeholder: true
+  - name: "Honduras Maya"
+    logo: /assets/img/clients/honduras-maya.webp
+    logo_rojo: /assets/img/clients/honduras-maya-rojo.webp
+    sector: hoteleria
+    oscuro: true
+  - name: "Banco Ficensa"
+    logo: /assets/img/clients/banco-ficensa.webp
+    logo_rojo: /assets/img/clients/banco-ficensa-rojo.webp
+    sector: banca
+  - name: "Sistema Nacional de Emergencias 911"
+    logo: /assets/img/clients/sistema-911.webp
+    logo_rojo: /assets/img/clients/sistema-911-rojo.webp
+    sector: gobierno
+    oscuro: true
+  - name: "Gasolineras UNO"
+    logo: /assets/img/clients/uno.webp
+    logo_rojo: /assets/img/clients/uno-rojo.webp
+    sector: comercio
+    oscuro: true
+  - name: "Grupo Comidas"
+    logo: /assets/img/clients/grupo-comidas.webp
+    logo_rojo: /assets/img/clients/grupo-comidas-rojo.webp
+    sector: comercio
+  - name: "Laboratorios Centro Médico"
+    logo: /assets/img/clients/laboratorios-centro-medico.webp
+    logo_rojo: /assets/img/clients/laboratorios-centro-medico-rojo.webp
+    sector: salud
+  - name: "Hospital San Jorge El Hato"
+    logo: /assets/img/clients/hospital-san-jorge.webp
+    logo_rojo: /assets/img/clients/hospital-san-jorge-rojo.webp
+    sector: salud
+  - name: "Secretaría de Finanzas"
+    logo: /assets/img/clients/sefin.webp
+    logo_rojo: /assets/img/clients/sefin-rojo.webp
+    sector: gobierno
+    oscuro: true
+  - name: "Secretaría de Relaciones Exteriores"
+    logo: /assets/img/clients/secretaria-relaciones-exteriores.webp
+    logo_rojo: /assets/img/clients/secretaria-relaciones-exteriores-rojo.webp
+    sector: gobierno
+  - name: "Marina Mercante"
+    logo: /assets/img/clients/marina-mercante.webp
+    logo_rojo: /assets/img/clients/marina-mercante-rojo.webp
+    sector: gobierno
+  - name: "INTUR"
+    logo: /assets/img/clients/intur.webp
+    logo_rojo: /assets/img/clients/intur-rojo.webp
+    sector: comercio
+    oscuro: true
+  - name: "Telamar Resort"
+    logo: /assets/img/clients/telamar-resort.webp
+    logo_rojo: /assets/img/clients/telamar-resort-rojo.webp
+    sector: hoteleria
+  - name: "Grupo Roble"
+    logo: /assets/img/clients/grupo-roble.webp
+    logo_rojo: /assets/img/clients/grupo-roble-rojo.webp
+    sector: comercio
+  - name: "Promasa"
+    logo: /assets/img/clients/promasa.webp
+    logo_rojo: /assets/img/clients/promasa-rojo.webp
+    sector: industria
+  - name: "Grupo Sur Química"
+    logo: /assets/img/clients/grupo-sur-quimica.webp
+    logo_rojo: /assets/img/clients/grupo-sur-quimica-rojo.webp
+    sector: industria
+  - name: "Droguería Proconsumo"
+    logo: /assets/img/clients/drogueria-proconsumo.webp
+    logo_rojo: /assets/img/clients/drogueria-proconsumo-rojo.webp
+    sector: salud
+  - name: "Camosa"
+    logo: /assets/img/clients/camosa.webp
+    logo_rojo: /assets/img/clients/camosa-rojo.webp
+    sector: industria
+    oscuro: true
+  - name: "Empire Electronics"
+    logo: /assets/img/clients/empire-electronics.webp
+    logo_rojo: /assets/img/clients/empire-electronics-rojo.webp
+    sector: comercio
+  - name: "Casa Jaar"
+    logo: /assets/img/clients/casa-jaar.webp
+    logo_rojo: /assets/img/clients/casa-jaar-rojo.webp
+    sector: comercio
+    oscuro: true
+  - name: "Coco Baleadas"
+    logo: /assets/img/clients/cocobaleadas.webp
+    logo_rojo: /assets/img/clients/cocobaleadas-rojo.webp
+    sector: comercio
+  - name: "International School"
+    logo: /assets/img/clients/international-school.webp
+    logo_rojo: /assets/img/clients/international-school-rojo.webp
+    sector: educacion
+  - name: "Del Campo School"
+    logo: /assets/img/clients/del-campo.webp
+    logo_rojo: /assets/img/clients/del-campo-rojo.webp
+    sector: educacion
+  - name: "Academia Los Pinares"
+    logo: /assets/img/clients/academia-los-pinares.webp
+    logo_rojo: /assets/img/clients/academia-los-pinares-rojo.webp
+    sector: educacion
