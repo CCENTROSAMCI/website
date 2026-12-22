@@ -57,6 +57,27 @@ layout: default
 </section>
 {%- endif %}
 
+{%- assign fl = a.first_logo %}{% if fl.old_img and fl.new_img %}
+<section class="section section--alt first-logo">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">{{ fl.eyebrow }}</p>
+      <h2 class="section-title">{{ fl.heading }}</h2>
+      <p class="section-lead">{{ fl.lead }}</p>
+    </div>
+    <div class="compare reveal" data-compare style="--pos: 50%">
+      <img class="compare__img" src="{{ fl.new_img }}" alt="{{ fl.new_alt }}" width="1635" height="646" loading="lazy">
+      <div class="compare__old"><img class="compare__img" src="{{ fl.old_img }}" alt="{{ fl.old_alt }}" width="1635" height="646" loading="lazy"></div>
+      <span class="compare__tag compare__tag--old" aria-hidden="true">{{ fl.before }}</span>
+      <span class="compare__tag compare__tag--new" aria-hidden="true">{{ fl.after }}</span>
+      <span class="compare__handle" aria-hidden="true"><span class="compare__knob"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
+      <input class="compare__range" type="range" min="0" max="100" step="0.5" value="50" aria-label="{{ fl.label }}">
+    </div>
+    <p class="compare-legend" aria-hidden="true"><span>← {{ fl.before }}</span><span>{{ fl.after }} →</span></p>
+  </div>
+</section>
+{%- endif %}
+
 <section class="section">
   <div class="container grid grid--2">
     <article class="card mv-card"><h2 class="mv-card__title">{{ a.mission_title }}</h2><p>{{ a.mission }}</p></article>

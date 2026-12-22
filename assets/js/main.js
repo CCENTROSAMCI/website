@@ -238,3 +238,14 @@
   slides[1].loading = 'eager';
   start();
 })();
+
+// Nosotros: barra para comparar el primer logo (periódico vs restaurado)
+(function () {
+  document.querySelectorAll('[data-compare]').forEach(function (box) {
+    var range = box.querySelector('.compare__range');
+    if (!range) return;
+    var set = function (v) { box.style.setProperty('--pos', v + '%'); };
+    range.addEventListener('input', function () { set(range.value); });
+    set(range.value);
+  });
+})();

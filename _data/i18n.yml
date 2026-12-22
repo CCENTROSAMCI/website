@@ -207,11 +207,21 @@ es:
     archive_title: Nuestra historia en fotos
     archive_heading: Cinco décadas de trabajo, en imágenes
     archive_lead: "Algunas fotografías de nuestro archivo que muestran de dónde venimos."
+    first_logo:
+      eyebrow: Nuestro primer logo
+      heading: Del periódico a hoy
+      lead: "Así apareció nuestro primer logotipo en un periódico de la época. Deslice la barra para compararlo con la versión restaurada."
+      before: Periódico de la época
+      after: Restaurado
+      label: Deslice para comparar el logo original con el restaurado
+      old_img: /assets/img/about/primer-logo-periodico.webp
+      old_alt: Primer logotipo de CCENTROSAMCI impreso en un periódico de la época
+      new_img: /assets/img/about/primer-logo-vectorizado.webp
+      new_alt: Primer logotipo de CCENTROSAMCI restaurado en versión vectorial
     archive:
-      - { img: /assets/img/about/capacitacion.webp, size: wide, caption: "Una de nuestras primeras capacitaciones en el uso de extintores, en campo abierto." }
-      - { img: /assets/img/about/primer-logo.webp, size: logo, caption: "Nuestro primer logotipo." }
-      - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: half, caption: "Extintores Gloria en nuestra sala de exhibición, en nuestros primeros años." }
-      - { img: /assets/img/about/tecnico-unidad.webp, size: half, caption: "Nuestro servicio de entrega: los extintores llegan hasta la puerta del cliente." }
+      - { img: /assets/img/about/capacitacion.webp, size: third, caption: "Una de nuestras primeras capacitaciones en el uso de extintores, en campo abierto." }
+      - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: third, caption: "Extintores Gloria en nuestra sala de exhibición, en nuestros primeros años." }
+      - { img: /assets/img/about/tecnico-unidad.webp, size: third, caption: "Nuestro servicio de entrega: los extintores llegan hasta la puerta del cliente." }
 
   products:
     title: "Extintores y equipo contra incendio en Honduras | Catálogo"
@@ -582,11 +592,21 @@ en:
     archive_title: Our history in photos
     archive_heading: Five decades of work, in pictures
     archive_lead: "A few photographs from our archive that show where we come from."
+    first_logo:
+      eyebrow: Our first logo
+      heading: From newsprint to today
+      lead: "This is how our first logo appeared in a newspaper of the time. Drag the bar to compare it with the restored version."
+      before: Original newspaper
+      after: Restored
+      label: Drag to compare the original logo with the restored one
+      old_img: /assets/img/about/primer-logo-periodico.webp
+      old_alt: CCENTROSAMCI's first logo printed in a newspaper of the time
+      new_img: /assets/img/about/primer-logo-vectorizado.webp
+      new_alt: CCENTROSAMCI's first logo restored as a vector graphic
     archive:
-      - { img: /assets/img/about/capacitacion.webp, size: wide, caption: "One of our first outdoor fire extinguisher training sessions." }
-      - { img: /assets/img/about/primer-logo.webp, size: logo, caption: "Our first logo." }
-      - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: half, caption: "Gloria fire extinguishers in our showroom during our early years." }
-      - { img: /assets/img/about/tecnico-unidad.webp, size: half, caption: "Our delivery service: fire extinguishers brought right to the customer's door." }
+      - { img: /assets/img/about/capacitacion.webp, size: third, caption: "One of our first outdoor fire extinguisher training sessions." }
+      - { img: /assets/img/about/extintores-gloria-antiguos.webp, size: third, caption: "Gloria fire extinguishers in our showroom during our early years." }
+      - { img: /assets/img/about/tecnico-unidad.webp, size: third, caption: "Our delivery service: fire extinguishers brought right to the customer's door." }
 
   products:
     title: "Fire Extinguishers & Fire Protection Equipment in Honduras | Catalog"

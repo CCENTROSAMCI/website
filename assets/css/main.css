@@ -976,3 +976,29 @@ a.feature-card:hover .feature-card__media img { transform: scale(1.05); }
   .archive__frame { min-height: 0; }
   .founder__year { right: 8px; }
 }
+.archive__item--third { grid-column: span 4; }
+@media (max-width: 860px) { .archive__item--third { grid-column: 1 / -1; } }
+
+/* Nosotros: comparador del primer logo (periódico vs restaurado) */
+.compare { position: relative; max-width: 980px; margin: 0 auto; border-radius: 18px; overflow: hidden; background: #fff; border: 1px solid var(--gray-200);
+  box-shadow: 0 30px 60px -36px rgba(13, 14, 16, .45); user-select: none; touch-action: pan-y; }
+.compare__img { display: block; width: 100%; height: auto; pointer-events: none; }
+.compare__old { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.compare__old .compare__img { height: 100%; object-fit: cover; }
+.compare__handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 3px; margin-left: -1.5px; background: var(--red); pointer-events: none; }
+.compare__knob { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; transform: translate(-50%, -50%);
+  background: var(--red); color: #fff; border: 3px solid #fff; box-shadow: 0 8px 20px -6px rgba(0, 0, 0, .45); transition: transform .2s; }
+.compare:hover .compare__knob, .compare__range:focus-visible ~ .compare__handle .compare__knob { transform: translate(-50%, -50%) scale(1.08); }
+.compare__range:focus-visible ~ .compare__handle .compare__knob { outline: 3px solid var(--ink); outline-offset: 2px; }
+.compare__range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; -webkit-appearance: none; appearance: none; }
+.compare__tag { position: absolute; top: 14px; padding: .3rem .7rem; border-radius: 99px; font-family: var(--f-display); font-weight: 600; font-size: .78rem; letter-spacing: .02em; pointer-events: none; }
+.compare__tag--old { left: 14px; background: rgba(13, 14, 16, .78); color: #fff; }
+.compare__tag--new { right: 14px; background: var(--red); color: #fff; }
+.compare-legend { display: none; }
+@media (max-width: 600px) {
+  .compare__knob { width: 38px; height: 38px; }
+  .compare__tag { display: none; }
+  .compare-legend { display: flex; justify-content: space-between; max-width: 980px; margin: .75rem auto 0; font-family: var(--f-display); font-weight: 600; font-size: .82rem; }
+  .compare-legend span:first-child { color: var(--gray-600); }
+  .compare-legend span:last-child { color: var(--red); }
+}
